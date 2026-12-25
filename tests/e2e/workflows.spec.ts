@@ -81,3 +81,36 @@ test("only editors reach the admin area", async ({ page }) => {
   execFileSync("npx", ["tsx", "scripts/make-admin.ts", email], { env: { ...process.env, DATABASE_URL: process.env.E2E_DATABASE_URL ?? "postgres://umbra:umbra@localhost:5432/umbra_e2e" } });
   for (const p of ["/admin", "/admin/records", "/admin/review", "/admin/data", "/admin/map", "/admin/moderation"]) expect((await page.goto(p))!.status(), p).toBe(200);
 });
+
+test("an editor uploads a file, corrects a record and previews a chapter", async ({ page }) => {
+  const email = `cms-${Date.now()}@example.com`;
+  await page.goto("/register");
+  await page.getByLabel("Display name").fill("Editor"); await page.getByLabel("E-mail").fill(email); await page.getByLabel(/Password/).fill("a long passphrase"); await page.locator("form button.btn-main").click();
+  await page.waitForURL("/");
+  execFileSync("npx", ["tsx", "scripts/make-admin.ts", email], { env: { ...process.env, DATABASE_URL: process.env.E2E_DATABASE_URL ?? "postgres://umbra:umbra@localhost:5432/umbra_e2e" } });
+  const call = (path: string, method: string, body?: unknown) => page.evaluate(async ([p, m, b]) => { const r = await fetch(`/api/admin/${p}`, { method: m as string, headers: { "content-type": "application/json" }, body: b ? JSON.stringify(b) : undefined }); return { status: r.status, body: await r.json() }; }, [path, method, body] as const);
+
+  await page.goto("/admin/data");
+  await page.locator("input[type=file]").first().setInputFiles("data/templates/template.csv");
+  await expect(page.locator("main")).toContainText(/succeeded|unchanged/i);
+  expect((await page.request.get("/api/admin/export?format=csv")).headers()["content-type"]).toContain("text/csv");
+  const broken = await call("import", "POST", { format: "csv", content: "record,entity,key,value\nlink,nobody,friend_of,sunny" });
+  expect(broken.status).toBe(400);
+
+  // Preview: the editor's own progress is untouched while the archive is shown as of another chapter.
+  await readerAt(page, 100);
+  expect((await call("tools", "POST", { action: "preview", chapter: 30 })).status).toBe(200);
+  await page.goto("/archive/example-person");
+  await expect(page.locator("main")).toContainText("Dormant"); await expect(page.locator("main")).not.toContainText("Awakened");
+  await call("tools", "POST", { action: "preview", chapter: null });
+  await page.goto("/archive/example-person"); await expect(page.locator("main")).toContainText("Awakened");
+
+  const { body } = await call("records?table=facts&entity=example-place", "GET"), fact = body.rows[0];
+  expect((await call("records", "PATCH", { table: "facts", ids: [fact.id], values: { body: "Corrected by an editor." } })).status).toBe(200);
+  await page.goto("/archive/example-place"); await expect(page.locator("main")).toContainText("Corrected by an editor.");
+  expect((await call("records", "PATCH", { table: "facts", ids: [fact.id], editorial: "rejected" })).status).toBe(200);
+  await page.goto("/archive/example-place"); await expect(page.locator("main")).not.toContainText("Corrected by an editor.");
+  for (const table of ["facts", "entities"]) for (const r of (await call(`records?table=${table}&entity=example-place`, "GET")).body.rows) await call("records", "DELETE", { table, id: r.id });
+  await call("records", "DELETE", { table: "entities", id: "example-person" });
+  expect((await page.goto("/archive/example-person"))!.status()).toBe(404);
+});

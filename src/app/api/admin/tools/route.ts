@@ -28,7 +28,7 @@ export const POST = route(z.discriminatedUnion("action", [
     const { action: _, ...rest } = b, row = { ...rest, edited: true }; // later imports leave a moved marker alone
     await sql`insert into map_placements ${sql(row)} on conflict (entity_id) do update set ${sql(row)}`;
   } else if (b.action === "event") {
-    const { action: _, ...row } = b;
+    const { action: _, ...rest } = b, row = { ...rest, edited: true };
     await sql`insert into event_details ${sql(row)} on conflict (entity_id) do update set ${sql(row)}`;
   } else {
     const bytes = Buffer.from(b.data, "base64");

@@ -86,7 +86,7 @@ export async function importDataset(sql: Sql, d: DatasetInput, opts: { origin: s
       for (const e of d.entities) {
         if (e.event) {
           const row = { entity_id: e.id, lane: e.event.lane, chapter_start: e.event.start ?? null, chapter_end: e.event.end ?? null, chrono_order: e.event.order ?? null, chrono_label: e.event.label ?? null, chrono_certainty: e.event.certainty };
-          await tx`insert into event_details ${tx(row)} on conflict (entity_id) do update set ${tx(row)}`;
+          await tx`insert into event_details ${tx(row)} on conflict (entity_id) do update set ${tx(row)} where not event_details.edited`;
         }
         if (e.map) {
           const row = { entity_id: e.id, map: e.map.map, x: e.map.x, y: e.map.y, radius: e.map.r ?? null, layer: e.map.layer, precision: e.map.precision, note: e.map.note ?? null };

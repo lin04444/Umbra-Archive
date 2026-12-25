@@ -35,9 +35,8 @@ test("reveal mode shows sealed records and opens one at a time", async ({ page }
   await readerAt(page, 100, "reveal");
   await page.goto("/characters");
   const sealed = page.getByRole("button", { name: /reveal ch/i }).first();
-  await expect(sealed).toBeVisible();
-  const text = await sealed.innerText(); expect(text).toContain("Sealed entry");
-  await sealed.click(); await expect(page.getByRole("button", { name: text }).first()).not.toHaveText(text, { timeout: 5000 }).catch(() => {});
+  const count = await page.getByText("Sealed entry").count(); expect(count).toBeGreaterThan(50);
+  await sealed.click(); await expect(page.getByText("Sealed entry")).toHaveCount(count - 1);
   await readerAt(page, 100, "strict"); await page.goto("/characters");
   await expect(page.getByText("Sealed entry")).toHaveCount(0); await expect(page.getByText("Beyond your chapter")).toHaveCount(0);
 });

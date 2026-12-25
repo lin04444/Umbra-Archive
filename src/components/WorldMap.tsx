@@ -35,6 +35,8 @@ export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties
   const [world, setWorld] = useState(first?.map ?? worlds[0][0]), [off, setOff] = useState<string[]>([]), [on, setOn] = useState<Place | null>(first ?? null), [q, setQ] = useState(""), [lines, setLines] = useState(true), [asOf, setAsOf] = useState(limit);
   const [view, setView] = useState(first ? { x: first.x - 250, y: first.y - 160, w: 500 } : frame(places, worlds[0][0]));
   const svg = useRef<SVGSVGElement>(null), box = useRef<HTMLDivElement>(null), pointers = useRef(new Map<number, { x: number; y: number }>()), moved = useRef(0);
+  const [size, setSize] = useState(1000);
+  useEffect(() => { const o = new ResizeObserver(([e]) => setSize(Math.min(e.contentRect.width, e.contentRect.height / 0.64) || 1000)); o.observe(box.current!); return () => o.disconnect(); }, []);
   useEffect(() => setAsOf(limit), [limit]);
   const here = useMemo(() => places.filter((p) => p.map === world && p.revealed_at <= asOf), [places, world, asOf]);
   const shown = here.filter((p) => !off.includes(p.layer)), layers = Object.keys(LAYERS).filter((l) => places.some((p) => p.map === world && p.layer === l));
@@ -50,7 +52,7 @@ export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties
   }, []);
   const focus = (p: Place) => { setWorld(p.map); setOn(p); setOff((o) => o.filter((l) => l !== p.layer)); const w = p.radius ? Math.max(260, p.radius * 3.4) : 420; setView({ w, x: p.x - w / 2, y: p.y - (w * H) / 2 }); };
   const found = q.length > 1 ? places.filter((p) => p.revealed_at <= asOf && p.name.toLowerCase().includes(q.toLowerCase())).slice(0, 7) : [];
-  const px = view.w / 1000; // keeps labels the same size on screen
+  const px = view.w / size; // keeps labels the same size on screen
 
   // Labels that would cover another label wait until the reader zooms in or selects the place.
   const labelled = new Set<string>(), taken: number[][] = shown.filter((p) => p.radius).map((p) => { const w = p.name.length * px * 4.4, y = p.y - p.radius! * 0.78 + px * 20; return [p.x - w, y - px * 10, p.x + w, y + px * 10]; });

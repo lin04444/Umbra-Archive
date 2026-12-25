@@ -40,7 +40,7 @@ function Graph({ nodes, edges, focus }: { nodes: GNode[]; edges: GEdge[]; focus?
     if (path) return path.nodes;
     if (all) return busiest.filter((id) => adj.has(id)).slice(0, 260);
     const out = new Set<string>();
-    for (const id of open) { if (!kinds.includes(byId.get(id)!.kind)) continue; out.add(id); [...(adj.get(id) ?? [])].sort((a, b) => busiest.indexOf(a) - busiest.indexOf(b)).slice(0, full.includes(id) ? 90 : open.length > 1 ? 14 : 22).forEach((x) => out.add(x)); }
+    for (const id of open) { if (!kinds.includes(byId.get(id)!.kind)) continue; out.add(id); [...(adj.get(id) ?? [])].sort((a, b) => busiest.indexOf(a) - busiest.indexOf(b)).slice(0, full.includes(id) ? 90 : innerWidth < 640 ? 9 : open.length > 1 ? 14 : 22).forEach((x) => out.add(x)); }
     return [...out];
   }, [path, all, open, full, adj, busiest, kinds, byId]);
 

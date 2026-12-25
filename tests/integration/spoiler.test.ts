@@ -135,4 +135,14 @@ describe("import", () => {
     d.entities[0].links.push({ to: "nobody", type: "friend_of" });
     expect((await importDataset(owner, d, { origin: "test" })).status).toBe("rejected");
   });
+  it("moves markers with the dataset, but not one an administrator placed", async () => {
+    const d = loadDataset("data/demo"), e = d.entities.find((x) => x.map)!;
+    const x = async () => (await owner`select x from map_placements where entity_id = ${e.id}`)[0].x;
+    await importDataset(owner, d, { origin: "test" });
+    e.map!.x += 40; await importDataset(owner, d, { origin: "test" });
+    expect(await x()).toBe(e.map!.x);
+    await owner`update map_placements set x = 7, edited = true where entity_id = ${e.id}`;
+    await importDataset(owner, d, { origin: "test" });
+    expect(await x()).toBe(7);
+  });
 });
