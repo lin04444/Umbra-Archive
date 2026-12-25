@@ -1,0 +1,27 @@
+[
+ { "id": "demo-wanderer", "kind": "character", "ch": 1, "basis": "editorial", "src": "demo", "featured": true,
+   "names": [{ "name": "Demo Wanderer" }, { "name": "Keeper of Tests", "type": "title", "ch": 150 }],
+   "states": { "rank": [{ "v": "Dormant", "until": 50 }, { "v": "Awakened", "ch": 50, "until": 200 }, { "v": "Ascended", "ch": 200 }] },
+   "facts": [
+     { "s": "overview", "b": "An invented traveller used to check that the archive works." },
+     { "s": "biography", "b": "Crosses the invented bridge and finds a brass compass.", "ch": 40 },
+     { "s": "biography", "b": "Believed to be the last of the invented order.", "ch": 60, "until": 180 },
+     { "s": "biography", "b": "SECRET-TWO-HUNDRED: learns that the order survived.", "ch": 200 }],
+   "links": [
+     { "to": "demo-order", "type": "member_of", "ch": 60, "until": 200 },
+     { "to": "demo-rival", "type": "opposed_to", "ch": 120 },
+     { "to": "demo-compass", "type": "owns", "ch": 40 }] },
+ { "id": "demo-rival", "kind": "character", "ch": 120, "basis": "editorial", "src": "demo",
+   "names": [{ "name": "Demo Rival" }, { "name": "Unmasked Demo Rival", "ch": 250 }],
+   "facts": [{ "s": "overview", "b": "An invented opponent who appears late." }] },
+ { "id": "demo-order", "kind": "faction", "ch": 60, "basis": "editorial", "src": "demo", "names": [{ "name": "Demo Order" }],
+   "facts": [{ "s": "overview", "b": "An invented order with no canonical counterpart." }] },
+ { "id": "demo-compass", "kind": "memory", "ch": 40, "basis": "editorial", "src": "demo", "names": [{ "name": "Demo Compass" }],
+   "states": { "rank": [{ "v": "Awakened" }], "tier": [{ "v": "II" }], "type": [{ "v": "Tool" }] },
+   "facts": [{ "s": "overview", "b": "A brass compass that points to passing tests." }] },
+ { "id": "demo-harbour", "kind": "location", "ch": 1, "basis": "editorial", "src": "demo", "names": [{ "name": "Demo Harbour" }],
+   "facts": [{ "s": "overview", "b": "An invented harbour." }], "map": { "map": "waking-world", "x": 300, "y": 300, "layer": "settlement" } },
+ { "id": "demo-duel", "kind": "event", "ch": 120, "basis": "editorial", "src": "demo", "names": [{ "name": "Demo Duel" }],
+   "facts": [{ "s": "overview", "b": "The invented traveller meets an invented rival." }], "event": { "lane": "story", "start": 120, "end": 130 },
+   "links": [{ "to": "demo-harbour", "type": "took_place_at" }] }
+]

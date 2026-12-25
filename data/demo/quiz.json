@@ -1,0 +1,1 @@
+[{ "id": "demo-1", "category": "memories", "difficulty": 1, "prompt": "What is the Demo Compass made of?", "choices": ["Brass", "Glass", "Bone"], "answer": 0, "explanation": "The demonstration record says brass.", "ch": 40, "entity": "demo-compass", "src": "demo" }]
