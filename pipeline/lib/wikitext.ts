@@ -41,7 +41,7 @@ export function plain(s: string): string {
   return s.replace(/<ref[^>]*\/>/gi, "").replace(/<ref[\s\S]*?<\/ref>/gi, "").replace(/<gallery[\s\S]*?<\/gallery>/gi, "").replace(/<nowiki\s*\/>/gi, "")
     .replace(/\{\{(?:c|s|small|tooltip|color|tooltipS|tooltiprune)\|([^{}]*)\}\}/gi, (_, x: string) => x.split("|")[0]).replace(/\{\{[^{}]*\}\}/g, "")
     .replace(/\[\[(?:File|Image):[^\]]*\]\]/gi, "").replace(/\[\[(?:[^\]|]*\|)?([^\]]*)\]\]/g, "$1").replace(/\[https?:\S+ ([^\]]*)\]/g, "$1")
-    .replace(/'{2,}/g, "").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
+    .replace(/<br\s*\/?>/gi, " ").replace(/'{2,}/g, "").replace(/<[^>]+>/g, "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/\s+/g, " ").trim();
 }
 /** A list field: one entry per bullet, line or <br>. */
 export function values(raw: string | undefined, refs: Map<string, string>): Value[] {

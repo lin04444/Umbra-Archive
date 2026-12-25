@@ -1,0 +1,4240 @@
+[
+ {
+  "id": "altar-of-denial",
+  "kind": "memory",
+  "ch": 1675,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1675",
+  "names": [
+   {
+    "name": "Altar of Denial",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1675.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1675"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "anankes-mantle",
+  "kind": "memory",
+  "ch": 1341,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1341",
+  "names": [
+   {
+    "name": "Ananke's Mantle",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1342,
+     "basis": "cited",
+     "loc": "Chapter 1342"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 1342,
+     "basis": "cited",
+     "loc": "Chapter 1342"
+    }
+   ],
+   "type": [
+    {
+     "v": "Garment",
+     "ch": 1342,
+     "basis": "cited",
+     "loc": "Chapter 1342"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Enduring",
+     "ch": 1342,
+     "basis": "cited",
+     "loc": "Chapter 1342"
+    },
+    {
+     "v": "Concealing",
+     "ch": 1342,
+     "basis": "cited",
+     "loc": "Chapter 1342"
+    },
+    {
+     "v": "Tasteless",
+     "ch": 1342,
+     "basis": "cited",
+     "loc": "Chapter 1342"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1341.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1341"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent Memory of tier I.",
+    "src": "umbra",
+    "ch": 1342,
+    "basis": "cited",
+    "loc": "Chapter 1342"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "autumn-leaf",
+  "kind": "memory",
+  "ch": 392,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 392",
+  "names": [
+   {
+    "name": "Autumn Leaf",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 392.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 392"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "azure-blade",
+  "kind": "memory",
+  "ch": 33,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 33",
+  "names": [
+   {
+    "name": "Azure Blade",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 34,
+     "basis": "cited",
+     "loc": "Chapter 34"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 34,
+     "basis": "cited",
+     "loc": "Chapter 34"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 72,
+     "basis": "cited",
+     "loc": "Chapter 72"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 33.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 33"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened weapon.",
+    "src": "umbra",
+    "ch": 34,
+    "basis": "cited",
+    "loc": "Chapter 34"
+   }
+  ],
+  "links": [
+   {
+    "to": "carapace-scavenger",
+    "type": "derived_from",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 33"
+   }
+  ]
+ },
+ {
+  "id": "bag-of-withholding",
+  "kind": "memory",
+  "ch": 1960,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1960",
+  "names": [
+   {
+    "name": "Bag of Withholding",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 1960,
+     "basis": "cited",
+     "loc": "Chapter 1960"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1960.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1960"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended Memory.",
+    "src": "umbra",
+    "ch": 1960,
+    "basis": "cited",
+    "loc": "Chapter 1960"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "beast-locket",
+  "kind": "memory",
+  "ch": 1482,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1482",
+  "names": [
+   {
+    "name": "Beast Locket",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Effie’s arsenal in chapter 1482.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1482"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "beast-of-prey",
+  "kind": "memory",
+  "ch": 1845,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1845",
+  "names": [
+   {
+    "name": "Beast of Prey",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 2038,
+     "basis": "cited",
+     "loc": "Chapter 2038"
+    }
+   ],
+   "tier": [
+    {
+     "v": "III",
+     "ch": 2038,
+     "basis": "cited",
+     "loc": "Chapter 2038"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 2038,
+     "basis": "cited",
+     "loc": "Chapter 2038"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Rain’s arsenal in chapter 1845.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1845"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened weapon of tier III.",
+    "src": "umbra",
+    "ch": 2038,
+    "basis": "cited",
+    "loc": "Chapter 2038"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "belated-apology",
+  "kind": "memory",
+  "ch": 1606,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1606",
+  "names": [
+   {
+    "name": "Belated Apology",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1606"
+    }
+   ],
+   "tier": [
+    {
+     "v": "IV",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1606"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Roan’s arsenal in chapter 1840.",
+    "src": "umbra",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "Chapter 1606"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent Memory of tier IV.",
+    "src": "umbra",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1606"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "bitter-cusp",
+  "kind": "memory",
+  "ch": 922,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 922",
+  "names": [
+   {
+    "name": "Bitter Cusp",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 923,
+     "basis": "cited",
+     "loc": "Chapter 923"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 923,
+     "basis": "cited",
+     "loc": "Chapter 923"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 923,
+     "basis": "cited",
+     "loc": "Chapter 923"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 922.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 922"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended tool of tier I.",
+    "src": "umbra",
+    "ch": 923,
+    "basis": "cited",
+    "loc": "Chapter 923"
+   }
+  ],
+  "links": [
+   {
+    "to": "black-tongues",
+    "type": "derived_from",
+    "ch": 922,
+    "basis": "cited",
+    "loc": "Chapter 922"
+   }
+  ]
+ },
+ {
+  "id": "blackhorn-bow",
+  "kind": "memory",
+  "ch": 550,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 550",
+  "names": [
+   {
+    "name": "Blackhorn Bow",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Kai’s arsenal in chapter 550.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 550"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "blessing",
+  "kind": "memory",
+  "ch": 2060,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2060",
+  "names": [
+   {
+    "name": "Blessing",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 2060,
+     "basis": "cited",
+     "loc": "Chapter 2060"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Shadowbound Relic",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2060"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 2060,
+     "basis": "cited",
+     "loc": "Chapter 2060"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 2260.",
+    "src": "umbra",
+    "ch": 2260,
+    "basis": "cited",
+    "loc": "Chapter 2060"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "blood-arrow",
+  "kind": "memory",
+  "ch": 203,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 203",
+  "names": [
+   {
+    "name": "Blood Arrow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 204,
+     "basis": "cited",
+     "loc": "Chapter 204"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 204,
+     "basis": "cited",
+     "loc": "Chapter 204"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 204,
+     "basis": "cited",
+     "loc": "Chapter 204"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Rain of Blood",
+     "ch": 204,
+     "basis": "cited",
+     "loc": "Chapter 204"
+    },
+    {
+     "v": "Restitution",
+     "ch": 204,
+     "basis": "cited",
+     "loc": "Chapter 204"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 203.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 203"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier I.",
+    "src": "umbra",
+    "ch": 204,
+    "basis": "cited",
+    "loc": "Chapter 204"
+   }
+  ],
+  "links": [
+   {
+    "to": "corpse-eater",
+    "type": "derived_from",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 203"
+   }
+  ]
+ },
+ {
+  "id": "blood-blossom",
+  "kind": "memory",
+  "ch": 242,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 242",
+  "names": [
+   {
+    "name": "Blood Blossom",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ],
+   "tier": [
+    {
+     "v": "II",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ],
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Flower of Evil.",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 242.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 242"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened charm of tier II.",
+    "src": "umbra",
+    "ch": 242,
+    "basis": "cited",
+    "loc": "Chapter 242"
+   }
+  ],
+  "links": [
+   {
+    "to": "blood-flower",
+    "type": "derived_from",
+    "ch": 242,
+    "basis": "cited",
+    "loc": "Chapter 242"
+   }
+  ]
+ },
+ {
+  "id": "bone-singer",
+  "kind": "memory",
+  "ch": 848,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 848",
+  "names": [
+   {
+    "name": "Bone Singer",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 848"
+   }
+  ],
+  "links": [
+   {
+    "to": "red-colosseum",
+    "type": "derived_from",
+    "ch": 848,
+    "basis": "cited",
+    "loc": "Chapter 848"
+   }
+  ]
+ },
+ {
+  "id": "broken-oath",
+  "kind": "memory",
+  "ch": 328,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 328",
+  "names": [
+   {
+    "name": "Broken Oath",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 376,
+     "basis": "cited",
+     "loc": "Chapter 376"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 376,
+     "basis": "cited",
+     "loc": "Chapter 376"
+    }
+   ],
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 376,
+     "basis": "cited",
+     "loc": "Chapter 376"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Oathbreaker",
+     "ch": 376,
+     "basis": "cited",
+     "loc": "Chapter 376"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1026,
+     "basis": "cited",
+     "loc": "Chapter 1026"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 328.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 328"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened charm of tier I.",
+    "src": "umbra",
+    "ch": 376,
+    "basis": "cited",
+    "loc": "Chapter 376"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "condemnation-memory",
+  "kind": "memory",
+  "ch": 2095,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2095",
+  "names": [
+   {
+    "name": "Condemnation",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Anvil’s arsenal in chapter 2095.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2095"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "covetous-coffer",
+  "kind": "memory",
+  "ch": 427,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 427",
+  "names": [
+   {
+    "name": "Covetous Coffer",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    }
+   ],
+   "tier": [
+    {
+     "v": "IV",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Mendacious Coffer",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    },
+    {
+     "v": "Capacious Chest",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    },
+    {
+     "v": "Locomotive Chiffonier",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    },
+    {
+     "v": "Lurid Trunk",
+     "ch": 428,
+     "basis": "cited",
+     "loc": "Chapter 428"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 427.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 427"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended tool of tier IV.",
+    "src": "umbra",
+    "ch": 428,
+    "basis": "cited",
+    "loc": "Chapter 428"
+   }
+  ],
+  "links": [
+   {
+    "to": "mordant-mimic",
+    "type": "derived_from",
+    "ch": 427,
+    "basis": "cited",
+    "loc": "Chapter 427"
+   }
+  ]
+ },
+ {
+  "id": "crown-of-dawn",
+  "kind": "memory",
+  "ch": 1343,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1343",
+  "names": [
+   {
+    "name": "Crown of Dawn",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1343.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1343"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "crown-of-twilight",
+  "kind": "memory",
+  "ch": 1279,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1279",
+  "names": [
+   {
+    "name": "Crown of Twilight",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Supreme",
+     "ch": 1288,
+     "basis": "cited",
+     "loc": "Chapter 1288"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 1288,
+     "basis": "cited",
+     "loc": "Chapter 1288"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 1288,
+     "basis": "cited",
+     "loc": "Chapter 1288"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Legacy of Twilight",
+     "ch": 1289,
+     "basis": "cited",
+     "loc": "Chapter 1289"
+    },
+    {
+     "v": "King's Resentment",
+     "ch": 1289,
+     "basis": "cited",
+     "loc": "Chapter 1289"
+    },
+    {
+     "v": "Royal Promise",
+     "ch": 1289,
+     "basis": "cited",
+     "loc": "Chapter 1289"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1279.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1279"
+   },
+   {
+    "s": "description",
+    "b": "A Supreme tool of tier I.",
+    "src": "umbra",
+    "ch": 1288,
+    "basis": "cited",
+    "loc": "Chapter 1288"
+   }
+  ],
+  "links": [
+   {
+    "to": "daeron-of-the-twilight-sea-2",
+    "type": "derived_from",
+    "ch": 1279,
+    "basis": "cited",
+    "loc": "Chapter 1279"
+   }
+  ]
+ },
+ {
+  "id": "cruel-sight",
+  "kind": "memory",
+  "ch": 413,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 413",
+  "names": [
+   {
+    "name": "Cruel Sight",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    }
+   ],
+   "tier": [
+    {
+     "v": "IV",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Shapeshifter",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    },
+    {
+     "v": "Light Eater",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    },
+    {
+     "v": "Ghost Blade",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    },
+    {
+     "v": "Dark Mirror",
+     "ch": 416,
+     "basis": "cited",
+     "loc": "Chapter 416"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 413.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 413"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier IV.",
+    "src": "umbra",
+    "ch": 416,
+    "basis": "cited",
+    "loc": "Chapter 416"
+   }
+  ],
+  "links": [
+   {
+    "to": "mirror-beast",
+    "type": "derived_from",
+    "ch": 413,
+    "basis": "cited",
+    "loc": "Chapter 413"
+   }
+  ]
+ },
+ {
+  "id": "curse",
+  "kind": "memory",
+  "ch": 2572,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2572",
+  "names": [
+   {
+    "name": "Curse",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 2572,
+     "basis": "cited",
+     "loc": "Chapter 2572"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Shadowbound Relic",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2573"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 2573,
+     "basis": "cited",
+     "loc": "Chapter 2573"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One half of the pair of swords Sunny carries against the Sovereigns’ successors.",
+    "src": "umbra",
+    "ch": 2572,
+    "basis": "cited",
+    "loc": "Chapter 2572"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dark-shaper",
+  "kind": "memory",
+  "ch": 1246,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1246",
+  "names": [
+   {
+    "name": "Dark Shaper",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1247,
+     "basis": "cited",
+     "loc": "Chapter 1247"
+    }
+   ],
+   "tier": [
+    {
+     "v": "IV",
+     "ch": 1247,
+     "basis": "cited",
+     "loc": "Chapter 1247"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 1247,
+     "basis": "cited",
+     "loc": "Chapter 1247"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1246.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1246"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent tool of tier IV.",
+    "src": "umbra",
+    "ch": 1247,
+    "basis": "cited",
+    "loc": "Chapter 1247"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dark-wing",
+  "kind": "memory",
+  "ch": 242,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 242",
+  "names": [
+   {
+    "name": "Dark Wing",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ],
+   "type": [
+    {
+     "v": "Garment",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Glide",
+     "ch": 242,
+     "basis": "cited",
+     "loc": "Chapter 242"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Cassia’s arsenal in chapter 242.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 242"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened Memory of tier I.",
+    "src": "umbra",
+    "ch": 242,
+    "basis": "cited",
+    "loc": "Chapter 242"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "definitely-not-me",
+  "kind": "memory",
+  "ch": 1685,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1685",
+  "names": [
+   {
+    "name": "Definitely Not Me",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1685.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1685"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dire-warning",
+  "kind": "memory",
+  "ch": 1675,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1675",
+  "names": [
+   {
+    "name": "Dire Warning",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1675.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1675"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dont-cut-yourself",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "Don't Cut Yourself",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dream-blade",
+  "kind": "memory",
+  "ch": 353,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 353",
+  "names": [
+   {
+    "name": "Dream Blade",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Dormant",
+     "ch": 1879,
+     "basis": "cited",
+     "loc": "Chapter 1879"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 1879,
+     "basis": "cited",
+     "loc": "Chapter 1879"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 2054,
+     "basis": "cited",
+     "loc": "Chapter 2054"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 353.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 353"
+   },
+   {
+    "s": "description",
+    "b": "A Dormant weapon of tier I.",
+    "src": "umbra",
+    "ch": 2054,
+    "basis": "cited",
+    "loc": "Chapter 1879"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dream-flower",
+  "kind": "memory",
+  "ch": 1470,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1470",
+  "names": [
+   {
+    "name": "Dream Flower",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1470,
+     "basis": "cited",
+     "loc": "Chapter 1470"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 1470,
+     "basis": "cited",
+     "loc": "Chapter 1470"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Given Promise",
+     "ch": 1470,
+     "basis": "cited",
+     "loc": "Chapter 1470"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1470,
+     "basis": "cited",
+     "loc": "Chapter 1470"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1470.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1470"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent Memory of tier I.",
+    "src": "umbra",
+    "ch": 1470,
+    "basis": "cited",
+    "loc": "Chapter 1470"
+   }
+  ],
+  "links": [
+   {
+    "to": "wind-flower-saint",
+    "type": "derived_from",
+    "ch": 1470,
+    "basis": "cited",
+    "loc": "Chapter 1470"
+   }
+  ]
+ },
+ {
+  "id": "drop-of-ichor",
+  "kind": "memory",
+  "ch": 81,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 81",
+  "names": [
+   {
+    "name": "Drop of Ichor",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 81.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 81"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dusk-shard",
+  "kind": "memory",
+  "ch": 260,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 260",
+  "names": [
+   {
+    "name": "Dusk Shard",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 261,
+     "basis": "cited",
+     "loc": "Chapter 261"
+    }
+   ],
+   "tier": [
+    {
+     "v": "II",
+     "ch": 261,
+     "basis": "cited",
+     "loc": "Chapter 261"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 261,
+     "basis": "cited",
+     "loc": "Chapter 261"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Indomitable",
+     "ch": 261,
+     "basis": "cited",
+     "loc": "Chapter 261"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1220,
+     "basis": "cited",
+     "loc": "Chapter 1220"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 260.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 260"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier II.",
+    "src": "umbra",
+    "ch": 261,
+    "basis": "cited",
+    "loc": "Chapter 261"
+   }
+  ],
+  "links": [
+   {
+    "to": "cursed-herald",
+    "type": "derived_from",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 260"
+   }
+  ]
+ },
+ {
+  "id": "dying-wish",
+  "kind": "memory",
+  "ch": 728,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 728",
+  "names": [
+   {
+    "name": "Dying Wish",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 730,
+     "basis": "cited",
+     "loc": "Chapter 730"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 730,
+     "basis": "cited",
+     "loc": "Chapter 730"
+    }
+   ],
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 730,
+     "basis": "cited",
+     "loc": "Chapter 730"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Death Wish",
+     "ch": 730,
+     "basis": "cited",
+     "loc": "Chapter 730"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 728.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 728"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent charm of tier I.",
+    "src": "umbra",
+    "ch": 730,
+    "basis": "cited",
+    "loc": "Chapter 730"
+   }
+  ],
+  "links": [
+   {
+    "to": "solvane",
+    "type": "derived_from",
+    "ch": 728,
+    "basis": "cited",
+    "loc": "Chapter 728"
+   }
+  ]
+ },
+ {
+  "id": "endless-spring",
+  "kind": "memory",
+  "ch": 36,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 36",
+  "names": [
+   {
+    "name": "Endless Spring",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Dormant",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "tier": [
+    {
+     "v": "IV",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Gift of Water",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    },
+    {
+     "v": "Blessing of Flesh",
+     "ch": 1473,
+     "basis": "cited",
+     "loc": "Chapter 1473"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Cassia’s arsenal in chapter 36.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 36"
+   },
+   {
+    "s": "description",
+    "b": "A Dormant tool of tier IV.",
+    "src": "umbra",
+    "ch": 104,
+    "basis": "cited",
+    "loc": "Chapter 104"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "essence-pearl",
+  "kind": "memory",
+  "ch": 974,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 974",
+  "names": [
+   {
+    "name": "Essence Pearl",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 974.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 974"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "essence-quiver",
+  "kind": "memory",
+  "ch": 2038,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2038",
+  "names": [
+   {
+    "name": "Essence Quiver",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 2038,
+     "basis": "cited",
+     "loc": "Chapter 2038"
+    }
+   ],
+   "tier": [
+    {
+     "v": "II",
+     "ch": 2038,
+     "basis": "cited",
+     "loc": "Chapter 2038"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 2038,
+     "basis": "cited",
+     "loc": "Chapter 2038"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Rain’s arsenal in chapter 2038.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2038"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened tool of tier II.",
+    "src": "umbra",
+    "ch": 2038,
+    "basis": "cited",
+    "loc": "Chapter 2038"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "evening-star",
+  "kind": "memory",
+  "ch": 2392,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2392",
+  "names": [
+   {
+    "name": "Evening Star",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 2720.",
+    "src": "umbra",
+    "ch": 2720,
+    "basis": "cited",
+    "loc": "Chapter 2392"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "evertwine",
+  "kind": "memory",
+  "ch": 353,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 353",
+  "names": [
+   {
+    "name": "Evertwine",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Cassia’s arsenal in chapter 353.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 353"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "evil-eye",
+  "kind": "memory",
+  "ch": 848,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 848",
+  "names": [
+   {
+    "name": "Evil Eye",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 848"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "extraordinary-rock",
+  "kind": "memory",
+  "ch": 96,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 96",
+  "names": [
+   {
+    "name": "Extraordinary Rock",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Not Really",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 96.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 96"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened tool of tier I.",
+    "src": "umbra",
+    "ch": 104,
+    "basis": "cited",
+    "loc": "Chapter 104"
+   }
+  ],
+  "links": [
+   {
+    "to": "rolling-stone",
+    "type": "derived_from",
+    "ch": 123,
+    "basis": "cited",
+    "loc": "Chapter 123"
+   }
+  ]
+ },
+ {
+  "id": "falling-ash",
+  "kind": "memory",
+  "ch": 1246,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1246",
+  "names": [
+   {
+    "name": "Falling Ash",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1246.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1246"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "full-quiver",
+  "kind": "memory",
+  "ch": 550,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 550",
+  "names": [
+   {
+    "name": "Full Quiver",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Kai’s arsenal in chapter 550.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 550"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "green-canteen",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "Green Canteen",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "handy-bracelet",
+  "kind": "memory",
+  "ch": 1592,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1592",
+  "names": [
+   {
+    "name": "Handy Bracelet",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1840.",
+    "src": "umbra",
+    "ch": 1840,
+    "basis": "cited",
+    "loc": "Chapter 1592"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "heavenly-burden",
+  "kind": "memory",
+  "ch": 512,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 512",
+  "names": [
+   {
+    "name": "Heavenly Burden",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ],
+   "tier": [
+    {
+     "v": "III",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Unburdened",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 512.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 512"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened tool of tier III.",
+    "src": "umbra",
+    "ch": 512,
+    "basis": "cited",
+    "loc": "Chapter 512"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "heavy-blow",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "Heavy Blow",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "in-case-of-emergency",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "In Case of Emergency",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "incessant-seeker",
+  "kind": "memory",
+  "ch": 1026,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1026",
+  "names": [
+   {
+    "name": "Incessant Seeker",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1026,
+     "basis": "cited",
+     "loc": "Chapter 1026"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1026.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1026"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "key-of-the-estuary",
+  "kind": "memory",
+  "ch": 1237,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1237",
+  "names": [
+   {
+    "name": "Key of the Estuary",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Supreme",
+     "ch": 1237,
+     "basis": "cited",
+     "loc": "Chapter 1237"
+    }
+   ],
+   "tier": [
+    {
+     "v": "VI",
+     "ch": 1237,
+     "basis": "cited",
+     "loc": "Chapter 1237"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1574,
+     "basis": "cited",
+     "loc": "Chapter 1574"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1237.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1237"
+   },
+   {
+    "s": "description",
+    "b": "A Supreme Memory of tier VI.",
+    "src": "umbra",
+    "ch": 1237,
+    "basis": "cited",
+    "loc": "Chapter 1237"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "kinslayer",
+  "kind": "memory",
+  "ch": 1525,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1525",
+  "names": [
+   {
+    "name": "Kinslayer",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1525.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1525"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "mantle-of-the-underworld",
+  "kind": "memory",
+  "ch": 173,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 173",
+  "names": [
+   {
+    "name": "Mantle of the Underworld",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 974,
+     "basis": "cited",
+     "loc": "Chapter 974"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 173.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 173"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "memory-of-fire",
+  "kind": "memory",
+  "ch": 512,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 512",
+  "names": [
+   {
+    "name": "Memory of Fire",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ],
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Scorching Heat.",
+     "ch": 512,
+     "basis": "cited",
+     "loc": "Chapter 512"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 512.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 512"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended charm of tier I.",
+    "src": "umbra",
+    "ch": 512,
+    "basis": "cited",
+    "loc": "Chapter 512"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "memory-of-ice",
+  "kind": "memory",
+  "ch": 540,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 540",
+  "names": [
+   {
+    "name": "Memory of Ice",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 540"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 540"
+    }
+   ],
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 540"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Bitter Cold.",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 540"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 540.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 540"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended charm of tier I.",
+    "src": "umbra",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 540"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "midnight-shard",
+  "kind": "memory",
+  "ch": 74,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 74",
+  "names": [
+   {
+    "name": "Midnight Shard",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 74,
+     "basis": "cited",
+     "loc": "Chapter 74"
+    }
+   ],
+   "tier": [
+    {
+     "v": "III",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 74,
+     "basis": "cited",
+     "loc": "Chapter 74"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Unbroken",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 74.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 74"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened weapon of tier III.",
+    "src": "umbra",
+    "ch": 83,
+    "basis": "cited",
+    "loc": "Chapter 74"
+   }
+  ],
+  "links": [
+   {
+    "to": "carapace-demon",
+    "type": "derived_from",
+    "ch": 74,
+    "basis": "cited",
+    "loc": "Chapter 74"
+   }
+  ]
+ },
+ {
+  "id": "mirror-of-truth",
+  "kind": "memory",
+  "ch": 1118,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1118",
+  "names": [
+   {
+    "name": "Mirror of Truth",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 1122,
+     "basis": "cited",
+     "loc": "Chapter 1122"
+    }
+   ],
+   "tier": [
+    {
+     "v": "VII",
+     "ch": 1122,
+     "basis": "cited",
+     "loc": "Chapter 1122"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 1122,
+     "basis": "cited",
+     "loc": "Chapter 1122"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Searching Reflection",
+     "ch": 1122,
+     "basis": "cited",
+     "loc": "Chapter 1122"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1569,
+     "basis": "cited",
+     "loc": "Chapter 1569"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1118.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1118"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended tool of tier VII.",
+    "src": "umbra",
+    "ch": 1122,
+    "basis": "cited",
+    "loc": "Chapter 1122"
+   }
+  ],
+  "links": [
+   {
+    "to": "defiled-seeker-of-truth",
+    "type": "derived_from",
+    "ch": 1118,
+    "basis": "cited",
+    "loc": "Chapter 1118"
+   }
+  ]
+ },
+ {
+  "id": "moonlight-shard",
+  "kind": "memory",
+  "ch": 261,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 261",
+  "names": [
+   {
+    "name": "Moonlight Shard",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 262,
+     "basis": "cited",
+     "loc": "Chapter 262"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 262,
+     "basis": "cited",
+     "loc": "Chapter 262"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 262,
+     "basis": "cited",
+     "loc": "Chapter 262"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Unseen",
+     "ch": 262,
+     "basis": "cited",
+     "loc": "Chapter 262"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 261.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 261"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier I.",
+    "src": "umbra",
+    "ch": 262,
+    "basis": "cited",
+    "loc": "Chapter 262"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "morgans-warbow",
+  "kind": "memory",
+  "ch": 547,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 547",
+  "names": [
+   {
+    "name": "Morgan's Warbow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "tier": [
+    {
+     "v": "IV",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Soul Arrows",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    },
+    {
+     "v": "Unbending",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    },
+    {
+     "v": "Burden of Peace",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    },
+    {
+     "v": "Death Dealer",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Morgan’s arsenal in chapter 547.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 547"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier IV.",
+    "src": "umbra",
+    "ch": 550,
+    "basis": "cited",
+    "loc": "Chapter 550"
+   }
+  ],
+  "links": [
+   {
+    "to": "morgan",
+    "type": "derived_from",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 547"
+   }
+  ]
+ },
+ {
+  "id": "nameless-sun-memory",
+  "kind": "memory",
+  "ch": 342,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 342",
+  "names": [
+   {
+    "name": "Nameless Sun",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 353,
+     "basis": "cited",
+     "loc": "Chapter 353"
+    }
+   ],
+   "tier": [
+    {
+     "v": "VI",
+     "ch": 353,
+     "basis": "cited",
+     "loc": "Chapter 353"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 353,
+     "basis": "cited",
+     "loc": "Chapter 353"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 342.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 342"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier VI.",
+    "src": "umbra",
+    "ch": 353,
+    "basis": "cited",
+    "loc": "Chapter 353"
+   }
+  ],
+  "links": [
+   {
+    "to": "nameless-sun",
+    "type": "derived_from",
+    "ch": 353,
+    "basis": "cited",
+    "loc": "Chapter 353"
+   }
+  ]
+ },
+ {
+  "id": "nebulous-mantle",
+  "kind": "memory",
+  "ch": 1592,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1592",
+  "names": [
+   {
+    "name": "Nebulous Mantle",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1592.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1592"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "nimble-catch",
+  "kind": "memory",
+  "ch": 974,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 974",
+  "names": [
+   {
+    "name": "Nimble Catch",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 974.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 974"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "oath-key",
+  "kind": "memory",
+  "ch": 314,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 314",
+  "names": [
+   {
+    "name": "Oath Key",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Cassia’s arsenal in chapter 314.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 314"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "derived_from",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 314"
+   }
+  ]
+ },
+ {
+  "id": "outskirts-at-noon",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "Outskirts at Noon",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "overpriced-saddle",
+  "kind": "memory",
+  "ch": 848,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 848",
+  "names": [
+   {
+    "name": "Overpriced Saddle",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 848"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "patient-avenger",
+  "kind": "memory",
+  "ch": 542,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 542",
+  "names": [
+   {
+    "name": "Patient Avenger",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "tier": [
+    {
+     "v": "III",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Tenacious",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    },
+    {
+     "v": "Burning Heart",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    },
+    {
+     "v": "Cold Steel",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 542.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 542"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier III.",
+    "src": "umbra",
+    "ch": 550,
+    "basis": "cited",
+    "loc": "Chapter 550"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "piece-de-resistance",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "Pièce de Résistance",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Rain’s arsenal in chapter 1978.",
+    "src": "umbra",
+    "ch": 1978,
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "prowling-thorn",
+  "kind": "memory",
+  "ch": 96,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 96",
+  "names": [
+   {
+    "name": "Prowling Thorn",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "tier": [
+    {
+     "v": "II",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Rose of Betrayal",
+     "ch": 104,
+     "basis": "cited",
+     "loc": "Chapter 104"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1026,
+     "basis": "cited",
+     "loc": "Chapter 1026"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 96.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 96"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened weapon of tier II.",
+    "src": "umbra",
+    "ch": 104,
+    "basis": "cited",
+    "loc": "Chapter 104"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "puppeteers-shroud",
+  "kind": "memory",
+  "ch": 15,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 15",
+  "names": [
+   {
+    "name": "Puppeteer's Shroud",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 24,
+     "basis": "cited",
+     "loc": "Chapter 24"
+    }
+   ],
+   "tier": [
+    {
+     "v": "V",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    }
+   ],
+   "type": [
+    {
+     "v": "Armor",
+     "ch": 24,
+     "basis": "cited",
+     "loc": "Chapter 24"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Enhanced Durability",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    },
+    {
+     "v": "Doubtless",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    },
+    {
+     "v": "Blessing of Spirit",
+     "ch": 1473,
+     "basis": "cited",
+     "loc": "Chapter 1473"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 15.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 15"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened armor of tier V.",
+    "src": "umbra",
+    "ch": 83,
+    "basis": "cited",
+    "loc": "Chapter 24"
+   }
+  ],
+  "links": [
+   {
+    "to": "sunnys-first-nightmare",
+    "type": "derived_from",
+    "ch": 15,
+    "basis": "cited",
+    "loc": "Chapter 15"
+   }
+  ]
+ },
+ {
+  "id": "quintessence-pearl",
+  "kind": "memory",
+  "ch": 1592,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1592",
+  "names": [
+   {
+    "name": "Quintessence Pearl",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1592.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1592"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "safety-first",
+  "kind": "memory",
+  "ch": 1961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1961",
+  "names": [
+   {
+    "name": "Safety First",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-chair",
+  "kind": "memory",
+  "ch": 848,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 848",
+  "names": [
+   {
+    "name": "Shadow Chair",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 848"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-lantern",
+  "kind": "memory",
+  "ch": 653,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 653",
+  "names": [
+   {
+    "name": "Shadow Lantern",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Divine",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 653"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 653"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 653"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Gates of Shadow",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 653"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 750.",
+    "src": "umbra",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "Chapter 653"
+   },
+   {
+    "s": "description",
+    "b": "A Divine tool of tier I.",
+    "src": "umbra",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 653"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shroud-of-graceless-dusk",
+  "kind": "memory",
+  "ch": 1021,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1021",
+  "names": [
+   {
+    "name": "Shroud of Graceless Dusk",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1022,
+     "basis": "cited",
+     "loc": "Chapter 1022"
+    }
+   ],
+   "tier": [
+    {
+     "v": "VI",
+     "ch": 1022,
+     "basis": "cited",
+     "loc": "Chapter 1022"
+    }
+   ],
+   "type": [
+    {
+     "v": "Armor",
+     "ch": 1022,
+     "basis": "cited",
+     "loc": "Chapter 1022"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1021.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1021"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent armor of tier VI.",
+    "src": "umbra",
+    "ch": 1022,
+    "basis": "cited",
+    "loc": "Chapter 1022"
+   }
+  ],
+  "links": [
+   {
+    "to": "sybil-of-the-fallen-grace",
+    "type": "derived_from",
+    "ch": 1021,
+    "basis": "cited",
+    "loc": "Chapter 1021"
+   }
+  ]
+ },
+ {
+  "id": "siege-souvenir",
+  "kind": "memory",
+  "ch": 1026,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1026",
+  "names": [
+   {
+    "name": "Siege Souvenir",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1031,
+     "basis": "cited",
+     "loc": "Chapter 1031"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1026.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1026"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "silver-bell",
+  "kind": "memory",
+  "ch": 8,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 8",
+  "names": [
+   {
+    "name": "Silver Bell",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Dormant",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    }
+   ],
+   "tier": [
+    {
+     "v": "II",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Silver Song",
+     "ch": 83,
+     "basis": "cited",
+     "loc": "Chapter 83"
+    },
+    {
+     "v": "Sonorous",
+     "ch": 695,
+     "basis": "cited",
+     "loc": "Chapter 695"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 8.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 8"
+   },
+   {
+    "s": "description",
+    "b": "A Dormant Memory of tier II.",
+    "src": "umbra",
+    "ch": 83,
+    "basis": "cited",
+    "loc": "Chapter 83"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "sin-of-solace",
+  "kind": "memory",
+  "ch": 867,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 867",
+  "names": [
+   {
+    "name": "Sin of Solace",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    }
+   ],
+   "tier": [
+    {
+     "v": "V",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Sinister Whisper",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    },
+    {
+     "v": "Perfect Jade",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    },
+    {
+     "v": "Omen of Dread",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    },
+    {
+     "v": "Hideous Truth",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    },
+    {
+     "v": "Cursed",
+     "ch": 869,
+     "basis": "cited",
+     "loc": "Chapter 869"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1576,
+     "basis": "cited",
+     "loc": "Chapter 1576"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 867.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 867"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent weapon of tier V.",
+    "src": "umbra",
+    "ch": 869,
+    "basis": "cited",
+    "loc": "Chapter 869"
+   }
+  ],
+  "links": [
+   {
+    "to": "remnant-of-the-jade-queen",
+    "type": "derived_from",
+    "ch": 867,
+    "basis": "cited",
+    "loc": "Chapter 867"
+   }
+  ]
+ },
+ {
+  "id": "somber-glaive",
+  "kind": "memory",
+  "ch": 493,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 493",
+  "names": [
+   {
+    "name": "Somber Glaive",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Jet’s arsenal in chapter 493.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 493"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "star-lantern",
+  "kind": "memory",
+  "ch": 2604,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2604",
+  "names": [
+   {
+    "name": "Star Lantern",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory first seen in chapter 2604.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2604"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "starlight-legion-armor",
+  "kind": "memory",
+  "ch": 52,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 52",
+  "names": [
+   {
+    "name": "Starlight Legion Armor",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 54,
+     "basis": "cited",
+     "loc": "Chapter 54"
+    }
+   ],
+   "type": [
+    {
+     "v": "Armor",
+     "ch": 54,
+     "basis": "cited",
+     "loc": "Chapter 54"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 52.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 52"
+   },
+   {
+    "s": "description",
+    "b": "An Awakened armor.",
+    "src": "umbra",
+    "ch": 54,
+    "basis": "cited",
+    "loc": "Chapter 54"
+   }
+  ],
+  "links": [
+   {
+    "to": "carapace-centurion",
+    "type": "derived_from",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 52"
+   }
+  ]
+ },
+ {
+  "id": "starlight-shard",
+  "kind": "memory",
+  "ch": 313,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 313",
+  "names": [
+   {
+    "name": "Starlight Shard",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Effie’s arsenal in chapter 313.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 313"
+   }
+  ],
+  "links": [
+   {
+    "to": "lord-of-the-dead",
+    "type": "derived_from",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 313"
+   }
+  ]
+ },
+ {
+  "id": "stifled-scream",
+  "kind": "memory",
+  "ch": 922,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 922",
+  "names": [
+   {
+    "name": "Stifled Scream",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 923,
+     "basis": "cited",
+     "loc": "Chapter 923"
+    }
+   ],
+   "tier": [
+    {
+     "v": "III",
+     "ch": 923,
+     "basis": "cited",
+     "loc": "Chapter 923"
+    }
+   ],
+   "type": [
+    {
+     "v": "Charm",
+     "ch": 923,
+     "basis": "cited",
+     "loc": "Chapter 923"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 922.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 922"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent charm of tier III.",
+    "src": "umbra",
+    "ch": 923,
+    "basis": "cited",
+    "loc": "Chapter 923"
+   }
+  ],
+  "links": [
+   {
+    "to": "voiceless-prelate",
+    "type": "derived_from",
+    "ch": 922,
+    "basis": "cited",
+    "loc": "Chapter 922"
+   }
+  ]
+ },
+ {
+  "id": "strike-of-thunder",
+  "kind": "memory",
+  "ch": 542,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 542",
+  "names": [
+   {
+    "name": "Strike of Thunder",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "tier": [
+    {
+     "v": "II",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "type": [
+    {
+     "v": "Weapon",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Caged Lightning",
+     "ch": 550,
+     "basis": "cited",
+     "loc": "Chapter 550"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 542.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 542"
+   },
+   {
+    "s": "description",
+    "b": "An Ascended weapon of tier II.",
+    "src": "umbra",
+    "ch": 550,
+    "basis": "cited",
+    "loc": "Chapter 550"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "testament-of-malice",
+  "kind": "memory",
+  "ch": 1675,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1675",
+  "names": [
+   {
+    "name": "Testament of Malice",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Nephis’s arsenal in chapter 1675.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1675"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "undying-chain",
+  "kind": "memory",
+  "ch": 521,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 521",
+  "names": [
+   {
+    "name": "Undying Chain",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 521,
+     "basis": "cited",
+     "loc": "Chapter 521"
+    }
+   ],
+   "tier": [
+    {
+     "v": "III",
+     "ch": 521,
+     "basis": "cited",
+     "loc": "Chapter 521"
+    }
+   ],
+   "type": [
+    {
+     "v": "Armor",
+     "ch": 521,
+     "basis": "cited",
+     "loc": "Chapter 521"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Chains of Longing",
+     "ch": 522,
+     "basis": "cited",
+     "loc": "Chapter 522"
+    },
+    {
+     "v": "Brilliant Will",
+     "ch": 522,
+     "basis": "cited",
+     "loc": "Chapter 522"
+    },
+    {
+     "v": "Undying",
+     "ch": 522,
+     "basis": "cited",
+     "loc": "Chapter 522"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 955,
+     "basis": "cited",
+     "loc": "Chapter 955"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 521.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 521"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent armor of tier III.",
+    "src": "umbra",
+    "ch": 521,
+    "basis": "cited",
+    "loc": "Chapter 521"
+   }
+  ],
+  "links": [
+   {
+    "to": "wormvine",
+    "type": "derived_from",
+    "ch": 521,
+    "basis": "cited",
+    "loc": "Chapter 521"
+   }
+  ]
+ },
+ {
+  "id": "wandering-archon-memory",
+  "kind": "memory",
+  "ch": 2896,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2896",
+  "names": [
+   {
+    "name": "Wandering Archon",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 2957,
+     "basis": "cited",
+     "loc": "Chapter 2957"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 2896.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2896"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "weavers-mask",
+  "kind": "memory",
+  "ch": 276,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 276",
+  "names": [
+   {
+    "name": "Weaver's Mask",
+    "type": "primary"
+   },
+   {
+    "name": "Mask of Weaver",
+    "type": "alias",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 276",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Divine",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 276"
+    }
+   ],
+   "tier": [
+    {
+     "v": "VII",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 276"
+    }
+   ],
+   "type": [
+    {
+     "v": "Tool",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 276"
+    }
+   ],
+   "enchantment": [
+    {
+     "v": "Mantle of Lies",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 276"
+    },
+    {
+     "v": "???] → [Where is my eye?",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 276"
+    },
+    {
+     "v": "Simple Trick",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 276"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 350.",
+    "src": "umbra",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "Chapter 276"
+   },
+   {
+    "s": "description",
+    "b": "A Divine tool of tier VII.",
+    "src": "umbra",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 276"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "weavers-needle",
+  "kind": "memory",
+  "ch": 1026,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1026",
+  "names": [
+   {
+    "name": "Weaver's Needle",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1026,
+     "basis": "cited",
+     "loc": "Chapter 1026"
+    }
+   ],
+   "tier": [
+    {
+     "v": "I",
+     "ch": 1026,
+     "basis": "cited",
+     "loc": "Chapter 1026"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Sunny’s arsenal in chapter 1026.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1026"
+   },
+   {
+    "s": "description",
+    "b": "A Transcendent Memory of tier I.",
+    "src": "umbra",
+    "ch": 1026,
+    "basis": "cited",
+    "loc": "Chapter 1026"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "zenith-shard",
+  "kind": "memory",
+  "ch": 221,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 221",
+  "names": [
+   {
+    "name": "Zenith Shard",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Memory that enters Effie’s arsenal in chapter 221.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 221"
+   }
+  ],
+  "links": []
+ }
+]

@@ -1,0 +1,350 @@
+[
+ {
+  "id": "chain-breaker",
+  "kind": "concept",
+  "ch": 1163,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1163",
+  "names": [
+   {
+    "name": "Chain Breaker",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An ancient flying ship with a sacred tree growing around its mast.",
+    "src": "umbra",
+    "ch": 1163,
+    "basis": "cited",
+    "loc": "Chapter 1163"
+   },
+   {
+    "s": "overview",
+    "b": "Repaired and named, it carries Sunny and his friends across several disasters.",
+    "src": "umbra",
+    "ch": 1163,
+    "basis": "cited",
+    "loc": "Chapter 1163"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "guiding-light",
+  "kind": "concept",
+  "ch": 1390,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1390",
+  "names": [
+   {
+    "name": "Guiding Light",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A white staff crowned with a crystal, brought into the Tomb of Ariel by the sybils.",
+    "src": "umbra",
+    "ch": 1390,
+    "basis": "cited",
+    "loc": "Chapter 1390"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "marble-shell",
+  "kind": "concept",
+  "ch": 974,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 974",
+  "names": [
+   {
+    "name": "Marble Shell",
+    "type": "primary",
+    "allow": [
+     "Marble Shell"
+    ]
+   },
+   {
+    "name": "Onyx Shell",
+    "type": "alias",
+    "ch": 1583,
+    "basis": "cited",
+    "loc": "Chapter 1583"
+   },
+   {
+    "name": "Jade Shell",
+    "type": "alias",
+    "ch": 2251,
+    "basis": "cited",
+    "loc": "Chapter 2251"
+   },
+   {
+    "name": "Shell",
+    "type": "alias",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 974",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 974.",
+    "src": "umbra",
+    "until": 975,
+    "loc": "Chapter 974"
+   },
+   {
+    "s": "overview",
+    "b": "A dormant state of the Mantle of the Underworld that makes Sunny’s skin harden under pressure.",
+    "src": "umbra",
+    "ch": 975,
+    "basis": "cited",
+    "loc": "Chapter 975"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "monster-almanach",
+  "kind": "concept",
+  "ch": 1596,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1596",
+  "names": [
+   {
+    "name": "Monster Almanach",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A yearly publication that lists every Nightmare Creature humanity has met.",
+    "src": "umbra",
+    "ch": 1596,
+    "basis": "cited",
+    "loc": "Chapter 1596"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "noctis-coin",
+  "kind": "concept",
+  "ch": 474,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 474",
+  "names": [
+   {
+    "name": "Noctis Coin",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A warm golden coin that is worth nothing in a shop and a great deal on one particular altar.",
+    "src": "umbra",
+    "ch": 474,
+    "basis": "cited",
+    "loc": "Chapter 474"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "obel-scale",
+  "kind": "concept",
+  "ch": 509,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 509",
+  "names": [
+   {
+    "name": "Obel Scale",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The spelltech that measures the signs of a coming Gate.",
+    "src": "umbra",
+    "ch": 509,
+    "basis": "cited",
+    "loc": "Chapter 509"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "quiet-dancer",
+  "kind": "concept",
+  "ch": 193,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 193",
+  "names": [
+   {
+    "name": "Quiet Dancer",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A shy, floating rapier that obeys only Cassie.",
+    "src": "umbra",
+    "ch": 193,
+    "basis": "cited",
+    "loc": "Chapter 193"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "the-exploration-report-on-everything",
+  "kind": "concept",
+  "ch": 2562,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2562",
+  "names": [
+   {
+    "name": "The Exploration Report on Everything",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 2562.",
+    "src": "umbra",
+    "until": 2563,
+    "loc": "Chapter 2562"
+   },
+   {
+    "s": "overview",
+    "b": "Sunny’s written account of nearly everything he has learned about the world.",
+    "src": "umbra",
+    "ch": 2563,
+    "basis": "cited",
+    "loc": "Chapter 2563"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "the-exploration-report-on-the-tomb-of-ariel",
+  "kind": "concept",
+  "ch": 1594,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1594",
+  "names": [
+   {
+    "name": "The Exploration Report on the Tomb of Ariel",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A research paper about the Tomb of Ariel, published anonymously by “Nobody”.",
+    "src": "umbra",
+    "ch": 1594,
+    "basis": "cited",
+    "loc": "Chapter 1594"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "well-of-souls",
+  "kind": "concept",
+  "ch": 2672,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2672",
+  "names": [
+   {
+    "name": "Well of Souls",
+    "type": "primary"
+   },
+   {
+    "name": "Dutchman",
+    "type": "alias",
+    "ch": 2672,
+    "basis": "cited",
+    "loc": "Chapter 2672"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A cursed treasure that became a ship and claimed its captain.",
+    "src": "umbra",
+    "ch": 2672,
+    "basis": "cited",
+    "loc": "Chapter 2672"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "welthes-amulet",
+  "kind": "concept",
+  "ch": 1520,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1520",
+  "names": [
+   {
+    "name": "Welthe's Amulet",
+    "type": "primary"
+   },
+   {
+    "name": "Denial Amulet",
+    "type": "alias",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1520",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A piece of steel shaped like an anvil that keeps one particular prisoner out of its wearer’s mind.",
+    "src": "umbra",
+    "ch": 1520,
+    "basis": "cited",
+    "loc": "Chapter 1520"
+   }
+  ],
+  "links": []
+ }
+]

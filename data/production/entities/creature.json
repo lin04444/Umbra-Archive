@@ -1,0 +1,5783 @@
+[
+ {
+  "id": "abjuration",
+  "kind": "creature",
+  "ch": 2437,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2437",
+  "names": [
+   {
+    "name": "Abjuration",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Cursed",
+     "ch": 2437,
+     "basis": "cited",
+     "loc": "Chapter 2437"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 2437,
+     "basis": "cited",
+     "loc": "Chapter 2437"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2437"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2437, in Godgrave.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2437"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Cursed in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 2437,
+    "basis": "cited",
+    "loc": "Chapter 2437"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "inhabits",
+    "ch": 2437,
+    "basis": "cited",
+    "loc": "Chapter 2437"
+   }
+  ]
+ },
+ {
+  "id": "absence",
+  "kind": "creature",
+  "ch": 3072,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3072",
+  "names": [
+   {
+    "name": "Absence",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 3072,
+     "basis": "cited",
+     "loc": "Chapter 3072"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 3072,
+     "basis": "cited",
+     "loc": "Chapter 3072"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3072, in Underworld.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3072"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 3072,
+    "basis": "cited",
+    "loc": "Chapter 3072"
+   }
+  ],
+  "links": [
+   {
+    "to": "underworld",
+    "type": "inhabits",
+    "ch": 3072,
+    "basis": "cited",
+    "loc": "Chapter 3072"
+   }
+  ]
+ },
+ {
+  "id": "aletes-of-the-nine",
+  "kind": "creature",
+  "ch": 2706,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2706",
+  "names": [
+   {
+    "name": "Aletes of the Nine",
+    "type": "primary"
+   },
+   {
+    "name": "Cursed Wanderer",
+    "type": "alias",
+    "ch": 2706,
+    "basis": "cited",
+    "loc": "Chapter 2706"
+   },
+   {
+    "name": "Dutchman",
+    "type": "alias",
+    "ch": 2706,
+    "basis": "cited",
+    "loc": "Chapter 2706"
+   },
+   {
+    "name": "Dutchman's Helsman",
+    "type": "alias",
+    "ch": 2706,
+    "basis": "cited",
+    "loc": "Chapter 2706"
+   },
+   {
+    "name": "Captain of the Soul of Kanakht",
+    "type": "alias",
+    "ch": 2706,
+    "basis": "cited",
+    "loc": "Chapter 2706"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 2706,
+     "basis": "cited",
+     "loc": "Chapter 2706"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 2706,
+     "basis": "cited",
+     "loc": "Chapter 2706"
+    }
+   ],
+   "type": [
+    {
+     "v": "Ghost",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2706"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2706,
+     "basis": "cited",
+     "loc": "Chapter 2706"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2706.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2706"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 2706,
+    "basis": "cited",
+    "loc": "Chapter 2706"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2706"
+   }
+  ]
+ },
+ {
+  "id": "aletheia-of-the-nine",
+  "kind": "creature",
+  "ch": 1442,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1442",
+  "names": [
+   {
+    "name": "Aletheia of the Nine",
+    "type": "primary"
+   },
+   {
+    "name": "First Seeker",
+    "type": "alias",
+    "ch": 1451,
+    "basis": "cited",
+    "loc": "Chapter 1451"
+   }
+  ],
+  "states": {
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1580,
+     "basis": "cited",
+     "loc": "Chapter 1580"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1442.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1442"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "asura-of-condemnation",
+  "kind": "creature",
+  "ch": 1674,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1674",
+  "names": [
+   {
+    "name": "Asura of Condemnation",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 1674,
+     "basis": "cited",
+     "loc": "Chapter 1674"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 1674,
+     "basis": "cited",
+     "loc": "Chapter 1674"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1674, in Godgrave.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1674"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 1674,
+    "basis": "cited",
+    "loc": "Chapter 1674"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "inhabits",
+    "ch": 1674,
+    "basis": "cited",
+    "loc": "Chapter 1674"
+   }
+  ]
+ },
+ {
+  "id": "barrow-wraiths",
+  "kind": "creature",
+  "ch": 3000,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3000",
+  "names": [
+   {
+    "name": "Barrow Wraiths",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3000, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3000"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 3000,
+    "basis": "cited",
+    "loc": "Chapter 3000"
+   }
+  ]
+ },
+ {
+  "id": "bigmaw",
+  "kind": "creature",
+  "ch": 1304,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1304",
+  "names": [
+   {
+    "name": "Bigmaw",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1304.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1304"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "black-millipede-tribe",
+  "kind": "creature",
+  "ch": 1796,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1796",
+  "names": [
+   {
+    "name": "Black Millipede Tribe",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1796"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1796.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1796"
+   }
+  ],
+  "links": [
+   {
+    "to": "burned-forest",
+    "type": "inhabits",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1796"
+   }
+  ]
+ },
+ {
+  "id": "black-ravager",
+  "kind": "creature",
+  "ch": 552,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 552",
+  "names": [
+   {
+    "name": "Black Ravager",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 552"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 552"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 552, in Chained Isles.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 552"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 552"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 552,
+    "basis": "cited",
+    "loc": "Chapter 552"
+   }
+  ]
+ },
+ {
+  "id": "black-tar",
+  "kind": "creature",
+  "ch": 628,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 628",
+  "names": [
+   {
+    "name": "Black Tar",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 628,
+     "basis": "cited",
+     "loc": "Chapter 628"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 628,
+     "basis": "cited",
+     "loc": "Chapter 628"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 628, in Kingdom of Hope.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 628"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 628,
+    "basis": "cited",
+    "loc": "Chapter 628"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "inhabits",
+    "ch": 628,
+    "basis": "cited",
+    "loc": "Chapter 628"
+   }
+  ]
+ },
+ {
+  "id": "black-tongues",
+  "kind": "creature",
+  "ch": 917,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 917",
+  "names": [
+   {
+    "name": "Black Tongues",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 917, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 917"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 917,
+    "basis": "cited",
+    "loc": "Chapter 917"
+   }
+  ]
+ },
+ {
+  "id": "black-turtle",
+  "kind": "creature",
+  "ch": 1241,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1241",
+  "names": [
+   {
+    "name": "Black Turtle",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 1241,
+     "basis": "cited",
+     "loc": "Chapter 1241"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 1241,
+     "basis": "cited",
+     "loc": "Chapter 1241"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1241"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1243,
+     "basis": "cited",
+     "loc": "Chapter 1243"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1241.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1241"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 1241,
+    "basis": "cited",
+    "loc": "Chapter 1241"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "blood-fiend",
+  "kind": "creature",
+  "ch": 97,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 97",
+  "names": [
+   {
+    "name": "Blood Fiend",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 97"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 97"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 97, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 97"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 97"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 97,
+    "basis": "cited",
+    "loc": "Chapter 97"
+   }
+  ]
+ },
+ {
+  "id": "blood-flower",
+  "kind": "creature",
+  "ch": 234,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 234",
+  "names": [
+   {
+    "name": "Blood Flower",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 235,
+     "basis": "cited",
+     "loc": "Chapter 235"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 235,
+     "basis": "cited",
+     "loc": "Chapter 235"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 234, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 234"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 235,
+    "basis": "cited",
+    "loc": "Chapter 235"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 234,
+    "basis": "cited",
+    "loc": "Chapter 234"
+   }
+  ]
+ },
+ {
+  "id": "blood-nourished-root",
+  "kind": "creature",
+  "ch": 416,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 416",
+  "names": [
+   {
+    "name": "Blood-Nourished Root",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1157,
+     "basis": "cited",
+     "loc": "Chapter 1157"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 1157,
+     "basis": "cited",
+     "loc": "Chapter 1157"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 416"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1158,
+     "basis": "cited",
+     "loc": "Chapter 1158"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 416.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 416"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 1157,
+    "basis": "cited",
+    "loc": "Chapter 1157"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 416"
+   }
+  ]
+ },
+ {
+  "id": "bone-slayer",
+  "kind": "creature",
+  "ch": 887,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 887",
+  "names": [
+   {
+    "name": "Bone Slayer",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 887,
+     "basis": "cited",
+     "loc": "Chapter 887"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 887,
+     "basis": "cited",
+     "loc": "Chapter 887"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 887, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 887"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 887,
+    "basis": "cited",
+    "loc": "Chapter 887"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 887,
+    "basis": "cited",
+    "loc": "Chapter 887"
+   }
+  ]
+ },
+ {
+  "id": "brood-of-the-devouring-cloud",
+  "kind": "creature",
+  "ch": 928,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 928",
+  "names": [
+   {
+    "name": "Brood of the Devouring Cloud",
+    "type": "primary"
+   },
+   {
+    "name": "Devouring Cloud",
+    "type": "alias",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 928",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 928,
+     "basis": "cited",
+     "loc": "Chapter 928"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 928,
+     "basis": "cited",
+     "loc": "Chapter 928"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 928"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 928.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 928"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 928,
+    "basis": "cited",
+    "loc": "Chapter 928"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 928"
+   }
+  ]
+ },
+ {
+  "id": "burrowers",
+  "kind": "creature",
+  "ch": 614,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 614",
+  "names": [
+   {
+    "name": "Burrowers",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 614, in Kingdom of Hope.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 614"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "inhabits",
+    "ch": 614,
+    "basis": "cited",
+    "loc": "Chapter 614"
+   }
+  ]
+ },
+ {
+  "id": "carapace-centurion",
+  "kind": "creature",
+  "ch": 50,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 50",
+  "names": [
+   {
+    "name": "Carapace Centurion",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 51,
+     "basis": "cited",
+     "loc": "Chapter 51"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 51,
+     "basis": "cited",
+     "loc": "Chapter 51"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 50, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 50"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 51,
+    "basis": "cited",
+    "loc": "Chapter 51"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 50,
+    "basis": "cited",
+    "loc": "Chapter 50"
+   }
+  ]
+ },
+ {
+  "id": "carapace-demon",
+  "kind": "creature",
+  "ch": 63,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 63",
+  "names": [
+   {
+    "name": "Carapace Demon",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 74,
+     "basis": "cited",
+     "loc": "Chapter 74"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 63,
+     "basis": "cited",
+     "loc": "Chapter 63"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 63"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 72,
+     "basis": "cited",
+     "loc": "Chapter 72"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 63.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 63"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 74,
+    "basis": "cited",
+    "loc": "Chapter 74"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 63"
+   }
+  ]
+ },
+ {
+  "id": "carapace-scavenger",
+  "kind": "creature",
+  "ch": 31,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 31",
+  "names": [
+   {
+    "name": "Carapace Scavenger",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 33,
+     "basis": "cited",
+     "loc": "Chapter 33"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 33,
+     "basis": "cited",
+     "loc": "Chapter 33"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 31, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 31"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 33,
+    "basis": "cited",
+    "loc": "Chapter 33"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 31,
+    "basis": "cited",
+    "loc": "Chapter 31"
+   }
+  ]
+ },
+ {
+  "id": "chain-worm",
+  "kind": "creature",
+  "ch": 402,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 402",
+  "names": [
+   {
+    "name": "Chain Worm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 402,
+     "basis": "cited",
+     "loc": "Chapter 402"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 402,
+     "basis": "cited",
+     "loc": "Chapter 402"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 402, in Chained Isles.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 402"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 402,
+    "basis": "cited",
+    "loc": "Chapter 402"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 402,
+    "basis": "cited",
+    "loc": "Chapter 402"
+   }
+  ]
+ },
+ {
+  "id": "chalice-knight",
+  "kind": "creature",
+  "ch": 1708,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1708",
+  "names": [
+   {
+    "name": "Chalice Knight",
+    "type": "primary"
+   },
+   {
+    "name": "Huntsman",
+    "type": "alias",
+    "ch": 1708,
+    "basis": "cited",
+    "loc": "Chapter 1708"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 1708,
+     "basis": "cited",
+     "loc": "Chapter 1708"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 1708,
+     "basis": "cited",
+     "loc": "Chapter 1708"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1708"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1714,
+     "basis": "cited",
+     "loc": "Chapter 1714"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1708, in Ravenheart.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1708"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 1708,
+    "basis": "cited",
+    "loc": "Chapter 1708"
+   }
+  ],
+  "links": [
+   {
+    "to": "ravenheart",
+    "type": "inhabits",
+    "ch": 1708,
+    "basis": "cited",
+    "loc": "Chapter 1708"
+   }
+  ]
+ },
+ {
+  "id": "chalice-maiden",
+  "kind": "creature",
+  "ch": 526,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 526",
+  "names": [
+   {
+    "name": "Chalice Maiden",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 526"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 526"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 526, in Chained Isles.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 526"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 526"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 526,
+    "basis": "cited",
+    "loc": "Chapter 526"
+   }
+  ]
+ },
+ {
+  "id": "cloudveil",
+  "kind": "creature",
+  "ch": 1872,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1872",
+  "names": [
+   {
+    "name": "Cloudveil",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1872, in Godgrave.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1872"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "inhabits",
+    "ch": 1872,
+    "basis": "cited",
+    "loc": "Chapter 1872"
+   }
+  ]
+ },
+ {
+  "id": "condemnation",
+  "kind": "creature",
+  "ch": 1682,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1682",
+  "names": [
+   {
+    "name": "Condemnation",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Cursed",
+     "ch": 1682,
+     "basis": "cited",
+     "loc": "Chapter 1682"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 1682,
+     "basis": "cited",
+     "loc": "Chapter 1682"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2091,
+     "basis": "cited",
+     "loc": "Chapter 2091"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1682.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1682"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Cursed in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 1682,
+    "basis": "cited",
+    "loc": "Chapter 1682"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "inhabits",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1682"
+   }
+  ]
+ },
+ {
+  "id": "corpse-eater",
+  "kind": "creature",
+  "ch": 203,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 203",
+  "names": [
+   {
+    "name": "Corpse Eater",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 203"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 203"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 203, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 203"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 203"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 203,
+    "basis": "cited",
+    "loc": "Chapter 203"
+   }
+  ]
+ },
+ {
+  "id": "corrupted-immortals",
+  "kind": "creature",
+  "ch": 2628,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2628",
+  "names": [
+   {
+    "name": "Corrupted Immortals",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 2629,
+     "basis": "cited",
+     "loc": "Chapter 2629"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2628"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2628.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2628"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2628"
+   },
+   {
+    "to": "eternal-city",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2628"
+   }
+  ]
+ },
+ {
+  "id": "creature-of-the-lake",
+  "kind": "creature",
+  "ch": 698,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 698",
+  "names": [
+   {
+    "name": "Creature of the Lake",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 698.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 698"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "inhabits",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 698"
+   }
+  ]
+ },
+ {
+  "id": "crimson-coral-golems-of-mundane-humans",
+  "kind": "creature",
+  "ch": 334,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 334",
+  "names": [
+   {
+    "name": "Crimson Coral Golems of Mundane Humans",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 334, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 334"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 334,
+    "basis": "cited",
+    "loc": "Chapter 334"
+   }
+  ]
+ },
+ {
+  "id": "crimson-coral-golems-of-the-heroes",
+  "kind": "creature",
+  "ch": 324,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 324",
+  "names": [
+   {
+    "name": "Crimson Coral Golems of the Heroes",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 324, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 324"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 324,
+    "basis": "cited",
+    "loc": "Chapter 324"
+   }
+  ]
+ },
+ {
+  "id": "cursed-herald",
+  "kind": "creature",
+  "ch": 132,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 132",
+  "names": [
+   {
+    "name": "Cursed Herald",
+    "type": "primary"
+   },
+   {
+    "name": "Spire Messenger",
+    "type": "alias",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 159",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 260,
+     "basis": "cited",
+     "loc": "Chapter 260"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 260,
+     "basis": "cited",
+     "loc": "Chapter 260"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 159"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 260,
+     "basis": "cited",
+     "loc": "Chapter 260"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 132.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 132"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 260,
+    "basis": "cited",
+    "loc": "Chapter 260"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 159"
+   }
+  ]
+ },
+ {
+  "id": "cursed-wanderer",
+  "kind": "creature",
+  "ch": 2672,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2672",
+  "names": [
+   {
+    "name": "Cursed Wanderer",
+    "type": "primary"
+   },
+   {
+    "name": "Dutchman",
+    "type": "alias",
+    "ch": 2672,
+    "basis": "cited",
+    "loc": "Chapter 2672"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 2672,
+     "basis": "cited",
+     "loc": "Chapter 2672"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 2672,
+     "basis": "cited",
+     "loc": "Chapter 2672"
+    }
+   ],
+   "type": [
+    {
+     "v": "Ghost Fleet",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2672"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2672.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2672"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 2672,
+    "basis": "cited",
+    "loc": "Chapter 2672"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2672"
+   }
+  ]
+ },
+ {
+  "id": "daeron-of-the-twilight-sea",
+  "kind": "creature",
+  "ch": 1279,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1279",
+  "names": [
+   {
+    "name": "Daeron of the Twilight Sea",
+    "type": "primary"
+   },
+   {
+    "name": "Azure Serpent",
+    "type": "alias",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1279",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 1279,
+     "basis": "cited",
+     "loc": "Chapter 1279"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 1279,
+     "basis": "cited",
+     "loc": "Chapter 1279"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1279,
+     "basis": "cited",
+     "loc": "Chapter 1279"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1279.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1279"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 1279,
+    "basis": "cited",
+    "loc": "Chapter 1279"
+   }
+  ],
+  "links": [
+   {
+    "to": "black-turtle",
+    "type": "killed",
+    "ch": 1279,
+    "basis": "cited",
+    "loc": "Chapter 1279"
+   }
+  ]
+ },
+ {
+  "id": "dark-sea",
+  "kind": "creature",
+  "ch": 30,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 30",
+  "names": [
+   {
+    "name": "Dark Sea",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 839,
+     "basis": "cited",
+     "loc": "Chapter 839"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 839,
+     "basis": "cited",
+     "loc": "Chapter 839"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 30"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 30.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 30"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 839,
+    "basis": "cited",
+    "loc": "Chapter 839"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 30"
+   }
+  ]
+ },
+ {
+  "id": "deathless",
+  "kind": "creature",
+  "ch": 2845,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2845",
+  "names": [
+   {
+    "name": "Deathless",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2845"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2845.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2845"
+   }
+  ],
+  "links": [
+   {
+    "to": "nightmare-desert",
+    "type": "inhabits",
+    "ch": 3000,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2845"
+   }
+  ]
+ },
+ {
+  "id": "defiled-herald",
+  "kind": "creature",
+  "ch": 920,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 920",
+  "names": [
+   {
+    "name": "Defiled Herald",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 920,
+     "basis": "cited",
+     "loc": "Chapter 920"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 920,
+     "basis": "cited",
+     "loc": "Chapter 920"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 920, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 920"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 920,
+    "basis": "cited",
+    "loc": "Chapter 920"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 920,
+    "basis": "cited",
+    "loc": "Chapter 920"
+   }
+  ]
+ },
+ {
+  "id": "defiled-seeker-of-truth",
+  "kind": "creature",
+  "ch": 1118,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1118",
+  "names": [
+   {
+    "name": "Defiled Seeker of Truth",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 1118,
+     "basis": "cited",
+     "loc": "Chapter 1118"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 1118,
+     "basis": "cited",
+     "loc": "Chapter 1118"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1118, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1118"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 1118,
+    "basis": "cited",
+    "loc": "Chapter 1118"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1118,
+    "basis": "cited",
+    "loc": "Chapter 1118"
+   }
+  ]
+ },
+ {
+  "id": "defiled-witness",
+  "kind": "creature",
+  "ch": 845,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 845",
+  "names": [
+   {
+    "name": "Defiled Witness",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 845,
+     "basis": "cited",
+     "loc": "Chapter 845"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 845,
+     "basis": "cited",
+     "loc": "Chapter 845"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 845, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 845"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 845,
+    "basis": "cited",
+    "loc": "Chapter 845"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 845,
+    "basis": "cited",
+    "loc": "Chapter 845"
+   }
+  ]
+ },
+ {
+  "id": "desolation",
+  "kind": "creature",
+  "ch": 3160,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3160",
+  "names": [
+   {
+    "name": "Desolation",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Cursed",
+     "ch": 3160,
+     "basis": "cited",
+     "loc": "Chapter 3160"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3160"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 3160,
+     "basis": "cited",
+     "loc": "Chapter 3160"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3160.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3160"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dread-wolf",
+  "kind": "creature",
+  "ch": 379,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 379",
+  "names": [
+   {
+    "name": "Dread Wolf",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 379"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 379"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 379, in Chained Isles.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 379"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 379"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 379,
+    "basis": "cited",
+    "loc": "Chapter 379"
+   },
+   {
+    "to": "kingdom-of-hope",
+    "type": "inhabits",
+    "ch": 701,
+    "basis": "cited",
+    "loc": "Chapter 701"
+   }
+  ]
+ },
+ {
+  "id": "drowned",
+  "kind": "creature",
+  "ch": 1345,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1345",
+  "names": [
+   {
+    "name": "Drowned",
+    "type": "primary",
+    "allow": [
+     "Drowned"
+    ]
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1345.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1345"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "fallen-wanderer-of-the-sky",
+  "kind": "creature",
+  "ch": 2769,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2769",
+  "names": [
+   {
+    "name": "Fallen Wanderer of the Sky",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 2769,
+     "basis": "cited",
+     "loc": "Chapter 2769"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 2769,
+     "basis": "cited",
+     "loc": "Chapter 2769"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2769,
+     "basis": "cited",
+     "loc": "Chapter 2769"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2769.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2769"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 2769,
+    "basis": "cited",
+    "loc": "Chapter 2769"
+   }
+  ],
+  "links": [
+   {
+    "to": "mictlan",
+    "type": "inhabits",
+    "ch": 3000,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2769"
+   }
+  ]
+ },
+ {
+  "id": "flesh-of-kanakht",
+  "kind": "creature",
+  "ch": 2654,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2654",
+  "names": [
+   {
+    "name": "Flesh of Kanakht",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 2656,
+     "basis": "cited",
+     "loc": "Chapter 2656"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 2656,
+     "basis": "cited",
+     "loc": "Chapter 2656"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2654"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2654.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2654"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Terror in class.",
+    "src": "umbra",
+    "ch": 2656,
+    "basis": "cited",
+    "loc": "Chapter 2656"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2654"
+   },
+   {
+    "to": "eternal-city",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2654"
+   }
+  ]
+ },
+ {
+  "id": "flesh-reaver",
+  "kind": "creature",
+  "ch": 232,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 232",
+  "names": [
+   {
+    "name": "Flesh Reaver",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 233,
+     "basis": "cited",
+     "loc": "Chapter 233"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 233,
+     "basis": "cited",
+     "loc": "Chapter 233"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 232, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 232"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 233,
+    "basis": "cited",
+    "loc": "Chapter 233"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 232,
+    "basis": "cited",
+    "loc": "Chapter 232"
+   }
+  ]
+ },
+ {
+  "id": "forsaken-knight",
+  "kind": "creature",
+  "ch": 272,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 272",
+  "names": [
+   {
+    "name": "Forsaken Knight",
+    "type": "primary"
+   },
+   {
+    "name": "Black Knight",
+    "type": "alias",
+    "ch": 272,
+    "basis": "cited",
+    "loc": "Chapter 272"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 272,
+     "basis": "cited",
+     "loc": "Chapter 272"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 272,
+     "basis": "cited",
+     "loc": "Chapter 272"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 272"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 272,
+     "basis": "cited",
+     "loc": "Chapter 272"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 272.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 272"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 272,
+    "basis": "cited",
+    "loc": "Chapter 272"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 272"
+   },
+   {
+    "to": "ruined-cathedral",
+    "type": "inhabits",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 272"
+   }
+  ]
+ },
+ {
+  "id": "frost-furnace",
+  "kind": "creature",
+  "ch": 1109,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1109",
+  "names": [
+   {
+    "name": "Frost Furnace",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1109,
+     "basis": "cited",
+     "loc": "Chapter 1109"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 1109,
+     "basis": "cited",
+     "loc": "Chapter 1109"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1109, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   }
+  ]
+ },
+ {
+  "id": "gargoyle",
+  "kind": "creature",
+  "ch": 608,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 608",
+  "names": [
+   {
+    "name": "Gargoyle",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 608, in Kingdom of Hope.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 608"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "inhabits",
+    "ch": 608,
+    "basis": "cited",
+    "loc": "Chapter 608"
+   }
+  ]
+ },
+ {
+  "id": "giant-red-skull-centipede",
+  "kind": "creature",
+  "ch": 3204,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3204",
+  "names": [
+   {
+    "name": "Giant Red Skull Centipede",
+    "type": "primary"
+   },
+   {
+    "name": "Giant Red Skull Centipede, Prototype One",
+    "type": "alias",
+    "ch": 3204,
+    "basis": "cited",
+    "loc": "Chapter 3204"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3204.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3204"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "heart-of-darkness",
+  "kind": "creature",
+  "ch": 940,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 940",
+  "names": [
+   {
+    "name": "Heart of Darkness",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 940"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 940.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 940"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 940"
+   }
+  ]
+ },
+ {
+  "id": "heart-of-kanakht",
+  "kind": "creature",
+  "ch": 1723,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1723",
+  "names": [
+   {
+    "name": "Heart of Kanakht",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 1723,
+     "basis": "cited",
+     "loc": "Chapter 1723"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 1723,
+     "basis": "cited",
+     "loc": "Chapter 1723"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1723"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1730,
+     "basis": "cited",
+     "loc": "Chapter 1730"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1723.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1723"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 1723,
+    "basis": "cited",
+    "loc": "Chapter 1723"
+   }
+  ],
+  "links": [
+   {
+    "to": "western-quadrant",
+    "type": "inhabits",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1723"
+   }
+  ]
+ },
+ {
+  "id": "hexblade",
+  "kind": "creature",
+  "ch": 1109,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1109",
+  "names": [
+   {
+    "name": "Hexblade",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1109,
+     "basis": "cited",
+     "loc": "Chapter 1109"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 1109,
+     "basis": "cited",
+     "loc": "Chapter 1109"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1109, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   }
+  ]
+ },
+ {
+  "id": "hideous-ruler-of-the-empty-sky",
+  "kind": "creature",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Hideous Ruler of the Empty Sky",
+    "type": "primary"
+   },
+   {
+    "name": "Dread Lord",
+    "type": "alias",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1506",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1521,
+     "basis": "cited",
+     "loc": "Chapter 1521"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 1521,
+     "basis": "cited",
+     "loc": "Chapter 1521"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1521,
+     "basis": "cited",
+     "loc": "Chapter 1521"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1309.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 1521,
+    "basis": "cited",
+    "loc": "Chapter 1521"
+   }
+  ],
+  "links": [
+   {
+    "to": "six-plagues",
+    "type": "leads",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "horror-of-the-lightless-current",
+  "kind": "creature",
+  "ch": 3078,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3078",
+  "names": [
+   {
+    "name": "Horror of the Lightless Current",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 3078,
+     "basis": "cited",
+     "loc": "Chapter 3078"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 3078,
+     "basis": "cited",
+     "loc": "Chapter 3078"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3078, in Underworld.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3078"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 3078,
+    "basis": "cited",
+    "loc": "Chapter 3078"
+   }
+  ],
+  "links": [
+   {
+    "to": "underworld",
+    "type": "inhabits",
+    "ch": 3078,
+    "basis": "cited",
+    "loc": "Chapter 3078"
+   }
+  ]
+ },
+ {
+  "id": "iron-spider",
+  "kind": "creature",
+  "ch": 220,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 220",
+  "names": [
+   {
+    "name": "Iron Spider",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 222,
+     "basis": "cited",
+     "loc": "Chapter 222"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 222,
+     "basis": "cited",
+     "loc": "Chapter 222"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 220, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 220"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 222,
+    "basis": "cited",
+    "loc": "Chapter 222"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 220,
+    "basis": "cited",
+    "loc": "Chapter 220"
+   }
+  ]
+ },
+ {
+  "id": "iron-spider-matriarch",
+  "kind": "creature",
+  "ch": 221,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 221",
+  "names": [
+   {
+    "name": "Iron Spider Matriarch",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 221, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 221"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 221,
+    "basis": "cited",
+    "loc": "Chapter 221"
+   }
+  ]
+ },
+ {
+  "id": "lord-of-the-dead",
+  "kind": "creature",
+  "ch": 200,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 200",
+  "names": [
+   {
+    "name": "Lord of the Dead",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 201,
+     "basis": "cited",
+     "loc": "Chapter 201"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 201,
+     "basis": "cited",
+     "loc": "Chapter 201"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 200, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 200"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 201,
+    "basis": "cited",
+    "loc": "Chapter 201"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 200,
+    "basis": "cited",
+    "loc": "Chapter 200"
+   }
+  ]
+ },
+ {
+  "id": "mad-prince",
+  "kind": "creature",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Mad Prince",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1309,
+     "basis": "cited",
+     "loc": "Chapter 1309"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 1309,
+     "basis": "cited",
+     "loc": "Chapter 1309"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1309.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   }
+  ],
+  "links": [
+   {
+    "to": "six-plagues",
+    "type": "member_of",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "madness-of-kanakht",
+  "kind": "creature",
+  "ch": 2688,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2688",
+  "names": [
+   {
+    "name": "Madness of Kanakht",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2688"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2688.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2688"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2688"
+   },
+   {
+    "to": "eternal-city",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2688"
+   }
+  ]
+ },
+ {
+  "id": "malignant-grave-root",
+  "kind": "creature",
+  "ch": 1095,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1095",
+  "names": [
+   {
+    "name": "Malignant Grave Root",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1095, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1095"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1095,
+    "basis": "cited",
+    "loc": "Chapter 1095"
+   }
+  ]
+ },
+ {
+  "id": "malignant-roots-sapling",
+  "kind": "creature",
+  "ch": 1089,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1089",
+  "names": [
+   {
+    "name": "Malignant Root's Sapling",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 1089,
+     "basis": "cited",
+     "loc": "Chapter 1089"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 1089,
+     "basis": "cited",
+     "loc": "Chapter 1089"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1089, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1089"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 1089,
+    "basis": "cited",
+    "loc": "Chapter 1089"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1089,
+    "basis": "cited",
+    "loc": "Chapter 1089"
+   }
+  ]
+ },
+ {
+  "id": "maw-of-kanakht",
+  "kind": "creature",
+  "ch": 1721,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1721",
+  "names": [
+   {
+    "name": "Maw of Kanakht",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1721,
+     "basis": "cited",
+     "loc": "Chapter 1721"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 1721,
+     "basis": "cited",
+     "loc": "Chapter 1721"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1721"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1721.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1721"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 1721,
+    "basis": "cited",
+    "loc": "Chapter 1721"
+   }
+  ],
+  "links": [
+   {
+    "to": "western-quadrant",
+    "type": "inhabits",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1721"
+   }
+  ]
+ },
+ {
+  "id": "minor-shard-of-the-stone-titan",
+  "kind": "creature",
+  "ch": 1031,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1031",
+  "names": [
+   {
+    "name": "Minor Shard of the Stone Titan",
+    "type": "primary"
+   },
+   {
+    "name": "Goliath",
+    "type": "alias",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1031",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 1031,
+     "basis": "cited",
+     "loc": "Chapter 1031"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 1031,
+     "basis": "cited",
+     "loc": "Chapter 1031"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1031"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1031,
+     "basis": "cited",
+     "loc": "Chapter 1031"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1031.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1031"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 1031,
+    "basis": "cited",
+    "loc": "Chapter 1031"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1031"
+   }
+  ]
+ },
+ {
+  "id": "mirror-beast",
+  "kind": "creature",
+  "ch": 413,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 413",
+  "names": [
+   {
+    "name": "Mirror Beast",
+    "type": "primary"
+   },
+   {
+    "name": "Beastie",
+    "type": "alias",
+    "ch": 414,
+    "basis": "cited",
+    "loc": "Chapter 414"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Reflection",
+     "ch": 413,
+     "basis": "cited",
+     "loc": "Chapter 413"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 413,
+     "basis": "cited",
+     "loc": "Chapter 413"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 413.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 413"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 413"
+   }
+  ]
+ },
+ {
+  "id": "mordant-mimic",
+  "kind": "creature",
+  "ch": 420,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 420",
+  "names": [
+   {
+    "name": "Mordant Mimic",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 420"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 420"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 420"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 427,
+     "basis": "cited",
+     "loc": "Chapter 427"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 420.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 420"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 420"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 420"
+   }
+  ]
+ },
+ {
+  "id": "myriad-eater",
+  "kind": "creature",
+  "ch": 885,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 885",
+  "names": [
+   {
+    "name": "Myriad Eater",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 885,
+     "basis": "cited",
+     "loc": "Chapter 885"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 885,
+     "basis": "cited",
+     "loc": "Chapter 885"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 885, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 885"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 885,
+    "basis": "cited",
+    "loc": "Chapter 885"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 885,
+    "basis": "cited",
+    "loc": "Chapter 885"
+   }
+  ]
+ },
+ {
+  "id": "nameless-sun",
+  "kind": "creature",
+  "ch": 353,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 353",
+  "names": [
+   {
+    "name": "Nameless Sun",
+    "type": "primary"
+   },
+   {
+    "name": "Crimson Terror",
+    "type": "alias",
+    "ch": 353,
+    "basis": "cited",
+    "loc": "Chapter 353"
+   },
+   {
+    "name": "Nameless Goddess",
+    "type": "alias",
+    "ch": 353,
+    "basis": "cited",
+    "loc": "Chapter 353"
+   },
+   {
+    "name": "Terror of the Spire",
+    "type": "alias",
+    "ch": 1759,
+    "basis": "cited",
+    "loc": "Chapter 1759"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 353"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 353"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 353"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 353.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 353"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Terror in class.",
+    "src": "umbra",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 353"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 353"
+   },
+   {
+    "to": "crimson-spire",
+    "type": "inhabits",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 353"
+   }
+  ]
+ },
+ {
+  "id": "old-tom",
+  "kind": "creature",
+  "ch": 2607,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2607",
+  "names": [
+   {
+    "name": "Old Tom",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2620,
+     "basis": "cited",
+     "loc": "Chapter 2620"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2607.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2607"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2607"
+   }
+  ]
+ },
+ {
+  "id": "others",
+  "kind": "creature",
+  "ch": 1643,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1643",
+  "names": [
+   {
+    "name": "Others",
+    "type": "primary",
+    "allow": [
+     "Others"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1643"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1643.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1643"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "prince-of-darkness",
+  "kind": "creature",
+  "ch": 3101,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3101",
+  "names": [
+   {
+    "name": "Prince of Darkness",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 3101,
+     "basis": "cited",
+     "loc": "Chapter 3101"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 3101,
+     "basis": "cited",
+     "loc": "Chapter 3101"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3101, in Underworld.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3101"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 3101,
+    "basis": "cited",
+    "loc": "Chapter 3101"
+   }
+  ],
+  "links": [
+   {
+    "to": "underworld",
+    "type": "inhabits",
+    "ch": 3101,
+    "basis": "cited",
+    "loc": "Chapter 3101"
+   }
+  ]
+ },
+ {
+  "id": "puppeteer",
+  "kind": "creature",
+  "ch": 2392,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2392",
+  "names": [
+   {
+    "name": "Puppeteer",
+    "type": "primary"
+   },
+   {
+    "name": "Snow Tyrant",
+    "type": "alias",
+    "ch": 2392,
+    "basis": "cited",
+    "loc": "Chapter 2392"
+   },
+   {
+    "name": "Doubt",
+    "type": "alias",
+    "ch": 2393,
+    "basis": "cited",
+    "loc": "Chapter 2393"
+   },
+   {
+    "name": "Puppeteer Moth",
+    "type": "alias",
+    "ch": 2633,
+    "basis": "cited",
+    "loc": "Chapter 2633"
+   },
+   {
+    "name": "Spirit of Doubt",
+    "type": "alias",
+    "ch": 2633,
+    "basis": "cited",
+    "loc": "Chapter 2633"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Cursed",
+     "ch": 2393,
+     "basis": "cited",
+     "loc": "Chapter 2393"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 2392,
+     "basis": "cited",
+     "loc": "Chapter 2392"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2392"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2407,
+     "basis": "cited",
+     "loc": "Chapter 2407"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2392.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2392"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Cursed in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 2393,
+    "basis": "cited",
+    "loc": "Chapter 2393"
+   }
+  ],
+  "links": [
+   {
+    "to": "ariels-game",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2392"
+   }
+  ]
+ },
+ {
+  "id": "remnant-of-the-jade-queen",
+  "kind": "creature",
+  "ch": 867,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 867",
+  "names": [
+   {
+    "name": "Remnant of the Jade Queen",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 867,
+     "basis": "cited",
+     "loc": "Chapter 867"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 867,
+     "basis": "cited",
+     "loc": "Chapter 867"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 867, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 867"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 867,
+    "basis": "cited",
+    "loc": "Chapter 867"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 867,
+    "basis": "cited",
+    "loc": "Chapter 867"
+   }
+  ]
+ },
+ {
+  "id": "river-locust",
+  "kind": "creature",
+  "ch": 1271,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1271",
+  "names": [
+   {
+    "name": "River Locust",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1271,
+     "basis": "cited",
+     "loc": "Chapter 1271"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 1271,
+     "basis": "cited",
+     "loc": "Chapter 1271"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1271.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1271"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 1271,
+    "basis": "cited",
+    "loc": "Chapter 1271"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "rolling-stone",
+  "kind": "creature",
+  "ch": 123,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 123",
+  "names": [
+   {
+    "name": "Rolling Stone",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 123"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 123"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 123, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 123"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 123"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 123,
+    "basis": "cited",
+    "loc": "Chapter 123"
+   }
+  ]
+ },
+ {
+  "id": "sailor-doll",
+  "kind": "creature",
+  "ch": 418,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 418",
+  "names": [
+   {
+    "name": "Sailor Doll",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 418,
+     "basis": "cited",
+     "loc": "Chapter 418"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 418,
+     "basis": "cited",
+     "loc": "Chapter 418"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 418, in Chained Isles.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 418"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 418,
+    "basis": "cited",
+    "loc": "Chapter 418"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 418,
+    "basis": "cited",
+    "loc": "Chapter 418"
+   }
+  ]
+ },
+ {
+  "id": "saint-of-tainted-jade",
+  "kind": "creature",
+  "ch": 3068,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3068",
+  "names": [
+   {
+    "name": "Saint of Tainted Jade",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 3068,
+     "basis": "cited",
+     "loc": "Chapter 3068"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 3068,
+     "basis": "cited",
+     "loc": "Chapter 3068"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3068, in Underworld.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3068"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 3068,
+    "basis": "cited",
+    "loc": "Chapter 3068"
+   }
+  ],
+  "links": [
+   {
+    "to": "underworld",
+    "type": "inhabits",
+    "ch": 3068,
+    "basis": "cited",
+    "loc": "Chapter 3068"
+   }
+  ]
+ },
+ {
+  "id": "scaled-prowler",
+  "kind": "creature",
+  "ch": 1003,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1003",
+  "names": [
+   {
+    "name": "Scaled Prowler",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1003"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1003"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1003, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1003"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1003"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1003,
+    "basis": "cited",
+    "loc": "Chapter 1003"
+   }
+  ]
+ },
+ {
+  "id": "scavengers",
+  "kind": "creature",
+  "ch": 882,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 882",
+  "names": [
+   {
+    "name": "Scavengers",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 884,
+     "basis": "cited",
+     "loc": "Chapter 884"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 884,
+     "basis": "cited",
+     "loc": "Chapter 884"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 882, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 882"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 884,
+    "basis": "cited",
+    "loc": "Chapter 884"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 882,
+    "basis": "cited",
+    "loc": "Chapter 882"
+   }
+  ]
+ },
+ {
+  "id": "shadowspawn",
+  "kind": "creature",
+  "ch": 601,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 601",
+  "names": [
+   {
+    "name": "Shadowspawn",
+    "type": "primary"
+   },
+   {
+    "name": "Shadow's kin",
+    "type": "alias",
+    "ch": 606,
+    "basis": "cited",
+    "loc": "Chapter 606"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 601"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 601"
+    }
+   ],
+   "type": [
+    {
+     "v": "Shadowspawn",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 601"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 601.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 601"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 601"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "silkway-archon",
+  "kind": "creature",
+  "ch": 1001,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1001",
+  "names": [
+   {
+    "name": "Silkway Archon",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1001"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1001"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1001, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1001"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1001"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1001,
+    "basis": "cited",
+    "loc": "Chapter 1001"
+   }
+  ]
+ },
+ {
+  "id": "skinwalker",
+  "kind": "creature",
+  "ch": 1214,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1214",
+  "names": [
+   {
+    "name": "Skinwalker",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 1215,
+     "basis": "cited",
+     "loc": "Chapter 1215"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 2560,
+     "basis": "cited",
+     "loc": "Chapter 2560"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1214"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2552,
+     "basis": "cited",
+     "loc": "Chapter 2552"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1214, in Nightmare Desert.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1214"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Terror in class.",
+    "src": "umbra",
+    "ch": 2560,
+    "basis": "cited",
+    "loc": "Chapter 1215"
+   }
+  ],
+  "links": [
+   {
+    "to": "nightmare-desert",
+    "type": "inhabits",
+    "ch": 1214,
+    "basis": "cited",
+    "loc": "Chapter 1214"
+   }
+  ]
+ },
+ {
+  "id": "soul-devouring-tree",
+  "kind": "creature",
+  "ch": 77,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 77",
+  "names": [
+   {
+    "name": "Soul Devouring Tree",
+    "type": "primary"
+   },
+   {
+    "name": "Soul Tree",
+    "type": "alias",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 77",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 1764,
+     "basis": "cited",
+     "loc": "Chapter 1764"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 1764,
+     "basis": "cited",
+     "loc": "Chapter 1764"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 77"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1764,
+     "basis": "cited",
+     "loc": "Chapter 1764"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 77.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 77"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Awakened in rank and Terror in class.",
+    "src": "umbra",
+    "ch": 1764,
+    "basis": "cited",
+    "loc": "Chapter 1764"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 77"
+   }
+  ]
+ },
+ {
+  "id": "soul-of-kanakht",
+  "kind": "creature",
+  "ch": 2686,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2686",
+  "names": [
+   {
+    "name": "Soul of Kanakht",
+    "type": "primary"
+   },
+   {
+    "name": "Well of Souls",
+    "type": "alias",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2686",
+    "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "name": "Dutchman",
+    "type": "alias",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2686",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 2687,
+     "basis": "cited",
+     "loc": "Chapter 2687"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 2687,
+     "basis": "cited",
+     "loc": "Chapter 2687"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2686"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2705,
+     "basis": "cited",
+     "loc": "Chapter 2705"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2686.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2686"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 2687,
+    "basis": "cited",
+    "loc": "Chapter 2687"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "inhabits",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2686"
+   }
+  ]
+ },
+ {
+  "id": "soul-stealer",
+  "kind": "creature",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Soul Stealer",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1505,
+     "basis": "cited",
+     "loc": "Chapter 1505"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 1505,
+     "basis": "cited",
+     "loc": "Chapter 1505"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1518,
+     "basis": "cited",
+     "loc": "Chapter 1518"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1309.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 1505,
+    "basis": "cited",
+    "loc": "Chapter 1505"
+   }
+  ],
+  "links": [
+   {
+    "to": "six-plagues",
+    "type": "member_of",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "stone-demon",
+  "kind": "creature",
+  "ch": 245,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 245",
+  "names": [
+   {
+    "name": "Stone Demon",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 245, in Forgotten Shore.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 245"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 245,
+    "basis": "cited",
+    "loc": "Chapter 245"
+   }
+  ]
+ },
+ {
+  "id": "stone-worms",
+  "kind": "creature",
+  "ch": 1624,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1624",
+  "names": [
+   {
+    "name": "Stone Worms",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1624, in Ravenheart.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1624"
+   }
+  ],
+  "links": [
+   {
+    "to": "ravenheart",
+    "type": "inhabits",
+    "ch": 1624,
+    "basis": "cited",
+    "loc": "Chapter 1624"
+   }
+  ]
+ },
+ {
+  "id": "sybil-of-the-fallen-grace",
+  "kind": "creature",
+  "ch": 1021,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1021",
+  "names": [
+   {
+    "name": "Sybil of the Fallen Grace",
+    "type": "primary"
+   },
+   {
+    "name": "Terror of LO49",
+    "type": "alias",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1021",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1021,
+     "basis": "cited",
+     "loc": "Chapter 1021"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 1021,
+     "basis": "cited",
+     "loc": "Chapter 1021"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1021"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1021,
+     "basis": "cited",
+     "loc": "Chapter 1021"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1021.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1021"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Terror in class.",
+    "src": "umbra",
+    "ch": 1021,
+    "basis": "cited",
+    "loc": "Chapter 1021"
+   }
+  ],
+  "links": [
+   {
+    "to": "dale",
+    "type": "killed",
+    "ch": 1023,
+    "basis": "cited",
+    "loc": "Chapter 1023"
+   },
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1021"
+   }
+  ]
+ },
+ {
+  "id": "torment",
+  "kind": "creature",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Torment",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1309.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   }
+  ],
+  "links": [
+   {
+    "to": "six-plagues",
+    "type": "member_of",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "undetectable-forest-maw",
+  "kind": "creature",
+  "ch": 3018,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3018",
+  "names": [
+   {
+    "name": "Undetectable Forest Maw",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3018"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3018"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 3018, in Bastion.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3018"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 3160,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 3018"
+   }
+  ],
+  "links": [
+   {
+    "to": "bastion",
+    "type": "inhabits",
+    "ch": 3018,
+    "basis": "cited",
+    "loc": "Chapter 3018"
+   }
+  ]
+ },
+ {
+  "id": "undying-slaughter",
+  "kind": "creature",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Undying Slaughter",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1406,
+     "basis": "cited",
+     "loc": "Chapter 1406"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 1406,
+     "basis": "cited",
+     "loc": "Chapter 1406"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1478,
+     "basis": "cited",
+     "loc": "Chapter 1478"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1309.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Beast in class.",
+    "src": "umbra",
+    "ch": 1406,
+    "basis": "cited",
+    "loc": "Chapter 1406"
+   }
+  ],
+  "links": [
+   {
+    "to": "six-plagues",
+    "type": "member_of",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "veiled-slayer",
+  "kind": "creature",
+  "ch": 701,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 701",
+  "names": [
+   {
+    "name": "Veiled Slayer",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 701"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 701"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 701, in Kingdom of Hope.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 701"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 701"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "inhabits",
+    "ch": 701,
+    "basis": "cited",
+    "loc": "Chapter 701"
+   }
+  ]
+ },
+ {
+  "id": "vile-thieving-bird",
+  "kind": "creature",
+  "ch": 81,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 81",
+  "names": [
+   {
+    "name": "Vile Thieving Bird",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Cursed",
+     "ch": 1580,
+     "basis": "cited",
+     "loc": "Chapter 1580"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 1580,
+     "basis": "cited",
+     "loc": "Chapter 1580"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2976,
+     "basis": "cited",
+     "loc": "Chapter 2976"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 81.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 81"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Cursed in rank and Terror in class.",
+    "src": "umbra",
+    "ch": 1580,
+    "basis": "cited",
+    "loc": "Chapter 1580"
+   }
+  ],
+  "links": [
+   {
+    "to": "wandering-archon",
+    "type": "killed",
+    "ch": 2957,
+    "basis": "cited",
+    "loc": "Chapter 2957"
+   }
+  ]
+ },
+ {
+  "id": "vile-thieving-birds-spawn",
+  "kind": "creature",
+  "ch": 80,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 80",
+  "names": [
+   {
+    "name": "Vile Thieving Bird's Spawn",
+    "type": "primary"
+   },
+   {
+    "name": "Vile",
+    "type": "alias",
+    "ch": 2980,
+    "basis": "cited",
+    "loc": "Chapter 2980"
+   },
+   {
+    "name": "Vile Spawn",
+    "type": "alias",
+    "ch": 2938,
+    "basis": "cited",
+    "loc": "Chapter 2938"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Great",
+     "ch": 80,
+     "basis": "cited",
+     "loc": "Chapter 80"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 80,
+     "basis": "cited",
+     "loc": "Chapter 80"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 80,
+     "basis": "cited",
+     "loc": "Chapter 80"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 80.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 80"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Great in rank and Devil in class.",
+    "src": "umbra",
+    "ch": 80,
+    "basis": "cited",
+    "loc": "Chapter 80"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "inhabits",
+    "ch": 95,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 80"
+   }
+  ]
+ },
+ {
+  "id": "voiceless-prelate",
+  "kind": "creature",
+  "ch": 919,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 919",
+  "names": [
+   {
+    "name": "Voiceless Prelate",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 919,
+     "basis": "cited",
+     "loc": "Chapter 919"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 919,
+     "basis": "cited",
+     "loc": "Chapter 919"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 919, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 919"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Demon in class.",
+    "src": "umbra",
+    "ch": 919,
+    "basis": "cited",
+    "loc": "Chapter 919"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 919,
+    "basis": "cited",
+    "loc": "Chapter 919"
+   }
+  ]
+ },
+ {
+  "id": "wandering-archon",
+  "kind": "creature",
+  "ch": 2891,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2891",
+  "names": [
+   {
+    "name": "Wandering Archon",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Deathless Spirit",
+     "ch": 2891,
+     "basis": "cited",
+     "loc": "Chapter 2891"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 2957,
+     "basis": "cited",
+     "loc": "Chapter 2957"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 2891.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2891"
+   }
+  ],
+  "links": [
+   {
+    "to": "hell-of-ariel",
+    "type": "inhabits",
+    "ch": 3000,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2891"
+   }
+  ]
+ },
+ {
+  "id": "whispering-legion",
+  "kind": "creature",
+  "ch": 945,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 945",
+  "names": [
+   {
+    "name": "Whispering Legion",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 945, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 945"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 945,
+    "basis": "cited",
+    "loc": "Chapter 945"
+   }
+  ]
+ },
+ {
+  "id": "winter-beast",
+  "kind": "creature",
+  "ch": 902,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 902",
+  "names": [
+   {
+    "name": "Winter Beast",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 986,
+     "basis": "cited",
+     "loc": "Chapter 986"
+    }
+   ],
+   "class": [
+    {
+     "v": "Titan",
+     "ch": 902,
+     "basis": "cited",
+     "loc": "Chapter 902"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1657"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1659,
+     "basis": "cited",
+     "loc": "Chapter 1659"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 902.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 902"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Titan in class.",
+    "src": "umbra",
+    "ch": 986,
+    "basis": "cited",
+    "loc": "Chapter 986"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1657"
+   }
+  ]
+ },
+ {
+  "id": "worm",
+  "kind": "creature",
+  "ch": 1109,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1109",
+  "names": [
+   {
+    "name": "Worm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Fallen",
+     "ch": 1109,
+     "basis": "cited",
+     "loc": "Chapter 1109"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 1109,
+     "basis": "cited",
+     "loc": "Chapter 1109"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 1109, in Southern Quadrant.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Fallen in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "inhabits",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
+   }
+  ]
+ },
+ {
+  "id": "wormvine",
+  "kind": "creature",
+  "ch": 418,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 418",
+  "names": [
+   {
+    "name": "Wormvine",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 472,
+     "basis": "cited",
+     "loc": "Chapter 472"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 472,
+     "basis": "cited",
+     "loc": "Chapter 472"
+    }
+   ],
+   "type": [
+    {
+     "v": "Nightmare Creature",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 727"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 520,
+     "basis": "cited",
+     "loc": "Chapter 520"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A creature first recorded in chapter 418.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 418"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Monster in class.",
+    "src": "umbra",
+    "ch": 472,
+    "basis": "cited",
+    "loc": "Chapter 472"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "inhabits",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 727"
+   }
+  ]
+ }
+]

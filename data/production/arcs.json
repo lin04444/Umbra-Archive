@@ -1,0 +1,130 @@
+[
+ {
+  "id": "volume-1",
+  "position": 1,
+  "title": "Child of Shadows",
+  "chapter_start": 1,
+  "chapter_end": 95,
+  "src": "fandom",
+  "summary": "An orphan from the outskirts survives a trial meant to kill him, gains a power no one has held before, and wakes in a drowned labyrinth with two strangers. Together they cross it toward a castle one of them has only seen in a vision.",
+  "summary_ch": 95
+ },
+ {
+  "id": "volume-2",
+  "position": 2,
+  "title": "Demon of Change",
+  "chapter_start": 96,
+  "chapter_end": 350,
+  "src": "fandom",
+  "summary": "The Dark City offers no way home, only a tyrant, his castle and a slow death outside its walls. Nephis gathers those who have nothing left, takes the castle and leads them against the Crimson Spire. Only some of them return, and Sunny returns against his will.",
+  "summary_ch": 350
+ },
+ {
+  "id": "volume-3",
+  "position": 3,
+  "title": "Prince of Nothing",
+  "chapter_start": 351,
+  "chapter_end": 600,
+  "src": "fandom",
+  "summary": "Back in the waking world, Sunny settles on the Chained Isles, chases coins and secrets under the sky, and lets a prisoner out of the Night Temple. The search for a way to grow stronger ends at the door of a Second Nightmare.",
+  "summary_ch": 600
+ },
+ {
+  "id": "volume-4",
+  "position": 4,
+  "title": "Chain Breaker",
+  "chapter_start": 601,
+  "chapter_end": 750,
+  "src": "fandom",
+  "summary": "Inside the ancient Kingdom of Hope, the cohort is scattered into other people’s bodies. To win they must gather the knives that can end four immortal lords and free the being those lords were ordered to guard.",
+  "summary_ch": 750
+ },
+ {
+  "id": "volume-5",
+  "position": 5,
+  "title": "Dread Night",
+  "chapter_start": 751,
+  "chapter_end": 1060,
+  "src": "fandom",
+  "summary": "Sunny refuses to belong to a great clan and goes south with the Evacuation Army instead. The campaign in Antarctica costs him almost everyone he commands.",
+  "summary_ch": 1060
+ },
+ {
+  "id": "volume-6",
+  "position": 6,
+  "title": "All the Devils Are Here",
+  "chapter_start": 1061,
+  "chapter_end": 1230,
+  "src": "fandom",
+  "summary": "The quarrel between Valor and Song turns into open battle in Antarctica. A desperate end throws the survivors into the Nightmare Desert, where the only way out leads through a Third Nightmare.",
+  "summary_ch": 1230
+ },
+ {
+  "id": "volume-7",
+  "position": 7,
+  "title": "The Tomb of Ariel",
+  "chapter_start": 1231,
+  "chapter_end": 1590,
+  "src": "fandom",
+  "summary": "On a river made of time, the cohort finds loops, plagues and versions of themselves that have already failed. Sunny reaches the source, breaks his fate, and leaves the Nightmare free and forgotten.",
+  "summary_ch": 1590
+ },
+ {
+  "id": "volume-8",
+  "position": 8,
+  "title": "Lord of Shadows",
+  "chapter_start": 1591,
+  "chapter_end": 1840,
+  "src": "fandom",
+  "summary": "Four years later nobody remembers him. Sunny lives three lives at once, finds his way back to the people who lost him, and is drawn into a plan to bring down the Sovereigns while their domains drift toward war.",
+  "summary_ch": 1840
+ },
+ {
+  "id": "volume-9",
+  "position": 9,
+  "title": "Throne of War",
+  "chapter_start": 1841,
+  "chapter_end": 2260,
+  "src": "fandom",
+  "summary": "Sword and Song fight over the bones of a dead god. The war eats soldiers, cities and families until Nephis and Sunny face the two monarchs, reach Supremacy in the middle of the battle and end the old order.",
+  "summary_ch": 2260
+ },
+ {
+  "id": "volume-10",
+  "position": 10,
+  "title": "Dark Lord's Dreadful Travelogue",
+  "chapter_start": 2261,
+  "chapter_end": 2720,
+  "src": "fandom",
+  "summary": "Officially dead, Sunny travels after the scattered pieces of Weaver’s inheritance: through a daemon’s board game, a city made of imagination and a drowned city that cannot die.",
+  "summary_ch": 2720
+ },
+ {
+  "id": "volume-11",
+  "position": 11,
+  "title": "The Song of Ariadne",
+  "chapter_start": 2721,
+  "chapter_end": 3000,
+  "src": "fandom",
+  "summary": "An enemy who spreads through thought itself takes hold of humanity. Cassie, Sunny, Nephis and an unlikely ally defeat him by making the world forget him.",
+  "summary_ch": 3000
+ },
+ {
+  "id": "volume-12",
+  "position": 12,
+  "title": "Prelude to Apocalypse",
+  "chapter_start": 3001,
+  "chapter_end": 3160,
+  "src": "fandom",
+  "summary": "The Dream Realm keeps swallowing the Earth. New Supremes rise, Sunny recovers the last piece he was missing, and four of them set out for a Fifth Nightmare.",
+  "summary_ch": 3160
+ },
+ {
+  "id": "volume-13",
+  "position": 13,
+  "title": "Volume Thirteen",
+  "chapter_start": 3161,
+  "chapter_end": null,
+  "src": "fandom"
+ }
+]

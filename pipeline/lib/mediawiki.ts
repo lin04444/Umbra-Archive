@@ -32,7 +32,7 @@ export class MediaWiki {
     const pages: { pageid: number; title: string; lastrevid: number }[] = [];
     let cont: Record<string, string> = {};
     do {
-      const j = await this.call({ action: "query", generator: "allpages", gapnamespace: "0", gapfilterredir: "nonredirects", gaplimit: "500", prop: "info", ...cont });
+      const j: any = await this.call({ action: "query", generator: "allpages", gapnamespace: "0", gapfilterredir: "nonredirects", gaplimit: "500", prop: "info", ...cont });
       pages.push(...(j.query?.pages ?? [])); cont = j.continue ?? {};
     } while (Object.keys(cont).length);
     return pages;
@@ -43,7 +43,7 @@ export class MediaWiki {
     do {
       const j = await this.call({ action: "query", pageids: ids.join("|"), prop: "revisions|categories|redirects", rvprop: "ids|timestamp|content", rvslots: "main", cllimit: "500", rdlimit: "500", ...cont });
       for (const p of j.query.pages) {
-        const o = got.get(p.pageid) ?? { title: p.title, pageid: p.pageid, revid: 0, timestamp: "", categories: [], text: "", redirects: [] };
+        const o: WikiPage = got.get(p.pageid) ?? { title: p.title, pageid: p.pageid, revid: 0, timestamp: "", categories: [], text: "", redirects: [] };
         if (p.revisions) { o.revid = p.revisions[0].revid; o.timestamp = p.revisions[0].timestamp; o.text = p.revisions[0].slots.main.content; }
         o.categories.push(...(p.categories ?? []).map((c: { title: string }) => c.title.replace(/^Category:/, "")));
         o.redirects.push(...(p.redirects ?? []).map((r: { title: string }) => r.title));

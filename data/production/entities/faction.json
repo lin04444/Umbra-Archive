@@ -1,0 +1,1216 @@
+[
+ {
+  "id": "ardent-wardens",
+  "kind": "faction",
+  "ch": 1805,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1805",
+  "names": [
+   {
+    "name": "Ardent Wardens",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A volunteer club that brings food, music and company to the elderly of Bastion.",
+    "src": "umbra",
+    "ch": 1805,
+    "basis": "cited",
+    "loc": "Chapter 1805"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "blood-sisters",
+  "kind": "faction",
+  "ch": 1779,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1779",
+  "names": [
+   {
+    "name": "Blood Sisters",
+    "type": "primary"
+   },
+   {
+    "name": "Handmaidens",
+    "type": "alias",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1779",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The elite who followed Seishan out of the Forgotten Shore and never left her side.",
+    "src": "umbra",
+    "ch": 1779,
+    "basis": "cited",
+    "loc": "Chapter 1779"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "church-of-the-moon",
+  "kind": "faction",
+  "ch": 2431,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2431",
+  "names": [
+   {
+    "name": "Church of the Moon",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Cult",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2431"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A small, harmless cult of former wanderers who bless travellers.",
+    "src": "umbra",
+    "ch": 2431,
+    "basis": "cited",
+    "loc": "Chapter 2431"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dreamer-army",
+  "kind": "faction",
+  "ch": 312,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 312",
+  "names": [
+   {
+    "name": "Dreamer Army",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Army",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 312"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 312.",
+    "src": "umbra",
+    "until": 314,
+    "loc": "Chapter 312"
+   },
+   {
+    "s": "overview",
+    "b": "Five hundred Sleepers hardened by years on the Forgotten Shore, perhaps the strongest ever to march together.",
+    "src": "umbra",
+    "ch": 314,
+    "basis": "cited",
+    "loc": "Chapter 314"
+   }
+  ],
+  "links": [
+   {
+    "to": "siege-of-the-crimson-spire",
+    "type": "precedes",
+    "ch": 315,
+    "basis": "cited",
+    "loc": "Chapter 315"
+   }
+  ]
+ },
+ {
+  "id": "fire-keepers",
+  "kind": "faction",
+  "ch": 388,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 388",
+  "names": [
+   {
+    "name": "Fire Keepers",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Loose Alliance",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 469"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Survivors of the Forgotten Shore who keep a vigil for the leader they left behind.",
+    "src": "umbra",
+    "ch": 388,
+    "basis": "cited",
+    "loc": "Chapter 388"
+   },
+   {
+    "s": "overview",
+    "b": "About forty Awakened who belong to no clan. What binds them is the belief that Changing Star will return.",
+    "src": "umbra",
+    "ch": 469,
+    "basis": "cited",
+    "loc": "Chapter 469"
+   }
+  ],
+  "links": [
+   {
+    "to": "ivory-tower",
+    "type": "rules",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 469",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "first-irregular-company",
+  "kind": "faction",
+  "ch": 816,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 816",
+  "names": [
+   {
+    "name": "First Irregular Company",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Evacuation Army Company",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 816"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 816.",
+    "src": "umbra",
+    "until": 818,
+    "loc": "Chapter 816"
+   },
+   {
+    "s": "overview",
+    "b": "Seven Masters and their hand-picked cohorts, sent wherever the campaign is going worst.",
+    "src": "umbra",
+    "ch": 818,
+    "basis": "cited",
+    "loc": "Chapter 818"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "followers-of-weaver",
+  "kind": "faction",
+  "ch": 277,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 277",
+  "names": [
+   {
+    "name": "Followers of Weaver",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 277.",
+    "src": "umbra",
+    "until": 1296,
+    "loc": "Chapter 277"
+   },
+   {
+    "s": "overview",
+    "b": "Priests who carried the Nightmare Spell to mortals and believed it to be a gift.",
+    "src": "umbra",
+    "ch": 1296,
+    "basis": "cited",
+    "loc": "Chapter 1296"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "government",
+  "kind": "faction",
+  "ch": 1,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Government",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Institution",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The authority of what remains of civilisation.",
+    "src": "umbra",
+    "ch": 1,
+    "basis": "cited",
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "overview",
+    "b": "The authority of what remains of civilisation. It registers every Awakened and tries to keep the clans in balance.",
+    "src": "umbra",
+    "ch": 364,
+    "basis": "cited",
+    "loc": "Chapter 364"
+   }
+  ],
+  "links": [
+   {
+    "to": "night-garden",
+    "type": "rules",
+    "ch": 2271,
+    "basis": "cited",
+    "loc": "Chapter 2271"
+   }
+  ]
+ },
+ {
+  "id": "house-of-night",
+  "kind": "faction",
+  "ch": 454,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 454",
+  "names": [
+   {
+    "name": "House of Night",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Legacy Clan",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 454"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One of the three Great Clans, masters of the Stormsea and of every ship that must cross it.",
+    "src": "umbra",
+    "ch": 454,
+    "basis": "cited",
+    "loc": "Chapter 454"
+   }
+  ],
+  "links": [
+   {
+    "to": "night-garden",
+    "type": "rules",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 454",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "immortal-flame-clan",
+  "kind": "faction",
+  "ch": 27,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 27",
+  "names": [
+   {
+    "name": "Immortal Flame Clan",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Legacy Clan",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 27"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The family that first conquered the Second and Third Nightmares. Only one of its members is left.",
+    "src": "umbra",
+    "ch": 27,
+    "basis": "cited",
+    "loc": "Chapter 27"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "nightsingers",
+  "kind": "faction",
+  "ch": 1085,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1085",
+  "names": [
+   {
+    "name": "Nightsingers",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Company",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1085"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An elite troop of the Evacuation Army led by Kai.",
+    "src": "umbra",
+    "ch": 1085,
+    "basis": "cited",
+    "loc": "Chapter 1085"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "nightwalkers",
+  "kind": "faction",
+  "ch": 756,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 756",
+  "names": [
+   {
+    "name": "Nightwalkers",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Navigators of the House of Night. Without them no ship would cross the oceans.",
+    "src": "umbra",
+    "ch": 756,
+    "basis": "cited",
+    "loc": "Chapter 756"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "outsiders",
+  "kind": "faction",
+  "ch": 1300,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1300",
+  "names": [
+   {
+    "name": "Outsiders",
+    "type": "primary",
+    "allow": [
+     "Outsiders"
+    ]
+   },
+   {
+    "name": "Pilgrims",
+    "type": "alias",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1300",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "River People",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1300"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "People who entered the Tomb of Ariel from outside. The river’s time has no hold on them.",
+    "src": "umbra",
+    "ch": 1300,
+    "basis": "cited",
+    "loc": "Chapter 1300"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "path-of-ascension-zealots",
+  "kind": "faction",
+  "ch": 1528,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1528",
+  "names": [
+   {
+    "name": "Path of Ascension Zealots",
+    "type": "primary",
+    "allow": [
+     "Path of Ascension Zealots"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Cult",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1528"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A cult from the first years of the Spell that saw the Dream Realm as a promised land.",
+    "src": "umbra",
+    "ch": 1528,
+    "basis": "cited",
+    "loc": "Chapter 1528"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "red-sect",
+  "kind": "faction",
+  "ch": 667,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 667",
+  "names": [
+   {
+    "name": "Red Sect",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Sect",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 667"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An ancient order that takes in orphaned girls and raises them as vessels of war.",
+    "src": "umbra",
+    "ch": 667,
+    "basis": "cited",
+    "loc": "Chapter 667"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "river-nomads",
+  "kind": "faction",
+  "ch": 1410,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1410",
+  "names": [
+   {
+    "name": "River Nomads",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "River People",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1410"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Tribes who lived on the water itself and never stepped on land.",
+    "src": "umbra",
+    "ch": 1410,
+    "basis": "cited",
+    "loc": "Chapter 1410"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "river-people",
+  "kind": "faction",
+  "ch": 1292,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1292",
+  "names": [
+   {
+    "name": "River People",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Everyone who lives inside the Tomb of Ariel, whether born there or not.",
+    "src": "umbra",
+    "ch": 1292,
+    "basis": "cited",
+    "loc": "Chapter 1292"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "riverborn",
+  "kind": "faction",
+  "ch": 1292,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1292",
+  "names": [
+   {
+    "name": "Riverborn",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "River People",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1292"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1292.",
+    "src": "umbra",
+    "until": 1300,
+    "loc": "Chapter 1292"
+   },
+   {
+    "s": "overview",
+    "b": "People born on the Great River. They grow younger or older as they travel along it.",
+    "src": "umbra",
+    "ch": 1300,
+    "basis": "cited",
+    "loc": "Chapter 1300"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "seekers",
+  "kind": "faction",
+  "ch": 1293,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1293",
+  "names": [
+   {
+    "name": "Seekers",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1293.",
+    "src": "umbra",
+    "until": 1394,
+    "loc": "Chapter 1293"
+   },
+   {
+    "s": "overview",
+    "b": "Scholars who entered the Tomb of Ariel out of hunger for its hidden truth.",
+    "src": "umbra",
+    "ch": 1394,
+    "basis": "cited",
+    "loc": "Chapter 1394"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-clan",
+  "kind": "faction",
+  "ch": 1844,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1844",
+  "names": [
+   {
+    "name": "Shadow Clan",
+    "type": "primary"
+   },
+   {
+    "name": "Shadows",
+    "type": "alias",
+    "ch": 2421,
+    "basis": "cited",
+    "loc": "Chapter 2421"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1844.",
+    "src": "umbra",
+    "until": 2273,
+    "loc": "Chapter 1844"
+   },
+   {
+    "s": "overview",
+    "b": "A covert group that does what the Fire Keepers cannot be seen doing.",
+    "src": "umbra",
+    "ch": 2273,
+    "basis": "cited",
+    "loc": "Chapter 2273"
+   }
+  ],
+  "links": [
+   {
+    "to": "nameless-temple",
+    "type": "rules",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1844",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "six-plagues",
+  "kind": "faction",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Six Plagues",
+    "type": "primary"
+   },
+   {
+    "name": "Heralds of the Estuary",
+    "type": "alias",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "True Defiled",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1309"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The six most terrible champions of the Defilement on the Great River.",
+    "src": "umbra",
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "song-clan",
+  "kind": "faction",
+  "ch": 308,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 308",
+  "names": [
+   {
+    "name": "Song Clan",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Legacy Clan",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 308"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One of the three Great Clans, feared for its Saints and for the queen nobody sees.",
+    "src": "umbra",
+    "ch": 308,
+    "basis": "cited",
+    "loc": "Chapter 308"
+   }
+  ],
+  "links": [
+   {
+    "to": "ravenheart",
+    "type": "rules",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 308",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "sorrow-clan",
+  "kind": "faction",
+  "ch": 1677,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1677",
+  "names": [
+   {
+    "name": "Sorrow Clan",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Legacy Clan",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1677"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A vassal of Song whose Citadel stands above the Lake of Tears.",
+    "src": "umbra",
+    "ch": 1677,
+    "basis": "cited",
+    "loc": "Chapter 1677"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "starlight-legion",
+  "kind": "faction",
+  "ch": 54,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 54",
+  "names": [
+   {
+    "name": "Starlight Legion",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Army",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 281"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 54.",
+    "src": "umbra",
+    "until": 281,
+    "loc": "Chapter 54"
+   },
+   {
+    "s": "overview",
+    "b": "An ancient army sworn to bring light to a land that had never seen any.",
+    "src": "umbra",
+    "ch": 281,
+    "basis": "cited",
+    "loc": "Chapter 281"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "sunnys-cohort",
+  "kind": "faction",
+  "ch": 820,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 820",
+  "names": [
+   {
+    "name": "Sunny's cohort",
+    "type": "primary",
+    "allow": [
+     "Sunny's cohort"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "First Irregular Company",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 820"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 820.",
+    "src": "umbra",
+    "until": 822,
+    "loc": "Chapter 820"
+   },
+   {
+    "s": "overview",
+    "b": "Six Irregulars chosen by Sunny for Antarctica: Belle, Dorn, Kim, Luster, Quentin and Samara.",
+    "src": "umbra",
+    "ch": 822,
+    "basis": "cited",
+    "loc": "Chapter 822"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "sybils",
+  "kind": "faction",
+  "ch": 1022,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1022",
+  "names": [
+   {
+    "name": "Sybils",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "First named in chapter 1022. Sybils is recorded here without a description.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1022"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "valor-clan",
+  "kind": "faction",
+  "ch": 244,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 244",
+  "names": [
+   {
+    "name": "Valor Clan",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Legacy Clan",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 244"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One of the three Great Clans, rulers of Bastion, famous for knights and for smiths.",
+    "src": "umbra",
+    "ch": 244,
+    "basis": "cited",
+    "loc": "Chapter 244"
+   }
+  ],
+  "links": [
+   {
+    "to": "bastion",
+    "type": "rules",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 244",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "war-empire",
+  "kind": "faction",
+  "ch": 2,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2",
+  "names": [
+   {
+    "name": "War Empire",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Empire",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 2.",
+    "src": "umbra",
+    "until": 2855,
+    "loc": "Chapter 2"
+   },
+   {
+    "s": "overview",
+    "b": "An empire built on the ruins of an older one and ruled for a thousand years by an avatar of War God.",
+    "src": "umbra",
+    "ch": 2855,
+    "basis": "cited",
+    "loc": "Chapter 2855"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "white-feather-clan",
+  "kind": "faction",
+  "ch": 381,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 381",
+  "names": [
+   {
+    "name": "White Feather Clan",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Legacy Clan",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 381"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A vassal clan of Valor that holds the Sanctuary of Noctis for it.",
+    "src": "umbra",
+    "ch": 381,
+    "basis": "cited",
+    "loc": "Chapter 381"
+   },
+   {
+    "s": "overview",
+    "b": "It loses that post after shielding two young Awakened from its masters.",
+    "src": "umbra",
+    "ch": 751,
+    "basis": "cited",
+    "loc": "Chapter 751"
+   }
+  ],
+  "links": [
+   {
+    "to": "sanctuary-of-noctis",
+    "type": "rules",
+    "ch": 751,
+    "basis": "cited",
+    "loc": "Chapter 751"
+   }
+  ]
+ },
+ {
+  "id": "wolves",
+  "kind": "faction",
+  "ch": 1085,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1085",
+  "names": [
+   {
+    "name": "Wolves",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Company",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1085"
+    },
+    {
+     "v": "Battalion",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1085"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An elite company of the Evacuation Army led by Effie.",
+    "src": "umbra",
+    "ch": 1085,
+    "basis": "cited",
+    "loc": "Chapter 1085"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "zealots",
+  "kind": "faction",
+  "ch": 2415,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2415",
+  "names": [
+   {
+    "name": "Zealots",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Cult",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2415"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A violent cult whose first open crime is the robbery of a bank.",
+    "src": "umbra",
+    "ch": 2415,
+    "basis": "cited",
+    "loc": "Chapter 2415"
+   }
+  ],
+  "links": []
+ }
+]

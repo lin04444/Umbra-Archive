@@ -8,6 +8,8 @@ export const SECTIONS = ["overview", "biography", "appearance", "aspect", "flaw"
   "habitat", "origin", "encounter", "leadership", "influence", "mechanic", "significance", "ownership"];
 
 const words = (s: string) => new Set(s.toLowerCase().match(/[a-z]{4,}/g) ?? []);
+/** Entry names that are ordinary words. Finding one in a sentence says nothing about a spoiler. */
+const ORDINARY = new Set(["Nightmare", "Tyrant", "Shadow", "Twilight", "Blessing", "Curse", "Others", "Worm", "Verge", "Weave", "Winter", "Shell", "Rock", "Ash", "Fool", "Dusk", "Snow", "Government", "Hollow", "Dragon", "Condemnation", "Desolation", "Outsiders", "Seekers", "Awakened", "Memory", "Echo"]);
 export function overlap(a: string, b: string) {
   const x = words(a), y = words(b);
   if (!x.size || !y.size) return 0;
@@ -52,6 +54,7 @@ export function check(d: DatasetInput, recs: Rec[], vocab: Vocabulary): Issue[] 
       if (!def.multi) {
         const at = new Map<number, string>();
         for (const v of values) {
+          if (v.review) continue; // already waiting for an editor
           const c = v.ch ?? e.ch;
           if (at.has(c) && at.get(c) !== v.v) {
             for (const r of recs) if (r.owner === e.id && r.row.key === key && r.ch === c) review(r.id, "contradiction", `${key} is both "${at.get(c)}" and "${v.v}" at chapter ${c}.`);
@@ -89,9 +92,10 @@ export function check(d: DatasetInput, recs: Rec[], vocab: Vocabulary): Issue[] 
   const byName = new Map<string, string>();
   for (const e of d.entities)
     for (const n of e.names) {
+      if (n.type !== "primary" || n.review) continue;
       const key = `${e.kind}:${slugify(n.name.replace(/^the /i, ""))}`;
       const other = byName.get(key);
-      if (other && other !== e.id) review(e.id, "duplicate-entity", `Shares the name "${n.name}" with "${other}".`);
+      if (other && other !== e.id && !n.allow?.includes(n.name)) review(e.id, "duplicate-entity", `Shares the name "${n.name}" with "${other}".`);
       byName.set(key, e.id);
     }
   for (const e of d.entities)
@@ -109,7 +113,7 @@ export function check(d: DatasetInput, recs: Rec[], vocab: Vocabulary): Issue[] 
       const c = n.ch ?? e.ch, old = firstSeen.get(n.name);
       if (!old || c < old.ch) firstSeen.set(n.name, { ch: c, owner: e.id });
     }
-  const patterns = [...firstSeen].filter(([n]) => n.length > 2).map(([name, s]) => ({
+  const patterns = [...firstSeen].filter(([n]) => n.length > 2 && !ORDINARY.has(n)).map(([name, s]) => ({
     name, ...s, re: new RegExp(`(?<![\\w’'-])${name.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}(?![\\w-])`),
   }));
   for (const r of recs) {

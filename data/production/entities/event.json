@@ -1,0 +1,2021 @@
+[
+ {
+  "id": "antarctica-campaign",
+  "kind": "event",
+  "ch": 843,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 843",
+  "names": [
+   {
+    "name": "Antarctica Campaign",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Massive chain of gate openings",
+     "ch": 843,
+     "basis": "cited",
+     "loc": "Chapter 843"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The evacuation of Antarctica: nine hundred million people to move while hundreds of Gates open around them.",
+    "src": "umbra",
+    "ch": 843,
+    "basis": "cited",
+    "loc": "Chapter 843"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "took_place_at",
+    "ch": 843,
+    "basis": "cited",
+    "loc": "Chapter 843"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 843,
+   "end": 1204,
+   "order": 843,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "apocalypse",
+  "kind": "event",
+  "ch": 3206,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3206",
+  "names": [
+   {
+    "name": "Apocalypse",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Apocalypse",
+     "ch": 3206,
+     "basis": "cited",
+     "loc": "Chapter 3206"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The world begins to end in earnest while its strongest defenders are away inside a Nightmare.",
+    "src": "umbra",
+    "ch": 3206,
+    "basis": "cited",
+    "loc": "Chapter 3206"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 3206,
+   "end": 3208,
+   "order": 3206,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "ariels-game",
+  "kind": "event",
+  "ch": 2310,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2310",
+  "names": [
+   {
+    "name": "Ariel's Game",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Ash Domain won",
+     "ch": 2409,
+     "basis": "cited",
+     "loc": "Chapter 2409"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A jade board game pulls Sunny onto a battlefield of ash and snow, where losing is permanent.",
+    "src": "umbra",
+    "ch": 2310,
+    "basis": "cited",
+    "loc": "Chapter 2310"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-imagination",
+    "type": "precedes",
+    "ch": 2451,
+    "basis": "cited",
+    "loc": "Chapter 2451"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2310,
+   "end": 2412,
+   "order": 2310,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "asterions-plague",
+  "kind": "event",
+  "ch": 2721,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2721",
+  "names": [
+   {
+    "name": "Asterion's Plague",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 2721.",
+    "src": "umbra",
+    "until": 2723,
+    "loc": "Chapter 2721"
+   },
+   {
+    "s": "overview",
+    "b": "An influence that spreads through knowledge of a name and quietly rewrites the people it touches.",
+    "src": "umbra",
+    "ch": 2723,
+    "basis": "cited",
+    "loc": "Chapter 2723"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 2721,
+   "end": 2999,
+   "order": 2721,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "battle-of-the-black-skull",
+  "kind": "event",
+  "ch": 1187,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1187",
+  "names": [
+   {
+    "name": "Battle of the Black Skull",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "War between Song and Valor clans",
+     "ch": 1187,
+     "basis": "cited",
+     "loc": "Chapter 1187"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Interrupted",
+     "ch": 1204,
+     "basis": "cited",
+     "loc": "Chapter 1204"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Valor and Song meet in the Nightmare Desert to decide who will own a Citadel.",
+    "src": "umbra",
+    "ch": 1187,
+    "basis": "cited",
+    "loc": "Chapter 1187"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "took_place_at",
+    "ch": 1187,
+    "basis": "cited",
+    "loc": "Chapter 1187"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 1187,
+   "end": 1204,
+   "order": 1187,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "cassies-act-of-defiance",
+  "kind": "event",
+  "ch": 2964,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2964",
+  "names": [
+   {
+    "name": "Cassie's Act of Defiance",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Cassie is alone in a fallen tower with an enemy she cannot beat. She refuses to give in.",
+    "src": "umbra",
+    "ch": 2964,
+    "basis": "cited",
+    "loc": "Chapter 2964"
+   }
+  ],
+  "links": [
+   {
+    "to": "ebony-tower",
+    "type": "took_place_at",
+    "ch": 2964,
+    "basis": "cited",
+    "loc": "Chapter 2964"
+   },
+   {
+    "to": "ending-the-plague",
+    "type": "precedes",
+    "ch": 2985,
+    "basis": "cited",
+    "loc": "Chapter 2985"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2964,
+   "end": 2984,
+   "order": 2964,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "cassies-dream",
+  "kind": "event",
+  "ch": 297,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 297",
+  "names": [
+   {
+    "name": "Cassie's Dream",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Prophecy",
+     "ch": 297,
+     "basis": "cited",
+     "loc": "Chapter 297"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A vision from the first days on the Forgotten Shore begins to come true.",
+    "src": "umbra",
+    "ch": 297,
+    "basis": "cited",
+    "loc": "Chapter 297"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "took_place_at",
+    "ch": 297,
+    "basis": "cited",
+    "loc": "Chapter 297"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 297,
+   "end": 350,
+   "order": 297,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "cassies-plan",
+  "kind": "event",
+  "ch": 1553,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1553",
+  "names": [
+   {
+    "name": "Cassie's Plan",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1553.",
+    "src": "umbra",
+    "until": 1557,
+    "loc": "Chapter 1553"
+   },
+   {
+    "s": "overview",
+    "b": "Cassie reveals how long she has been arranging events to break fate and give a stolen choice back.",
+    "src": "umbra",
+    "ch": 1557,
+    "basis": "cited",
+    "loc": "Chapter 1557"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 1553,
+   "end": 1561,
+   "order": 1553,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "domain-war",
+  "kind": "event",
+  "ch": 1844,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1844",
+  "names": [
+   {
+    "name": "Domain War",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Win",
+     "ch": 2260,
+     "basis": "cited",
+     "loc": "Chapter 2260"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The open war between the Sword and Song Domains, fought over the bones of Godgrave.",
+    "src": "umbra",
+    "ch": 1844,
+    "basis": "cited",
+    "loc": "Chapter 1844"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 1844,
+   "end": 2260,
+   "order": 1844,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "ending-the-plague",
+  "kind": "event",
+  "ch": 2985,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2985",
+  "names": [
+   {
+    "name": "Ending the Plague",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The final plan against the Dreamspawn: make the whole of humanity forget him.",
+    "src": "umbra",
+    "ch": 2985,
+    "basis": "cited",
+    "loc": "Chapter 2985"
+   }
+  ],
+  "links": [
+   {
+    "to": "ebony-tower",
+    "type": "took_place_at",
+    "ch": 2985,
+    "basis": "cited",
+    "loc": "Chapter 2985"
+   },
+   {
+    "to": "remembrance-day",
+    "type": "precedes",
+    "ch": 3001,
+    "basis": "cited",
+    "loc": "Chapter 3001"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2985,
+   "end": 2999,
+   "order": 2985,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "eternal-city-event",
+  "kind": "event",
+  "ch": 2607,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2607",
+  "names": [
+   {
+    "name": "Eternal City",
+    "type": "primary",
+    "allow": [
+     "Eternal City"
+    ]
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Night Garden follows a hidden star map to a city where nothing can die.",
+    "src": "umbra",
+    "ch": 2607,
+    "basis": "cited",
+    "loc": "Chapter 2607"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "took_place_at",
+    "ch": 2607,
+    "basis": "cited",
+    "loc": "Chapter 2607"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2607,
+   "end": 2716,
+   "order": 2607,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "exploring-deaths-realm",
+  "kind": "event",
+  "ch": 2097,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2097",
+  "names": [
+   {
+    "name": "Exploring Death's Realm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Survived",
+     "ch": 2132,
+     "basis": "cited",
+     "loc": "Chapter 2132"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny descends into the Shadow Realm in search of the core he still lacks.",
+    "src": "umbra",
+    "ch": 2097,
+    "basis": "cited",
+    "loc": "Chapter 2097"
+   }
+  ],
+  "links": [
+   {
+    "to": "shadow-realm",
+    "type": "took_place_at",
+    "ch": 2097,
+    "basis": "cited",
+    "loc": "Chapter 2097"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2097,
+   "end": 2132,
+   "order": 2097,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "fifth-annual-dream-tournament",
+  "kind": "event",
+  "ch": 531,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 531",
+  "names": [
+   {
+    "name": "Fifth Annual Dream Tournament",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Tournament",
+     "ch": 531,
+     "basis": "cited",
+     "loc": "Chapter 531"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Won",
+     "ch": 547,
+     "basis": "cited",
+     "loc": "Chapter 547"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 531.",
+    "src": "umbra",
+    "until": 532,
+    "loc": "Chapter 531"
+   },
+   {
+    "s": "overview",
+    "b": "The Dreamscape’s greatest contest, sponsored by Valor and attended by an uninvited dog-masked amateur.",
+    "src": "umbra",
+    "ch": 532,
+    "basis": "cited",
+    "loc": "Chapter 532"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 531,
+   "end": 547,
+   "order": 531,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "fifth-nightmare",
+  "kind": "event",
+  "ch": 3161,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3161",
+  "names": [
+   {
+    "name": "Fifth Nightmare",
+    "type": "primary",
+    "allow": [
+     "Fifth Nightmare"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare",
+     "ch": 3161,
+     "basis": "cited",
+     "loc": "Chapter 3161"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Four of humanity’s strongest enter a Nightmare that nobody has ever attempted.",
+    "src": "umbra",
+    "ch": 3161,
+    "basis": "cited",
+    "loc": "Chapter 3161"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "nightmare",
+   "start": 3161,
+   "end": 3209,
+   "order": 3161,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "fifth-nightmare-preparations",
+  "kind": "event",
+  "ch": 3149,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3149",
+  "names": [
+   {
+    "name": "Fifth Nightmare Preparations",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny sets his affairs in order and tries to give up as much power as he can.",
+    "src": "umbra",
+    "ch": 3149,
+    "basis": "cited",
+    "loc": "Chapter 3149"
+   }
+  ],
+  "links": [
+   {
+    "to": "fifth-nightmare",
+    "type": "precedes",
+    "ch": 3161,
+    "basis": "cited",
+    "loc": "Chapter 3161"
+   }
+  ],
+  "event": {
+   "lane": "nightmare",
+   "start": 3149,
+   "end": 3158,
+   "order": 3149,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "first-gate-experience",
+  "kind": "event",
+  "ch": 483,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 483",
+  "names": [
+   {
+    "name": "First Gate Experience",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Gate Opening",
+     "ch": 483,
+     "basis": "cited",
+     "loc": "Chapter 483"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Win",
+     "ch": 494,
+     "basis": "cited",
+     "loc": "Chapter 494"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Gate opens beside a school, and Sunny has to choose between hiding and stepping in front of it.",
+    "src": "umbra",
+    "ch": 483,
+    "basis": "cited",
+    "loc": "Chapter 483"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 483,
+   "end": 494,
+   "order": 483,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "forging-of-shadowbound-relic",
+  "kind": "event",
+  "ch": 2054,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2054",
+  "names": [
+   {
+    "name": "Forging of Shadowbound Relic",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Creation of Shadowbound Weapon",
+     "ch": 2059,
+     "basis": "cited",
+     "loc": "Chapter 2059"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny reforges a sword and binds it to the soul of the woman who will carry it.",
+    "src": "umbra",
+    "ch": 2054,
+    "basis": "cited",
+    "loc": "Chapter 2054"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 2054,
+   "end": 2059,
+   "order": 2054,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "fourth-nightmare",
+  "kind": "event",
+  "ch": 3041,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3041",
+  "names": [
+   {
+    "name": "Fourth Nightmare",
+    "type": "primary",
+    "allow": [
+     "Fourth Nightmare"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare",
+     "ch": 3041,
+     "basis": "cited",
+     "loc": "Chapter 3041"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Conquered",
+     "ch": 3143,
+     "basis": "cited",
+     "loc": "Chapter 3143"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Six of humanity’s greatest Saints enter the Nightmare that leads to Supremacy.",
+    "src": "umbra",
+    "ch": 3041,
+    "basis": "cited",
+    "loc": "Chapter 3041"
+   }
+  ],
+  "links": [
+   {
+    "to": "the-gathering-of-demigods",
+    "type": "precedes",
+    "ch": 3144,
+    "basis": "cited",
+    "loc": "Chapter 3144"
+   }
+  ],
+  "event": {
+   "lane": "nightmare",
+   "start": 3041,
+   "end": 3142,
+   "order": 3041,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "hunger-domain-vs-mirror-domain",
+  "kind": "event",
+  "ch": 2917,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2917",
+  "names": [
+   {
+    "name": "Hunger Domain vs Mirror Domain",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Hunger Domain won",
+     "ch": 2963,
+     "basis": "cited",
+     "loc": "Chapter 2963"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Two Sovereigns fight a war that humanity loses whoever wins.",
+    "src": "umbra",
+    "ch": 2917,
+    "basis": "cited",
+    "loc": "Chapter 2917"
+   }
+  ],
+  "links": [
+   {
+    "to": "cassies-act-of-defiance",
+    "type": "precedes",
+    "ch": 2964,
+    "basis": "cited",
+    "loc": "Chapter 2964"
+   },
+   {
+    "to": "chained-isles",
+    "type": "took_place_at",
+    "ch": 2917,
+    "basis": "cited",
+    "loc": "Chapter 2917"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2917,
+   "end": 2963,
+   "order": 2917,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "imprisonment-at-night-temple",
+  "kind": "event",
+  "ch": 566,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 566",
+  "names": [
+   {
+    "name": "Imprisonment at Night Temple",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Vision-related",
+     "ch": 566,
+     "basis": "cited",
+     "loc": "Chapter 566"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Survived",
+     "ch": 596,
+     "basis": "cited",
+     "loc": "Chapter 596"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A search for a knife ends with Sunny and Cassie locked in a temple with a murderer.",
+    "src": "umbra",
+    "ch": 566,
+    "basis": "cited",
+    "loc": "Chapter 566"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "took_place_at",
+    "ch": 566,
+    "basis": "cited",
+    "loc": "Chapter 566"
+   },
+   {
+    "to": "second-nightmare",
+    "type": "precedes",
+    "ch": 601,
+    "basis": "cited",
+    "loc": "Chapter 601"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 566,
+   "end": 596,
+   "order": 566,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "jests-memories",
+  "kind": "event",
+  "ch": 2145,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2145",
+  "names": [
+   {
+    "name": "Jest's Memories",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Cassie reads an old assassin’s past and learns how Valor was born.",
+    "src": "umbra",
+    "ch": 2145,
+    "basis": "cited",
+    "loc": "Chapter 2145"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 2145,
+   "end": 2173,
+   "order": 2145,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "journey-to-the-edges-of-the-forgotten-shore",
+  "kind": "event",
+  "ch": 190,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 190",
+  "names": [
+   {
+    "name": "Journey to the edges of the Forgotten Shore",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Nephis leads her cohort to the edge of the region in search of a way out, with Sunny as a paid guide.",
+    "src": "umbra",
+    "ch": 190,
+    "basis": "cited",
+    "loc": "Chapter 190"
+   }
+  ],
+  "links": [
+   {
+    "to": "dreamer-army",
+    "type": "precedes",
+    "ch": 312,
+    "basis": "cited",
+    "loc": "Chapter 312"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 190,
+   "end": 262,
+   "order": 190,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "kingdom-of-imagination",
+  "kind": "event",
+  "ch": 2451,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2451",
+  "names": [
+   {
+    "name": "Kingdom of Imagination",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny and Effie wake as detectives in a city that should not exist.",
+    "src": "umbra",
+    "ch": 2451,
+    "basis": "cited",
+    "loc": "Chapter 2451"
+   }
+  ],
+  "links": [
+   {
+    "to": "meeting-of-the-new-sovereigns",
+    "type": "precedes",
+    "ch": 2556,
+    "basis": "cited",
+    "loc": "Chapter 2556"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2451,
+   "end": 2550,
+   "order": 2451,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "meeting-of-the-new-sovereigns",
+  "kind": "event",
+  "ch": 2556,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2556",
+  "names": [
+   {
+    "name": "Meeting of the new Sovereigns",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Three new Supremes meet at their Gates to divide what is left of the world.",
+    "src": "umbra",
+    "ch": 2556,
+    "basis": "cited",
+    "loc": "Chapter 2556"
+   }
+  ],
+  "links": [
+   {
+    "to": "eternal-city-event",
+    "type": "precedes",
+    "ch": 2607,
+    "basis": "cited",
+    "loc": "Chapter 2607"
+   },
+   {
+    "to": "eastern-quadrant",
+    "type": "took_place_at",
+    "ch": 2556,
+    "basis": "cited",
+    "loc": "Chapter 2556"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2556,
+   "end": 2559,
+   "order": 2556,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "mordrets-desperate-gamble",
+  "kind": "event",
+  "ch": 2954,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2954",
+  "names": [
+   {
+    "name": "Mordret's Desperate Gamble",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "With his army collapsing, Mordret plays the last card he has hidden.",
+    "src": "umbra",
+    "ch": 2954,
+    "basis": "cited",
+    "loc": "Chapter 2954"
+   }
+  ],
+  "links": [
+   {
+    "to": "cassies-act-of-defiance",
+    "type": "precedes",
+    "ch": 2964,
+    "basis": "cited",
+    "loc": "Chapter 2964"
+   },
+   {
+    "to": "chained-isles",
+    "type": "took_place_at",
+    "ch": 2954,
+    "basis": "cited",
+    "loc": "Chapter 2954"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2954,
+   "end": 2988,
+   "order": 2954,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "nephis-dream",
+  "kind": "event",
+  "ch": 768,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 768",
+  "names": [
+   {
+    "name": "Nephis' Dream",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Dream",
+     "ch": 768,
+     "basis": "cited",
+     "loc": "Chapter 768"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny enters the dreams of Changing Star to find out whether she is still sane.",
+    "src": "umbra",
+    "ch": 768,
+    "basis": "cited",
+    "loc": "Chapter 768"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 768,
+   "end": 769,
+   "order": 768,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "nephis-second-nightmare",
+  "kind": "event",
+  "ch": 1256,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1256",
+  "names": [
+   {
+    "name": "Nephis' Second Nightmare",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare",
+     "ch": 1256,
+     "basis": "cited",
+     "loc": "Chapter 1256"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Survived/Conquered",
+     "ch": 1258,
+     "basis": "cited",
+     "loc": "Chapter 1258"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1256.",
+    "src": "umbra",
+    "until": 1257,
+    "loc": "Chapter 1256"
+   },
+   {
+    "s": "overview",
+    "b": "Nephis remembers her second trial, which she spent as a broken woman of stone in total darkness.",
+    "src": "umbra",
+    "ch": 1257,
+    "basis": "cited",
+    "loc": "Chapter 1257"
+   }
+  ],
+  "links": [
+   {
+    "to": "underworld",
+    "type": "took_place_at",
+    "ch": 1256,
+    "basis": "cited",
+    "loc": "Chapter 1256"
+   }
+  ],
+  "event": {
+   "lane": "nightmare",
+   "start": 1256,
+   "end": 1258,
+   "order": 1256,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "orums-memories",
+  "kind": "event",
+  "ch": 1928,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1928",
+  "names": [
+   {
+    "name": "Orum's Memories",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The memories of a traitor show how the first Awakened lived, loved and fell apart.",
+    "src": "umbra",
+    "ch": 1928,
+    "basis": "cited",
+    "loc": "Chapter 1928"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 1928,
+   "end": 1942,
+   "order": 1928,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "rains-awakening",
+  "kind": "event",
+  "ch": 1815,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1815",
+  "names": [
+   {
+    "name": "Rain's Awakening",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Rain awakened",
+     "ch": 1825,
+     "basis": "cited",
+     "loc": "Chapter 1825"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1815.",
+    "src": "umbra",
+    "until": 1825,
+    "loc": "Chapter 1815"
+   },
+   {
+    "s": "overview",
+    "b": "Rain becomes the first person of the waking world to Awaken without the Nightmare Spell.",
+    "src": "umbra",
+    "ch": 1825,
+    "basis": "cited",
+    "loc": "Chapter 1825"
+   }
+  ],
+  "links": [
+   {
+    "to": "domain-war",
+    "type": "precedes",
+    "ch": 1844,
+    "basis": "cited",
+    "loc": "Chapter 1844"
+   },
+   {
+    "to": "third-nightmare",
+    "type": "precedes",
+    "ch": 1825,
+    "basis": "cited",
+    "loc": "Chapter 1825"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 1815,
+   "end": 1825,
+   "order": 1815,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "real-tomb-of-ariel",
+  "kind": "event",
+  "ch": 2845,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2845",
+  "names": [
+   {
+    "name": "Real Tomb of Ariel",
+    "type": "primary",
+    "allow": [
+     "Real Tomb of Ariel"
+    ]
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny and Nephis walk into the true Tomb of Ariel, a place the Spell had only imitated.",
+    "src": "umbra",
+    "ch": 2845,
+    "basis": "cited",
+    "loc": "Chapter 2845"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 2845,
+   "end": 2995,
+   "order": 2845,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "remembrance-day",
+  "kind": "event",
+  "ch": 3001,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3001",
+  "names": [
+   {
+    "name": "Remembrance Day",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Holiday",
+     "ch": 3001,
+     "basis": "cited",
+     "loc": "Chapter 3001"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 3001.",
+    "src": "umbra",
+    "until": 3009,
+    "loc": "Chapter 3001"
+   },
+   {
+    "s": "overview",
+    "b": "A holiday for the years that humanity can no longer remember.",
+    "src": "umbra",
+    "ch": 3009,
+    "basis": "cited",
+    "loc": "Chapter 3009"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "story",
+   "start": 3001,
+   "end": 3031,
+   "order": 3001,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "second-nightmare",
+  "kind": "event",
+  "ch": 601,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 601",
+  "names": [
+   {
+    "name": "Second Nightmare",
+    "type": "primary",
+    "allow": [
+     "Second Nightmare"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare",
+     "ch": 601,
+     "basis": "cited",
+     "loc": "Chapter 601"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Survived/Conquered",
+     "ch": 742,
+     "basis": "cited",
+     "loc": "Chapter 742"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny and four others enter the Seed inside the Ivory Tower and wake up in a kingdom that no longer exists.",
+    "src": "umbra",
+    "ch": 601,
+    "basis": "cited",
+    "loc": "Chapter 601"
+   }
+  ],
+  "links": [
+   {
+    "to": "antarctica-campaign",
+    "type": "precedes",
+    "ch": 843,
+    "basis": "cited",
+    "loc": "Chapter 843"
+   },
+   {
+    "to": "kingdom-of-hope",
+    "type": "took_place_at",
+    "ch": 601,
+    "basis": "cited",
+    "loc": "Chapter 601"
+   }
+  ],
+  "event": {
+   "lane": "nightmare",
+   "start": 601,
+   "end": 742,
+   "order": 601,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "shadows-and-light",
+  "kind": "event",
+  "ch": 345,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 345",
+  "names": [
+   {
+    "name": "Shadows and Light",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Battle",
+     "ch": 345,
+     "basis": "cited",
+     "loc": "Chapter 345"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Draw",
+     "ch": 350,
+     "basis": "cited",
+     "loc": "Chapter 350"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Only one person can leave the Crimson Spire. Two are left standing in front of it.",
+    "src": "umbra",
+    "ch": 345,
+    "basis": "cited",
+    "loc": "Chapter 345"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "took_place_at",
+    "ch": 345,
+    "basis": "cited",
+    "loc": "Chapter 345"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 345,
+   "end": 350,
+   "order": 345,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "siege-of-bastion",
+  "kind": "event",
+  "ch": 1910,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1910",
+  "names": [
+   {
+    "name": "Siege of Bastion",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Morgan holds an almost empty Bastion against her brother and his stolen army.",
+    "src": "umbra",
+    "ch": 1910,
+    "basis": "cited",
+    "loc": "Chapter 1910"
+   }
+  ],
+  "links": [
+   {
+    "to": "rivergate",
+    "type": "took_place_at",
+    "ch": 1910,
+    "basis": "cited",
+    "loc": "Chapter 1910"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 1910,
+   "end": 1914,
+   "order": 1910,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "siege-of-the-crimson-spire",
+  "kind": "event",
+  "ch": 315,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 315",
+  "names": [
+   {
+    "name": "Siege of the Crimson Spire",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Battle",
+     "ch": 315,
+     "basis": "cited",
+     "loc": "Chapter 315"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Win",
+     "ch": 332,
+     "basis": "cited",
+     "loc": "Chapter 332"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Dreamer Army attacks the red tower that has kept every Sleeper trapped on the Forgotten Shore.",
+    "src": "umbra",
+    "ch": 315,
+    "basis": "cited",
+    "loc": "Chapter 315"
+   }
+  ],
+  "links": [
+   {
+    "to": "shadows-and-light",
+    "type": "precedes",
+    "ch": 345,
+    "basis": "cited",
+    "loc": "Chapter 345"
+   },
+   {
+    "to": "forgotten-shore",
+    "type": "took_place_at",
+    "ch": 315,
+    "basis": "cited",
+    "loc": "Chapter 315"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 315,
+   "end": 332,
+   "order": 315,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "sunnys-first-nightmare",
+  "kind": "event",
+  "ch": 2,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2",
+  "names": [
+   {
+    "name": "Sunny's First Nightmare",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare",
+     "ch": 2,
+     "basis": "cited",
+     "loc": "Chapter 2"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Survived",
+     "ch": 14,
+     "basis": "cited",
+     "loc": "Chapter 14"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Begins in chapter 2. Sunny's First Nightmare is recorded here without a description.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "nightmare",
+   "start": 2,
+   "end": 14,
+   "order": 2,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "tamars-cohort-second-nightmare",
+  "kind": "event",
+  "ch": 3006,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3006",
+  "names": [
+   {
+    "name": "Tamar's Cohort Second Nightmare",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Survived/Conquered",
+     "ch": 3006,
+     "basis": "cited",
+     "loc": "Chapter 3006"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Begins in chapter 3006. Tamar's Cohort Second Nightmare is recorded here without a description.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 3006"
+   }
+  ],
+  "links": [
+   {
+    "to": "mictlan",
+    "type": "took_place_at",
+    "ch": 3006,
+    "basis": "cited",
+    "loc": "Chapter 3006"
+   }
+  ],
+  "event": {
+   "lane": "nightmare",
+   "start": 3006,
+   "order": 3006,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "the-fall-of-falcon-scott",
+  "kind": "event",
+  "ch": 983,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 983",
+  "names": [
+   {
+    "name": "The Fall of Falcon Scott",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Besiegement of Nightmare Creature to Falcon Scott",
+     "ch": 983,
+     "basis": "cited",
+     "loc": "Chapter 983"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "The entire city was frozen due to the harrowing snowstorm from the Winter Beast",
+     "ch": 1060,
+     "basis": "cited",
+     "loc": "Chapter 1060"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 983.",
+    "src": "umbra",
+    "until": 984,
+    "loc": "Chapter 983"
+   },
+   {
+    "s": "overview",
+    "b": "The Evacuation Army tries to hold one city long enough to empty it.",
+    "src": "umbra",
+    "ch": 984,
+    "basis": "cited",
+    "loc": "Chapter 984"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "took_place_at",
+    "ch": 983,
+    "basis": "cited",
+    "loc": "Chapter 983"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 983,
+   "end": 1060,
+   "order": 983,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "the-gathering-of-demigods",
+  "kind": "event",
+  "ch": 3144,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3144",
+  "names": [
+   {
+    "name": "The Gathering of Demigods",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Humanity’s Supremes meet to agree on how not to destroy each other.",
+    "src": "umbra",
+    "ch": 3144,
+    "basis": "cited",
+    "loc": "Chapter 3144"
+   }
+  ],
+  "links": [
+   {
+    "to": "fifth-nightmare-preparations",
+    "type": "precedes",
+    "ch": 3149,
+    "basis": "cited",
+    "loc": "Chapter 3149"
+   },
+   {
+    "to": "ivory-tower",
+    "type": "took_place_at",
+    "ch": 3144,
+    "basis": "cited",
+    "loc": "Chapter 3144"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 3144,
+   "end": 3148,
+   "order": 3144,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "third-nightmare",
+  "kind": "event",
+  "ch": 1231,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1231",
+  "names": [
+   {
+    "name": "Third Nightmare",
+    "type": "primary",
+    "allow": [
+     "Third Nightmare"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightmare",
+     "ch": 1231,
+     "basis": "cited",
+     "loc": "Chapter 1231"
+    }
+   ],
+   "outcome": [
+    {
+     "v": "Survived/Conquered",
+     "ch": 1580,
+     "basis": "cited",
+     "loc": "Chapter 1580"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Lost in the Nightmare Desert, the cohort enters the Tomb of Ariel through a cracked black stone.",
+    "src": "umbra",
+    "ch": 1231,
+    "basis": "cited",
+    "loc": "Chapter 1231"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "nightmare",
+   "start": 1231,
+   "end": 1580,
+   "order": 1231,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "underworld-event",
+  "kind": "event",
+  "ch": 3055,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3055",
+  "names": [
+   {
+    "name": "Underworld",
+    "type": "primary",
+    "allow": [
+     "Underworld"
+    ]
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny and Nephis go under the Hollow Mountains for the last piece of an inheritance.",
+    "src": "umbra",
+    "ch": 3055,
+    "basis": "cited",
+    "loc": "Chapter 3055"
+   }
+  ],
+  "links": [
+   {
+    "to": "underworld",
+    "type": "took_place_at",
+    "ch": 3055,
+    "basis": "cited",
+    "loc": "Chapter 3055"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 3055,
+   "end": 3111,
+   "order": 3055,
+   "certainty": "relative"
+  }
+ }
+]

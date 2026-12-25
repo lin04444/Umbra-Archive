@@ -1,0 +1,97 @@
+{
+ "note": "Pages and table rows the build left out, with the reason.",
+ "unnamed_table_rows": 212,
+ "table_rows": 441,
+ "latest_cited_chapter": 3258,
+ "skipped": {
+  "A Song of Light and Darkness": "In-world film, not part of the archive’s categories",
+  "The Devil of Antarctica": "In-world film",
+  "Guiltythree": "Real person (the author)",
+  "Citadel": "Covered by a written concept entry",
+  "Nightmare Creatures": "Covered by a written concept entry",
+  "Awakened": "Covered by a written concept entry",
+  "Sovereigns": "Covered by a written concept entry",
+  "Nightmare Gate": "Covered by a written concept entry",
+  "Seed of Nightmare": "Covered by a written concept entry",
+  "Soul Sea": "Covered by a written concept entry",
+  "Dream Gate": "Covered by a written concept entry",
+  "Soul Core": "Covered by a written concept entry",
+  "Sorcery": "Covered by a written concept entry",
+  "Weaving": "Covered by a written concept entry",
+  "Gateway": "Covered by a written concept entry",
+  "Dreamscape": "Covered by a written concept entry",
+  "Lord of Shadows": "Same person as Sunny",
+  "Rain's Shadow": "Same person as Sunny",
+  "Cassie's Fragmented Memories": "Collection of visions, not one event"
+ },
+ "missing": [
+  {
+   "page": "Age of Chaos",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Age of Daemons",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Age of Gods",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Age of Heroes",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Age of the Nightmare Spell",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Devouring Beast",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Dollhouse",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Dream Tournament",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Golden Age",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Jade Queen",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Shadow Shell",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Spirit of Beauty",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Stone Titan",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Sunny's shadows (Shadow Helpers)",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Sunny's Three-year journey",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Tiny Scavenger",
+   "reason": "No first appearance is recorded."
+  },
+  {
+   "page": "Vanishing Lake",
+   "reason": "No first appearance is recorded."
+  }
+ ]
+}

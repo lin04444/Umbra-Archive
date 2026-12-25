@@ -1,0 +1,45 @@
+[
+ {
+  "id": "umbra",
+  "title": "UMBRA editorial",
+  "kind": "editorial",
+  "license": "CC-BY-SA-3.0",
+  "permission": "Original wording written for UMBRA from cited facts",
+  "availability": "available",
+  "attribution": "Written for UMBRA. Facts checked against the chapter references of the Shadow Slave Wiki.",
+  "notes": "Descriptions are original. The chapter named with each record is the wiki’s reference, not an independent reading of the novel."
+ },
+ {
+  "id": "fandom",
+  "title": "Shadow Slave Wiki",
+  "url": "https://shadowslave.fandom.com",
+  "kind": "wiki",
+  "license": "CC-BY-SA-3.0",
+  "permission": "Open licence; read through the public MediaWiki API",
+  "availability": "available",
+  "attribution": "Contributors of the Shadow Slave Wiki (Fandom), CC BY-SA.",
+  "notes": "Names, values, relationships and chapter references only. No article text or images. The site’s HTML pages answer automated clients with a browser check, which UMBRA does not try to pass; the documented API answers openly."
+ },
+ {
+  "id": "webnovel",
+  "title": "Shadow Slave on Webnovel (official)",
+  "url": "https://www.webnovel.com",
+  "kind": "official",
+  "license": "All rights reserved",
+  "permission": "Linked, never copied",
+  "availability": "partial",
+  "attribution": "Shadow Slave by Guiltythree, published by Webnovel.",
+  "notes": "The place to read the novel. No chapter text is fetched or stored."
+ },
+ {
+  "id": "novelupdates",
+  "title": "NovelUpdates",
+  "url": "https://www.novelupdates.com",
+  "kind": "community",
+  "license": "All rights reserved",
+  "permission": "None",
+  "availability": "blocked",
+  "attribution": "NovelUpdates",
+  "notes": "Refuses automated access (403). Not used."
+ }
+]

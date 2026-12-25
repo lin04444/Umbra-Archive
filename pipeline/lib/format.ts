@@ -73,7 +73,7 @@ export interface Rec {
   text: string; ch: number; owner: string; review: string[]; allow: string[];
 }
 export const hash = (v: unknown) => createHash("sha256").update(JSON.stringify(v)).digest("hex").slice(0, 20);
-export const slugify = (s: string) => s.normalize("NFKD").toLowerCase().replace(/[’'`]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+export const slugify = (s: string) => s.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase().replace(/[’'`]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
 
 export function flatten(d: DatasetInput): Rec[] {
   const out: Rec[] = [];

@@ -1,0 +1,754 @@
+[
+ {
+  "id": "carapace-scavenger-echo",
+  "kind": "echo",
+  "ch": 46,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 46",
+  "names": [
+   {
+    "name": "Carapace Scavenger",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Echo",
+     "ch": 46,
+     "basis": "cited",
+     "loc": "Chapter 46"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 47,
+     "basis": "cited",
+     "loc": "Chapter 47"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 47,
+     "basis": "cited",
+     "loc": "Chapter 47"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 66,
+     "basis": "cited",
+     "loc": "Chapter 66"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An Echo that appears in chapter 46.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 46"
+   }
+  ],
+  "links": [
+   {
+    "to": "carapace-scavenger",
+    "type": "derived_from",
+    "ch": 46,
+    "basis": "cited",
+    "loc": "Chapter 46"
+   }
+  ]
+ },
+ {
+  "id": "crow-crow-crow-echo",
+  "kind": "echo",
+  "ch": 961,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 961",
+  "names": [
+   {
+    "name": "Crow/Crow Crow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Echo",
+     "ch": 961,
+     "basis": "cited",
+     "loc": "Chapter 961"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An Echo that appears in chapter 961.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 961"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "jade-saint-shadow",
+  "kind": "echo",
+  "ch": 2550,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2550",
+  "names": [
+   {
+    "name": "Jade Saint",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 2550,
+     "basis": "cited",
+     "loc": "Chapter 2550"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Supreme",
+     "ch": 2567,
+     "basis": "cited",
+     "loc": "Chapter 2567"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 2550,
+     "basis": "cited",
+     "loc": "Chapter 2550"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 2550.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2550"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "marble-saint-shadow",
+  "kind": "echo",
+  "ch": 310,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 310",
+  "names": [
+   {
+    "name": "Marble Saint",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 310,
+     "basis": "cited",
+     "loc": "Chapter 310"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 310,
+     "basis": "cited",
+     "loc": "Chapter 310"
+    }
+   ],
+   "class": [
+    {
+     "v": "Demon",
+     "ch": 310,
+     "basis": "cited",
+     "loc": "Chapter 310"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 310, an Awakened Demon.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 310"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "marvelous-mimic-shadow",
+  "kind": "echo",
+  "ch": 1592,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1592",
+  "names": [
+   {
+    "name": "Marvelous Mimic",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 1592,
+     "basis": "cited",
+     "loc": "Chapter 1592"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 1592,
+     "basis": "cited",
+     "loc": "Chapter 1592"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 1592,
+     "basis": "cited",
+     "loc": "Chapter 1592"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 1592, an Ascended Devil.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1592"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "mirror-beast-echo",
+  "kind": "echo",
+  "ch": 410,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 410",
+  "names": [
+   {
+    "name": "Mirror Beast",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Reflection",
+     "ch": 410,
+     "basis": "cited",
+     "loc": "Chapter 410"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 413,
+     "basis": "cited",
+     "loc": "Chapter 413"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Reflection that appears in chapter 410.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 410"
+   }
+  ],
+  "links": [
+   {
+    "to": "mirror-beast",
+    "type": "derived_from",
+    "ch": 413,
+    "basis": "cited",
+    "loc": "Chapter 413"
+   }
+  ]
+ },
+ {
+  "id": "nightmare-shadow",
+  "kind": "echo",
+  "ch": 644,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 644",
+  "names": [
+   {
+    "name": "Nightmare",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 644,
+     "basis": "cited",
+     "loc": "Chapter 644"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 655,
+     "basis": "cited",
+     "loc": "Chapter 655"
+    }
+   ],
+   "class": [
+    {
+     "v": "Terror",
+     "ch": 655,
+     "basis": "cited",
+     "loc": "Chapter 655"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 644.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 644"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "onyx-saint-shadow",
+  "kind": "echo",
+  "ch": 999,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 999",
+  "names": [
+   {
+    "name": "Onyx Saint",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 999,
+     "basis": "cited",
+     "loc": "Chapter 999"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 999,
+     "basis": "cited",
+     "loc": "Chapter 999"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 1000,
+     "basis": "cited",
+     "loc": "Chapter 1000"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 999.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 999"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "quiet-dancer-echo",
+  "kind": "echo",
+  "ch": 193,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 193",
+  "names": [
+   {
+    "name": "Quiet Dancer",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Echo",
+     "ch": 193,
+     "basis": "cited",
+     "loc": "Chapter 193"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An Echo that appears in chapter 193.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 193"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "ravenous-fiend-echo",
+  "kind": "echo",
+  "ch": 1046,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1046",
+  "names": [
+   {
+    "name": "Ravenous Fiend",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Echo",
+     "ch": 1046,
+     "basis": "cited",
+     "loc": "Chapter 1046"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An Echo that appears in chapter 1046.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1046"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "ravenous-fiend-shadow",
+  "kind": "echo",
+  "ch": 1079,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1079",
+  "names": [
+   {
+    "name": "Ravenous Fiend",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 1079,
+     "basis": "cited",
+     "loc": "Chapter 1079"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1080,
+     "basis": "cited",
+     "loc": "Chapter 1080"
+    }
+   ],
+   "class": [
+    {
+     "v": "Devil",
+     "ch": 1080,
+     "basis": "cited",
+     "loc": "Chapter 1080"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 1079.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 1079"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-blade-kurt-echo",
+  "kind": "echo",
+  "ch": 508,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 508",
+  "names": [
+   {
+    "name": "Shadow Blade Kurt",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Echo",
+     "ch": 508,
+     "basis": "cited",
+     "loc": "Chapter 508"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 510,
+     "basis": "cited",
+     "loc": "Chapter 510"
+    }
+   ],
+   "class": [
+    {
+     "v": "Beast",
+     "ch": 510,
+     "basis": "cited",
+     "loc": "Chapter 510"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An Echo that appears in chapter 508.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 508"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "soul-serpent-shadow",
+  "kind": "echo",
+  "ch": 358,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 358",
+  "names": [
+   {
+    "name": "Soul Serpent",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 358,
+     "basis": "cited",
+     "loc": "Chapter 358"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Dormant",
+     "ch": 359,
+     "basis": "cited",
+     "loc": "Chapter 359"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 359,
+     "basis": "cited",
+     "loc": "Chapter 359"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 358.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 358"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "stone-saint-echo",
+  "kind": "echo",
+  "ch": 103,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 103",
+  "names": [
+   {
+    "name": "Stone Saint",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Echo",
+     "ch": 103,
+     "basis": "cited",
+     "loc": "Chapter 103"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 105,
+     "basis": "cited",
+     "loc": "Chapter 105"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 105,
+     "basis": "cited",
+     "loc": "Chapter 105"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An Echo that appears in chapter 103.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 103"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "stone-saint-shadow",
+  "kind": "echo",
+  "ch": 106,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 106",
+  "names": [
+   {
+    "name": "Stone Saint",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 106,
+     "basis": "cited",
+     "loc": "Chapter 106"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 106,
+     "basis": "cited",
+     "loc": "Chapter 106"
+    }
+   ],
+   "class": [
+    {
+     "v": "Monster",
+     "ch": 106,
+     "basis": "cited",
+     "loc": "Chapter 106"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 106, an Awakened Monster.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 106"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "vile-shadow",
+  "kind": "echo",
+  "ch": 2980,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2980",
+  "names": [
+   {
+    "name": "Vile",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 2980,
+     "basis": "cited",
+     "loc": "Chapter 2980"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Shadow that appears in chapter 2980.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 2980"
+   }
+  ],
+  "links": []
+ }
+]

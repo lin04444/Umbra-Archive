@@ -1,0 +1,4189 @@
+[
+ {
+  "id": "awakened-academy",
+  "kind": "location",
+  "ch": 18,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 18",
+  "names": [
+   {
+    "name": "Awakened Academy",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "School",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 19"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 19"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 19",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The government’s school for people the Spell has chosen.",
+    "src": "umbra",
+    "ch": 18,
+    "basis": "cited",
+    "loc": "Chapter 18"
+   },
+   {
+    "s": "overview",
+    "b": "A fortified government campus in the Siege Capital where about a thousand Sleepers prepare for the winter solstice each year.",
+    "src": "umbra",
+    "ch": 762,
+    "basis": "cited",
+    "loc": "Chapter 762"
+   }
+  ],
+  "links": [
+   {
+    "to": "northern-quadrant-siege-capital",
+    "type": "located_in",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 19"
+   }
+  ]
+ },
+ {
+  "id": "barrows",
+  "kind": "location",
+  "ch": 2289,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2289",
+  "names": [
+   {
+    "name": "Barrows",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2289"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2289",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A field of burial mounds between the Forgotten Shore and the Burned Forest. The dark sea never went past it.",
+    "src": "umbra",
+    "ch": 2289,
+    "basis": "cited",
+    "loc": "Chapter 2289"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "located_in",
+    "ch": 2289,
+    "basis": "cited",
+    "loc": "Chapter 2289"
+   }
+  ]
+ },
+ {
+  "id": "bastion",
+  "kind": "location",
+  "ch": 127,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 127",
+  "names": [
+   {
+    "name": "Bastion",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 532"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 532"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 532",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The most prosperous of humanity’s great Citadels, a castle beside a lake and the seat of the Valor clan.",
+    "src": "umbra",
+    "ch": 127,
+    "basis": "cited",
+    "loc": "Chapter 127"
+   }
+  ],
+  "links": [
+   {
+    "to": "valor-clan",
+    "type": "associated_with",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 532",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "beast-farm",
+  "kind": "location",
+  "ch": 1599,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1599",
+  "names": [
+   {
+    "name": "Beast Farm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Farm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1599"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1599"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1599",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1599.",
+    "src": "umbra",
+    "until": 1600,
+    "loc": "Chapter 1599"
+   },
+   {
+    "s": "overview",
+    "b": "A farm outside Bastion that supplies fresh ingredients to a small café.",
+    "src": "umbra",
+    "ch": 1600,
+    "basis": "cited",
+    "loc": "Chapter 1600"
+   }
+  ],
+  "links": [
+   {
+    "to": "bastion",
+    "type": "located_in",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1599"
+   }
+  ]
+ },
+ {
+  "id": "black-obelisk",
+  "kind": "location",
+  "ch": 3021,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3021",
+  "names": [
+   {
+    "name": "Black Obelisk",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3021"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3021"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3021",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Citadel in the Stormsea shaped like a stone spire, and in truth the tip of a finger on a drowned hand.",
+    "src": "umbra",
+    "ch": 3021,
+    "basis": "cited",
+    "loc": "Chapter 3021"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "located_in",
+    "ch": 3160,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 3021"
+   },
+   {
+    "to": "river-people",
+    "type": "associated_with",
+    "ch": 3160,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 3021",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "black-skies",
+  "kind": "location",
+  "ch": 2617,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2617",
+  "names": [
+   {
+    "name": "Black Skies",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "True Realm of Storm God",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2617"
+    }
+   ],
+   "status": [
+    {
+     "v": "Consumed by Dream Realm",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2617",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The endless dark between the stars.",
+    "src": "umbra",
+    "ch": 2617,
+    "basis": "cited",
+    "loc": "Chapter 2617"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "black-skull-citadel",
+  "kind": "location",
+  "ch": 1175,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1175",
+  "names": [
+   {
+    "name": "Black Skull Citadel",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1175"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1175"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1175",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1175.",
+    "src": "umbra",
+    "until": 1187,
+    "loc": "Chapter 1175"
+   },
+   {
+    "s": "overview",
+    "b": "A huge, black, three-eyed skull in the Nightmare Desert. Valor and Song go to war over who may claim it.",
+    "src": "umbra",
+    "ch": 1187,
+    "basis": "cited",
+    "loc": "Chapter 1187"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "breastbone-hollow",
+  "kind": "location",
+  "ch": 1854,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1854",
+  "names": [
+   {
+    "name": "Breastbone Hollow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A world inside the breastbone of a dead god. Below the rank of Saint, survival there is close to impossible.",
+    "src": "umbra",
+    "ch": 1854,
+    "basis": "cited",
+    "loc": "Chapter 1854"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "located_in",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1854"
+   }
+  ]
+ },
+ {
+  "id": "bright-castle",
+  "kind": "location",
+  "ch": 39,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 39",
+  "names": [
+   {
+    "name": "Bright Castle",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Castle",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 124"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 124"
+    }
+   ],
+   "status": [
+    {
+     "v": "Burned Down",
+     "ch": 314,
+     "basis": "cited",
+     "loc": "Chapter 314"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A white castle on a hill above ruins, first glimpsed in a vision as the end of a long journey.",
+    "src": "umbra",
+    "ch": 39,
+    "basis": "cited",
+    "loc": "Chapter 39"
+   },
+   {
+    "s": "overview",
+    "b": "The only safe place on the Forgotten Shore, with a price for everyone who wants to stay.",
+    "src": "umbra",
+    "ch": 127,
+    "basis": "cited",
+    "loc": "Chapter 127"
+   },
+   {
+    "s": "overview",
+    "b": "The castle is left burned behind its last inhabitants.",
+    "src": "umbra",
+    "ch": 314,
+    "basis": "cited",
+    "loc": "Chapter 314"
+   }
+  ],
+  "links": [
+   {
+    "to": "dark-city",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 124"
+   },
+   {
+    "to": "forgotten-shore",
+    "type": "part_of",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 124"
+   }
+  ]
+ },
+ {
+  "id": "brilliant-emporium",
+  "kind": "location",
+  "ch": 189,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 189",
+  "names": [
+   {
+    "name": "Brilliant Emporium",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Shop",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 189"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 189"
+    }
+   ],
+   "status": [
+    {
+     "v": "Renewed",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 189",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The name Sunny gives his improvised trade in Memories. It outlives the ruins it was founded in.",
+    "src": "umbra",
+    "ch": 189,
+    "basis": "cited",
+    "loc": "Chapter 189"
+   }
+  ],
+  "links": [
+   {
+    "to": "northern-quadrant-siege-capital",
+    "type": "located_in",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 189"
+   }
+  ]
+ },
+ {
+  "id": "burned-forest",
+  "kind": "location",
+  "ch": 1795,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1795",
+  "names": [
+   {
+    "name": "Burned Forest",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1795"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1795"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1795",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1795.",
+    "src": "umbra",
+    "until": 1796,
+    "loc": "Chapter 1795"
+   },
+   {
+    "s": "overview",
+    "b": "A Death Zone of charred trunks as wide as towers, north of the Forgotten Shore.",
+    "src": "umbra",
+    "ch": 1796,
+    "basis": "cited",
+    "loc": "Chapter 1796"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "catacombs",
+  "kind": "location",
+  "ch": 193,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 193",
+  "names": [
+   {
+    "name": "Catacombs",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Underground cementery",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 193"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 193"
+    }
+   ],
+   "status": [
+    {
+     "v": "Ruined",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 193",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Tunnels under the Dark City, mostly collapsed and never empty.",
+    "src": "umbra",
+    "ch": 193,
+    "basis": "cited",
+    "loc": "Chapter 193"
+   }
+  ],
+  "links": [
+   {
+    "to": "dark-city",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 193"
+   },
+   {
+    "to": "forgotten-shore",
+    "type": "part_of",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 193"
+   }
+  ]
+ },
+ {
+  "id": "chained-isles",
+  "kind": "location",
+  "ch": 378,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 378",
+  "names": [
+   {
+    "name": "Chained Isles",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 379"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 379"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 379",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "First named in chapter 378. Chained Isles is recorded here without a description.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 378"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "collarbone-hollow",
+  "kind": "location",
+  "ch": 1854,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1854",
+  "names": [
+   {
+    "name": "Collarbone Hollow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A hollow inside the collarbone of a dead god and the first foothold for an army.",
+    "src": "umbra",
+    "ch": 1854,
+    "basis": "cited",
+    "loc": "Chapter 1854"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "located_in",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1854"
+   }
+  ]
+ },
+ {
+  "id": "crimson-spire",
+  "kind": "location",
+  "ch": 59,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 59",
+  "names": [
+   {
+    "name": "Crimson Spire",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Spire",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 315"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 315"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 315",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A red tower that can be seen from everywhere on the Forgotten Shore.",
+    "src": "umbra",
+    "ch": 59,
+    "basis": "cited",
+    "loc": "Chapter 59"
+   },
+   {
+    "s": "overview",
+    "b": "It stands in the centre of the Labyrinth and guards the only Gateway of the region.",
+    "src": "umbra",
+    "ch": 150,
+    "basis": "cited",
+    "loc": "Chapter 150"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 315"
+   }
+  ]
+ },
+ {
+  "id": "dark-city",
+  "kind": "location",
+  "ch": 126,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 126",
+  "names": [
+   {
+    "name": "Dark City",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "City",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 126"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 126"
+    }
+   ],
+   "status": [
+    {
+     "v": "Ruined",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 126",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A walled ruin on the Forgotten Shore. The sea stays outside its walls, and far worse things live inside.",
+    "src": "umbra",
+    "ch": 126,
+    "basis": "cited",
+    "loc": "Chapter 126"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 126"
+   }
+  ]
+ },
+ {
+  "id": "desecrated-grove",
+  "kind": "location",
+  "ch": 467,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 467",
+  "names": [
+   {
+    "name": "Desecrated Grove",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Floating Island",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 468"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 468"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 468",
+     "review": "The source gives this value without a chapter reference."
+    },
+    {
+     "v": "Burned Down",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 468",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A remote island of dead trees in the south of the Chained Isles, safe by local standards.",
+    "src": "umbra",
+    "ch": 467,
+    "basis": "cited",
+    "loc": "Chapter 467"
+   },
+   {
+    "s": "overview",
+    "b": "In the Kingdom of Hope it was the sacred grove of Heart God.",
+    "src": "umbra",
+    "ch": 635,
+    "basis": "cited",
+    "loc": "Chapter 635"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "located_in",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 468"
+   },
+   {
+    "to": "heart-god",
+    "type": "associated_with",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 468",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "eastern-quadrant",
+  "kind": "location",
+  "ch": 754,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 754",
+  "names": [
+   {
+    "name": "Eastern Quadrant",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Megacity",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One of the four quadrants in which humanity still lives.",
+    "src": "umbra",
+    "ch": 754,
+    "basis": "cited",
+    "loc": "Chapter 754"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "ebony-tower",
+  "kind": "location",
+  "ch": 443,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 443",
+  "names": [
+   {
+    "name": "Ebony Tower",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Tower on a floating island",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 443"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 443"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 443",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A pagoda of light-devouring black beneath the Chained Isles, the dark twin of the Ivory Tower.",
+    "src": "umbra",
+    "ch": 443,
+    "basis": "cited",
+    "loc": "Chapter 443"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "located_in",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 443"
+   },
+   {
+    "to": "chained-isles",
+    "type": "part_of",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 443"
+   }
+  ]
+ },
+ {
+  "id": "erebus-field",
+  "kind": "location",
+  "ch": 904,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 904",
+  "names": [
+   {
+    "name": "Erebus Field",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Siege Capital",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 904"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 904"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 960,
+     "basis": "cited",
+     "loc": "Chapter 960"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 904.",
+    "src": "umbra",
+    "until": 961,
+    "loc": "Chapter 904"
+   },
+   {
+    "s": "overview",
+    "b": "A city in Antarctica warmed by the earth itself, home to tens of millions before the evacuation.",
+    "src": "umbra",
+    "ch": 961,
+    "basis": "cited",
+    "loc": "Chapter 961"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "located_in",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 904"
+   },
+   {
+    "to": "southern-quadrant",
+    "type": "part_of",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 904"
+   }
+  ]
+ },
+ {
+  "id": "estuary",
+  "kind": "location",
+  "ch": 923,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 923",
+  "names": [
+   {
+    "name": "Estuary",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The far end of the Great River, where Ariel hid a secret.",
+    "src": "umbra",
+    "ch": 923,
+    "basis": "cited",
+    "loc": "Chapter 923"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "eternal-city",
+  "kind": "location",
+  "ch": 2602,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2602",
+  "names": [
+   {
+    "name": "Eternal City",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2720,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2602"
+    }
+   ],
+   "status": [
+    {
+     "v": "Collapsed",
+     "ch": 2716,
+     "basis": "cited",
+     "loc": "Chapter 2716"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A city said to be beyond death, built among the stars and lost beneath the waves of the Stormsea.",
+    "src": "umbra",
+    "ch": 2602,
+    "basis": "cited",
+    "loc": "Chapter 2602"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "located_in",
+    "ch": 2720,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2602"
+   }
+  ]
+ },
+ {
+  "id": "falcon-scott",
+  "kind": "location",
+  "ch": 843,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 843",
+  "names": [
+   {
+    "name": "Falcon Scott",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Siege Capital",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 843"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 843"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1060,
+     "basis": "cited",
+     "loc": "Chapter 1060"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The northernmost siege capital of the Antarctic Center and the last port for hundreds of millions of refugees.",
+    "src": "umbra",
+    "ch": 843,
+    "basis": "cited",
+    "loc": "Chapter 843"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "located_in",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 843"
+   },
+   {
+    "to": "southern-quadrant",
+    "type": "part_of",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 843"
+   }
+  ]
+ },
+ {
+  "id": "fallen-grace",
+  "kind": "location",
+  "ch": 1286,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1286",
+  "names": [
+   {
+    "name": "Fallen Grace",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "City-ships",
+     "ch": 1305,
+     "basis": "cited",
+     "loc": "Chapter 1305"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1286"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists ; Destroyed",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1286",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A city of island-ships on the Great River, ruled by a sybil.",
+    "src": "umbra",
+    "ch": 1286,
+    "basis": "cited",
+    "loc": "Chapter 1286"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "femur-hollow",
+  "kind": "location",
+  "ch": 1854,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1854",
+  "names": [
+   {
+    "name": "Femur Hollow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A hollow in the thigh bones of a dead god, scorched and deeply infested.",
+    "src": "umbra",
+    "ch": 1854,
+    "basis": "cited",
+    "loc": "Chapter 1854"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "located_in",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1854"
+   }
+  ]
+ },
+ {
+  "id": "forgotten-shore",
+  "kind": "location",
+  "ch": 30,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 30",
+  "names": [
+   {
+    "name": "Forgotten Shore",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 30"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 30"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 30",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "First named in chapter 30. Forgotten Shore is recorded here without a description.",
+    "src": "umbra",
+    "basis": "cited",
+    "loc": "Chapter 30"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "garden-of-prosperity",
+  "kind": "location",
+  "ch": 3137,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 3137",
+  "names": [
+   {
+    "name": "Garden of Prosperity",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Soul Garden",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3137"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 3160,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 3137",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A fertile island that grows inside Effie’s soul.",
+    "src": "umbra",
+    "ch": 3137,
+    "basis": "cited",
+    "loc": "Chapter 3137"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "glass-hell",
+  "kind": "location",
+  "ch": 2775,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2775",
+  "names": [
+   {
+    "name": "Glass Hell",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2775"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2775"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2775",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A vast plain of glass that stores heat like an oven, on the edge of the known Dream Realm.",
+    "src": "umbra",
+    "ch": 2775,
+    "basis": "cited",
+    "loc": "Chapter 2775"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "godgrave",
+  "kind": "location",
+  "ch": 1607,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1607",
+  "names": [
+   {
+    "name": "Godgrave",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1607"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1607"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1607",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Death Zone made of a god’s skeleton. Its sky burns anything that moves while the clouds are open.",
+    "src": "umbra",
+    "ch": 1607,
+    "basis": "cited",
+    "loc": "Chapter 1607"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "godgraves-hollows",
+  "kind": "location",
+  "ch": 2081,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2081",
+  "names": [
+   {
+    "name": "Godgrave's Hollows",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Jungle City",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2081"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2081"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2081",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The spaces inside the bones of Godgrave, filled with a jungle that eats armies.",
+    "src": "umbra",
+    "ch": 2081,
+    "basis": "cited",
+    "loc": "Chapter 2081"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "located_in",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2081"
+   }
+  ]
+ },
+ {
+  "id": "great-river",
+  "kind": "location",
+  "ch": 923,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 923",
+  "names": [
+   {
+    "name": "Great River",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The river inside the Tomb of Ariel.",
+    "src": "umbra",
+    "ch": 923,
+    "basis": "cited",
+    "loc": "Chapter 923"
+   },
+   {
+    "s": "overview",
+    "b": "It flows under seven artificial suns, from the future into the past.",
+    "src": "umbra",
+    "ch": 1335,
+    "basis": "cited",
+    "loc": "Chapter 1335"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "hell-of-ariel",
+  "kind": "location",
+  "ch": 2854,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2854",
+  "names": [
+   {
+    "name": "Hell of Ariel",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Isolated Realm",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2854"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2854",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A dead, isolated realm of black dunes where the gods locked away what they hated or feared.",
+    "src": "umbra",
+    "ch": 2854,
+    "basis": "cited",
+    "loc": "Chapter 2854"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "hollow-mountains",
+  "kind": "location",
+  "ch": 244,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 244",
+  "names": [
+   {
+    "name": "Hollow Mountains",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Mountain Chain",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 244"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 244"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exist",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 244",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A mountain chain wrapped in white mist, marked on every map as a Death Zone.",
+    "src": "umbra",
+    "ch": 244,
+    "basis": "cited",
+    "loc": "Chapter 244"
+   }
+  ],
+  "links": [
+   {
+    "to": "forgotten-shore",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 244"
+   }
+  ]
+ },
+ {
+  "id": "ivory-city",
+  "kind": "location",
+  "ch": 611,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 611",
+  "names": [
+   {
+    "name": "Ivory City",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Floating Chained City",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 611"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 611"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists inside a Nightmare",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 611",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A white city of bridges and aqueducts, the heart of the Kingdom of Hope.",
+    "src": "umbra",
+    "ch": 611,
+    "basis": "cited",
+    "loc": "Chapter 611"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "located_in",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 611"
+   }
+  ]
+ },
+ {
+  "id": "ivory-tower",
+  "kind": "location",
+  "ch": 382,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 382",
+  "names": [
+   {
+    "name": "Ivory Tower",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Tower on a floating island",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 382"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 382"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 382",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A white pagoda that floats above the Chained Isles with seven broken chains hanging from its island.",
+    "src": "umbra",
+    "ch": 382,
+    "basis": "cited",
+    "loc": "Chapter 382"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "located_in",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 382"
+   },
+   {
+    "to": "chained-isles",
+    "type": "part_of",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 382"
+   }
+  ]
+ },
+ {
+  "id": "jade-palace",
+  "kind": "location",
+  "ch": 1246,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1246",
+  "names": [
+   {
+    "name": "Jade Palace",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1246"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1246",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A palace built by the Demon of Dread for a queen.",
+    "src": "umbra",
+    "ch": 1246,
+    "basis": "cited",
+    "loc": "Chapter 1246"
+   },
+   {
+    "s": "overview",
+    "b": "In a later age it became known as Ravenheart, Citadel of the Song clan.",
+    "src": "umbra",
+    "ch": 2303,
+    "basis": "cited",
+    "loc": "Chapter 2303"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "kingdom-of-hope",
+  "kind": "location",
+  "ch": 601,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 601",
+  "names": [
+   {
+    "name": "Kingdom of Hope",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 601"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 601"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists inside a Nightmare",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 601",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Chained Isles as they were in the Age of Heroes, before they were ruined.",
+    "src": "umbra",
+    "ch": 601,
+    "basis": "cited",
+    "loc": "Chapter 601"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "lo49",
+  "kind": "location",
+  "ch": 876,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 876",
+  "names": [
+   {
+    "name": "LO49",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Research Facility",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 876"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 876"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 876",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 876.",
+    "src": "umbra",
+    "until": 878,
+    "loc": "Chapter 876"
+   },
+   {
+    "s": "overview",
+    "b": "Lunar Observatory Forty-Nine, a research station at the southern edge of Antarctica that studies the Spell.",
+    "src": "umbra",
+    "ch": 878,
+    "basis": "cited",
+    "loc": "Chapter 878"
+   }
+  ],
+  "links": [
+   {
+    "to": "southern-quadrant",
+    "type": "located_in",
+    "ch": 876,
+    "basis": "cited",
+    "loc": "Chapter 876"
+   },
+   {
+    "to": "southern-quadrant",
+    "type": "part_of",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 876"
+   }
+  ]
+ },
+ {
+  "id": "mictlan",
+  "kind": "location",
+  "ch": 2769,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2769",
+  "names": [
+   {
+    "name": "Mictlan",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Jungle City",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2769"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2769"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2769",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A great jungle city in the realm of the Sun, ruled by a winged serpent.",
+    "src": "umbra",
+    "ch": 2769,
+    "basis": "cited",
+    "loc": "Chapter 2769"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "moonriver-plain",
+  "kind": "location",
+  "ch": 1780,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1780",
+  "names": [
+   {
+    "name": "Moonriver Plain",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1780"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1780"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1780",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A bleak plain of canyons and ruins under three moons, crossed by the road to Godgrave.",
+    "src": "umbra",
+    "ch": 1780,
+    "basis": "cited",
+    "loc": "Chapter 1780"
+   }
+  ],
+  "links": [
+   {
+    "to": "ravenheart",
+    "type": "located_in",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1780"
+   }
+  ]
+ },
+ {
+  "id": "nameless-temple",
+  "kind": "location",
+  "ch": 1592,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1592",
+  "names": [
+   {
+    "name": "Nameless Temple",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Wandering Temple",
+     "ch": 1666,
+     "basis": "cited",
+     "loc": "Chapter 1666"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1592"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1592",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A ruined black temple in a deadly region of the Dream Realm, and the Citadel of its new lord.",
+    "src": "umbra",
+    "ch": 1592,
+    "basis": "cited",
+    "loc": "Chapter 1592"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "night-garden",
+  "kind": "location",
+  "ch": 1859,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1859",
+  "names": [
+   {
+    "name": "Night Garden",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1859"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1859"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1859",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The great Citadel of the House of Night, a living ship as large as a city.",
+    "src": "umbra",
+    "ch": 1859,
+    "basis": "cited",
+    "loc": "Chapter 1859"
+   }
+  ],
+  "links": [
+   {
+    "to": "stormsea",
+    "type": "located_in",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1859"
+   },
+   {
+    "to": "house-of-night",
+    "type": "associated_with",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1859",
+    "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "mordret",
+    "type": "associated_with",
+    "ch": 1864,
+    "basis": "cited",
+    "loc": "Chapter 1864"
+   },
+   {
+    "to": "government",
+    "type": "associated_with",
+    "ch": 2262,
+    "basis": "cited",
+    "loc": "Chapter 2262"
+   }
+  ]
+ },
+ {
+  "id": "night-temple",
+  "kind": "location",
+  "ch": 381,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 381",
+  "names": [
+   {
+    "name": "Night Temple",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Temple",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 381"
+    },
+    {
+     "v": "Citadel",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 381"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 381"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 381",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 381.",
+    "src": "umbra",
+    "until": 556,
+    "loc": "Chapter 381"
+   },
+   {
+    "s": "overview",
+    "b": "Officially a frontier post of Valor at the edge of the Hollow Mountains.",
+    "src": "umbra",
+    "ch": 556,
+    "basis": "cited",
+    "loc": "Chapter 556"
+   },
+   {
+    "s": "overview",
+    "b": "In truth it is a prison built for a single inmate.",
+    "src": "umbra",
+    "ch": 565,
+    "basis": "cited",
+    "loc": "Chapter 565"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "located_in",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 381"
+   },
+   {
+    "to": "valor-clan",
+    "type": "associated_with",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 381",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "nightmare-desert",
+  "kind": "location",
+  "ch": 772,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 772",
+  "names": [
+   {
+    "name": "Nightmare Desert",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1204"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1204"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1230,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1204",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A white desert where two dead armies rise each night to continue an ancient battle.",
+    "src": "umbra",
+    "ch": 772,
+    "basis": "cited",
+    "loc": "Chapter 772"
+   }
+  ],
+  "links": [
+   {
+    "to": "hollow-mountains",
+    "type": "located_in",
+    "ch": 772,
+    "basis": "cited",
+    "loc": "Chapter 772"
+   }
+  ]
+ },
+ {
+  "id": "northern-quadrant-siege-capital",
+  "kind": "location",
+  "ch": 754,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 754",
+  "names": [
+   {
+    "name": "Northern Quadrant Siege Capital",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Megacity",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The largest city left on Earth. One in ten living humans is sheltered behind its walls.",
+    "src": "umbra",
+    "ch": 754,
+    "basis": "cited",
+    "loc": "Chapter 754"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "outskirts",
+  "kind": "location",
+  "ch": 1,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Outskirts",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ],
+   "region": [
+    {
+     "v": "All Quadrants",
+     "ch": 95,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The slums outside the megacities, with bad air, bad water and no citizenship.",
+    "src": "umbra",
+    "ch": 1,
+    "basis": "cited",
+    "loc": "Chapter 1"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "ravenheart",
+  "kind": "location",
+  "ch": 369,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 369",
+  "names": [
+   {
+    "name": "Ravenheart",
+    "type": "primary",
+    "allow": [
+     "Ravenheart"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 369"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 369"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 369",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The stronghold of the Song clan and the second great human settlement of the Dream Realm.",
+    "src": "umbra",
+    "ch": 369,
+    "basis": "cited",
+    "loc": "Chapter 369"
+   }
+  ],
+  "links": [
+   {
+    "to": "song-clan",
+    "type": "associated_with",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 369",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "red-colosseum",
+  "kind": "location",
+  "ch": 604,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 604",
+  "names": [
+   {
+    "name": "Red Colosseum",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Colosseum",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 604"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 604"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists inside a Nightmare",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 604",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 604.",
+    "src": "umbra",
+    "until": 623,
+    "loc": "Chapter 604"
+   },
+   {
+    "s": "overview",
+    "b": "An arena built for one purpose: to find a warrior able to kill its mistress.",
+    "src": "umbra",
+    "ch": 623,
+    "basis": "cited",
+    "loc": "Chapter 623"
+   }
+  ],
+  "links": [
+   {
+    "to": "kingdom-of-hope",
+    "type": "located_in",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 604"
+   }
+  ]
+ },
+ {
+  "id": "red-hill",
+  "kind": "location",
+  "ch": 2775,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2775",
+  "names": [
+   {
+    "name": "Red Hill",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2801"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 2775.",
+    "src": "umbra",
+    "until": 2801,
+    "loc": "Chapter 2775"
+   },
+   {
+    "s": "overview",
+    "b": "A small, isolated city in the Glass Hell, days from any help.",
+    "src": "umbra",
+    "ch": 2801,
+    "basis": "cited",
+    "loc": "Chapter 2801"
+   }
+  ],
+  "links": [
+   {
+    "to": "glass-hell",
+    "type": "located_in",
+    "ch": 3000,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2801"
+   }
+  ]
+ },
+ {
+  "id": "rivergate",
+  "kind": "location",
+  "ch": 1910,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1910",
+  "names": [
+   {
+    "name": "Rivergate",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Region",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1910"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1910"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1914,
+     "basis": "cited",
+     "loc": "Chapter 1914"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Citadel of the Dagonet clan, a dam and lock built like a giant’s staircase.",
+    "src": "umbra",
+    "ch": 1910,
+    "basis": "cited",
+    "loc": "Chapter 1910"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "ruined-cathedral",
+  "kind": "location",
+  "ch": 96,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 96",
+  "names": [
+   {
+    "name": "Ruined Cathedral",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Cathedral",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 96"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 96"
+    }
+   ],
+   "status": [
+    {
+     "v": "Ruined",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 96",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 96.",
+    "src": "umbra",
+    "until": 97,
+    "loc": "Chapter 96"
+   },
+   {
+    "s": "overview",
+    "b": "A temple of a nameless goddess among haunted ruins, patrolled by a black knight. Sunny makes his home in the rafters.",
+    "src": "umbra",
+    "ch": 97,
+    "basis": "cited",
+    "loc": "Chapter 97"
+   }
+  ],
+  "links": [
+   {
+    "to": "followers-of-weaver",
+    "type": "member_of",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 277",
+    "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "dark-city",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 96"
+   },
+   {
+    "to": "forgotten-shore",
+    "type": "part_of",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 96"
+   }
+  ]
+ },
+ {
+  "id": "sanctuary-of-noctis",
+  "kind": "location",
+  "ch": 381,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 381",
+  "names": [
+   {
+    "name": "Sanctuary of Noctis",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 386"
+    },
+    {
+     "v": "Floating Island",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 386"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 386"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 386",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 381.",
+    "src": "umbra",
+    "until": 386,
+    "loc": "Chapter 381"
+   },
+   {
+    "s": "overview",
+    "b": "The Citadel of the Chained Isles: a ring of standing stones, an altar and an island that never sinks.",
+    "src": "umbra",
+    "ch": 386,
+    "basis": "cited",
+    "loc": "Chapter 386"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "located_in",
+    "ch": 600,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 386"
+   }
+  ]
+ },
+ {
+  "id": "shadow-realm",
+  "kind": "location",
+  "ch": 715,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 715",
+  "names": [
+   {
+    "name": "Shadow Realm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Divine Realm related to Shadow God",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 715"
+    }
+   ],
+   "status": [
+    {
+     "v": "Consumed by Dream Realm",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 715",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 715.",
+    "src": "umbra",
+    "until": 1952,
+    "loc": "Chapter 715"
+   },
+   {
+    "s": "overview",
+    "b": "The realm of the god of death, which nobody could account for.",
+    "src": "umbra",
+    "ch": 1952,
+    "basis": "cited",
+    "loc": "Chapter 1952"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "silver-web",
+  "kind": "location",
+  "ch": 1910,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1910",
+  "names": [
+   {
+    "name": "Silver Web",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1910"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1910"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1910",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1910.",
+    "src": "umbra",
+    "until": 3144,
+    "loc": "Chapter 1910"
+   },
+   {
+    "s": "overview",
+    "b": "The floating city of the River People in the delta of the River of Tears.",
+    "src": "umbra",
+    "ch": 3144,
+    "basis": "cited",
+    "loc": "Chapter 3144"
+   }
+  ],
+  "links": [
+   {
+    "to": "black-obelisk",
+    "type": "located_in",
+    "ch": 3021,
+    "basis": "cited",
+    "loc": "Chapter 3021"
+   }
+  ]
+ },
+ {
+  "id": "slaughterhouse",
+  "kind": "location",
+  "ch": 505,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 505",
+  "names": [
+   {
+    "name": "Slaughterhouse",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Nightclub",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 505"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 505"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 505",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A nightclub in the Siege Capital with an illegal reputation and an underground arena.",
+    "src": "umbra",
+    "ch": 505,
+    "basis": "cited",
+    "loc": "Chapter 505"
+   }
+  ],
+  "links": [
+   {
+    "to": "northern-quadrant-siege-capital",
+    "type": "located_in",
+    "ch": 1060,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 505"
+   }
+  ]
+ },
+ {
+  "id": "source-of-great-river",
+  "kind": "location",
+  "ch": 1487,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1487",
+  "names": [
+   {
+    "name": "Source of Great River",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The place where the Great River disappears into mist and time stops behaving.",
+    "src": "umbra",
+    "ch": 1487,
+    "basis": "cited",
+    "loc": "Chapter 1487"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "southern-quadrant",
+  "kind": "location",
+  "ch": 754,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 754",
+  "names": [
+   {
+    "name": "Southern Quadrant",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Megacity",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Antarctica, home to nine hundred million people and the first quadrant humanity has to give up.",
+    "src": "umbra",
+    "ch": 754,
+    "basis": "cited",
+    "loc": "Chapter 754"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "spine-hollow",
+  "kind": "location",
+  "ch": 1854,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1854",
+  "names": [
+   {
+    "name": "Spine Hollow",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 2260,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1854",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A flooded hollow along a dead god’s spine, and the hardest of all to conquer.",
+    "src": "umbra",
+    "ch": 1854,
+    "basis": "cited",
+    "loc": "Chapter 1854"
+   }
+  ],
+  "links": [
+   {
+    "to": "godgrave",
+    "type": "located_in",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1854"
+   }
+  ]
+ },
+ {
+  "id": "stormsea",
+  "kind": "location",
+  "ch": 454,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 454",
+  "names": [
+   {
+    "name": "Stormsea",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 454"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 454"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 600,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 454",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An endless ocean of the Dream Realm, home of the House of Night.",
+    "src": "umbra",
+    "ch": 454,
+    "basis": "cited",
+    "loc": "Chapter 454"
+   }
+  ],
+  "links": [
+   {
+    "to": "mordret",
+    "type": "associated_with",
+    "ch": 1862,
+    "basis": "cited",
+    "loc": "Chapter 1862"
+   }
+  ]
+ },
+ {
+  "id": "sun-realm",
+  "kind": "location",
+  "ch": 2769,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2769",
+  "names": [
+   {
+    "name": "Sun Realm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Divine Realm related to Sun God",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2769"
+    }
+   ],
+   "status": [
+    {
+     "v": "Consumed by Dream Realm",
+     "ch": 3000,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 2769",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The realm of the Sun in a distant past, before the ash grew deep.",
+    "src": "umbra",
+    "ch": 2769,
+    "basis": "cited",
+    "loc": "Chapter 2769"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "sunnys-brilliant-emporium-cafe-memory-boutique",
+  "kind": "location",
+  "ch": 1591,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1591",
+  "names": [
+   {
+    "name": "Sunny's Brilliant Emporium: Café & Memory Boutique",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Shop",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1591"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1591"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1840,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1591",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1591.",
+    "src": "umbra",
+    "until": 1594,
+    "loc": "Chapter 1591"
+   },
+   {
+    "s": "overview",
+    "b": "A small lakeside café in Bastion that also sells enchanted goods. The coffee is excellent and the owner is a mystery.",
+    "src": "umbra",
+    "ch": 1594,
+    "basis": "cited",
+    "loc": "Chapter 1594"
+   }
+  ],
+  "links": [
+   {
+    "to": "bastion",
+    "type": "located_in",
+    "ch": 1840,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1591"
+   }
+  ]
+ },
+ {
+  "id": "temple-of-the-chalice",
+  "kind": "location",
+  "ch": 638,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 638",
+  "names": [
+   {
+    "name": "Temple of the Chalice",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Temple",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 638"
+    },
+    {
+     "v": "Ancient Ruin",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 638"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 638"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists inside a Nightmare",
+     "ch": 750,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 638",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 638.",
+    "src": "umbra",
+    "until": 666,
+    "loc": "Chapter 638"
+   },
+   {
+    "s": "overview",
+    "b": "A temple behind a forest of swords, held by the War Maidens and lit by a chalice of white fire.",
+    "src": "umbra",
+    "ch": 666,
+    "basis": "cited",
+    "loc": "Chapter 666"
+   }
+  ],
+  "links": [
+   {
+    "to": "chained-isles",
+    "type": "located_in",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 638"
+   },
+   {
+    "to": "kingdom-of-hope",
+    "type": "part_of",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 638"
+   },
+   {
+    "to": "red-sect",
+    "type": "associated_with",
+    "ch": 750,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 638",
+    "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "temple-of-the-nightmare-spell",
+  "kind": "location",
+  "ch": 1311,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1311",
+  "names": [
+   {
+    "name": "Temple of the Nightmare Spell",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1311"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists in Tomb of Ariel",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1311",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A temple inside the Tomb of Ariel where the Nightmare Spell itself is worshipped.",
+    "src": "umbra",
+    "ch": 1311,
+    "basis": "cited",
+    "loc": "Chapter 1311"
+   }
+  ],
+  "links": [
+   {
+    "to": "weave",
+    "type": "located_in",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1311"
+   }
+  ]
+ },
+ {
+  "id": "temple-of-the-sun",
+  "kind": "location",
+  "ch": 2770,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 2770",
+  "names": [
+   {
+    "name": "Temple of the Sun",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A sacred meeting place in the Sun Realm, kept by a being who is not allowed to leave.",
+    "src": "umbra",
+    "ch": 2770,
+    "basis": "cited",
+    "loc": "Chapter 2770"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "tower-of-longing",
+  "kind": "location",
+  "ch": 752,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 752",
+  "names": [
+   {
+    "name": "Tower of Longing",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Wandering Citadel",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 752"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 752"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 752",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 752.",
+    "src": "umbra",
+    "until": 1593,
+    "loc": "Chapter 752"
+   },
+   {
+    "s": "overview",
+    "b": "The Ivory Tower in its new life: a wandering Citadel and a sign of hope to anyone under siege.",
+    "src": "umbra",
+    "ch": 1593,
+    "basis": "cited",
+    "loc": "Chapter 1593"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "twilight",
+  "kind": "location",
+  "ch": 1293,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1293",
+  "names": [
+   {
+    "name": "Twilight",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "City-ships",
+     "ch": 1305,
+     "basis": "cited",
+     "loc": "Chapter 1305"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1293"
+    }
+   ],
+   "status": [
+    {
+     "v": "Lost",
+     "ch": 1293,
+     "basis": "cited",
+     "loc": "Chapter 1293",
+     "until": 1508
+    },
+    {
+     "v": "Unleashed",
+     "ch": 1508,
+     "basis": "cited",
+     "loc": "Chapter 1508",
+     "until": 1523
+    },
+    {
+     "v": "Destroyed",
+     "ch": 1523,
+     "basis": "cited",
+     "loc": "Chapter 1523"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A city at the edge of dawn, built by an exiled king on the shell of a monstrous creature.",
+    "src": "umbra",
+    "ch": 1293,
+    "basis": "cited",
+    "loc": "Chapter 1293"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "twilight-sea",
+  "kind": "location",
+  "ch": 1279,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1279",
+  "names": [
+   {
+    "name": "Twilight Sea",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Citadel",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1279"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1279"
+    }
+   ],
+   "status": [
+    {
+     "v": "Assimilated by Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1279",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1279.",
+    "src": "umbra",
+    "until": 1450,
+    "loc": "Chapter 1279"
+   },
+   {
+    "s": "overview",
+    "b": "A beautiful world of water and islands that the Dream Realm swallowed.",
+    "src": "umbra",
+    "ch": 1450,
+    "basis": "cited",
+    "loc": "Chapter 1450"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "underworld",
+  "kind": "location",
+  "ch": 251,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 251",
+  "names": [
+   {
+    "name": "Underworld",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 251"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exist",
+     "ch": 350,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 251",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 251.",
+    "src": "umbra",
+    "until": 377,
+    "loc": "Chapter 251"
+   },
+   {
+    "s": "overview",
+    "b": "A lightless domain beneath the Hollow Mountains where a daemon once made his home.",
+    "src": "umbra",
+    "ch": 377,
+    "basis": "cited",
+    "loc": "Chapter 377"
+   }
+  ],
+  "links": [
+   {
+    "to": "hollow-mountains",
+    "type": "located_in",
+    "ch": 350,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 251"
+   }
+  ]
+ },
+ {
+  "id": "verge",
+  "kind": "location",
+  "ch": 1293,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1293",
+  "names": [
+   {
+    "name": "Verge",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "City-ships",
+     "ch": 1305,
+     "basis": "cited",
+     "loc": "Chapter 1305"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1293"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists ; Destroyed",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1293",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The city of the Seekers at the end of the Great River, fallen to the Defilement.",
+    "src": "umbra",
+    "ch": 1293,
+    "basis": "cited",
+    "loc": "Chapter 1293"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "weave",
+  "kind": "location",
+  "ch": 1286,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1286",
+  "names": [
+   {
+    "name": "Weave",
+    "type": "primary",
+    "allow": [
+     "Weave"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "City-ships",
+     "ch": 1305,
+     "basis": "cited",
+     "loc": "Chapter 1305"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1286"
+    }
+   ],
+   "status": [
+    {
+     "v": "Destroyed",
+     "ch": 1286,
+     "basis": "cited",
+     "loc": "Chapter 1286"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Mentioned for the first time in chapter 1286.",
+    "src": "umbra",
+    "until": 1308,
+    "loc": "Chapter 1286"
+   },
+   {
+    "s": "overview",
+    "b": "A floating city of windcatchers on the Great River, home to the followers of Weaver.",
+    "src": "umbra",
+    "ch": 1308,
+    "basis": "cited",
+    "loc": "Chapter 1308"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "western-quadrant",
+  "kind": "location",
+  "ch": 754,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 754",
+  "names": [
+   {
+    "name": "Western Quadrant",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Megacity",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Waking World",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists",
+     "ch": 1060,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 754",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One of the four quadrants in which humanity still lives.",
+    "src": "umbra",
+    "ch": 754,
+    "basis": "cited",
+    "loc": "Chapter 754"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "wind-flower",
+  "kind": "location",
+  "ch": 1389,
+  "basis": "cited",
+  "src": "fandom",
+  "loc": "Chapter 1389",
+  "names": [
+   {
+    "name": "Wind Flower",
+    "type": "primary",
+    "allow": [
+     "Wind Flower"
+    ]
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Island",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1389"
+    }
+   ],
+   "realm": [
+    {
+     "v": "Dream Realm",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1389"
+    }
+   ],
+   "status": [
+    {
+     "v": "Exists ; Destroyed",
+     "ch": 1590,
+     "basis": "arc_end",
+     "loc": "First appearance in chapter 1389",
+     "review": "The source gives this value without a chapter reference."
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An island inside a whirlpool of twisted time.",
+    "src": "umbra",
+    "ch": 1389,
+    "basis": "cited",
+    "loc": "Chapter 1389"
+   }
+  ],
+  "links": []
+ }
+]
