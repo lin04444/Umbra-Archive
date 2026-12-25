@@ -1,1 +1,654 @@
-[]
+[
+ {
+  "id": "blessing-of-war",
+  "kind": "ability",
+  "ch": 3137,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 3137",
+  "names": [
+   {
+    "name": "Blessing of War",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Aspect Legacy",
+     "ch": 3137,
+     "loc": "Chapter 3137"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Aspect Legacy of Effie. When it completes, a living island rises from her Soul Sea.",
+    "ch": 3137,
+    "loc": "Chapter 3137"
+   }
+  ],
+  "links": [
+   {
+    "type": "associated_with",
+    "to": "garden-of-prosperity",
+    "ch": 3137,
+    "loc": "Chapter 3137"
+   }
+  ]
+ },
+ {
+  "kind": "ability",
+  "id": "blood-weave",
+  "ch": 85,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 85",
+  "names": [
+   {
+    "name": "Blood Weave",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Attribute",
+     "ch": 85,
+     "loc": "Chapter 85"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A change in Sunny’s blood caused by a drop of a daemon’s golden ichor. He heals faster, and he does not bleed out easily.",
+    "ch": 85,
+    "loc": "Chapter 85"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "ability",
+  "id": "bone-weave",
+  "ch": 451,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 451",
+  "names": [
+   {
+    "name": "Bone Weave",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Attribute",
+     "ch": 451,
+     "loc": "Chapter 451"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The second piece of Weaver’s lineage. It settles in Sunny’s bones and makes them extraordinarily strong.",
+    "ch": 451,
+    "loc": "Chapter 451"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "longing",
+  "kind": "ability",
+  "ch": 1124,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1124",
+  "names": [
+   {
+    "name": "Longing",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Ascended Ability",
+     "ch": 1124,
+     "loc": "Chapter 1124"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 1124,
+     "loc": "Chapter 1124"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Ascended Ability of Nephis is passive and very rare for its kind.",
+    "ch": 1124,
+    "loc": "Chapter 1124"
+   },
+   {
+    "s": "capability",
+    "b": "It makes her soul immune to Corruption, which even a daemon could not claim.",
+    "ch": 1262,
+    "loc": "Chapter 1262"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "memory-of-light",
+  "kind": "ability",
+  "ch": 1525,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1525",
+  "names": [
+   {
+    "name": "Memory of Light",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Aspect Legacy",
+     "ch": 1525,
+     "loc": "Chapter 1525"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Aspect Legacy of Nephis. It grants knowledge instead of relics.",
+    "ch": 1525,
+    "loc": "Chapter 1525"
+   },
+   {
+    "s": "capability",
+    "b": "It appears as a tree with seven fruits. The first one is the Knowledge of Fire.",
+    "ch": 1679,
+    "loc": "Chapter 1679"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-bond",
+  "kind": "ability",
+  "ch": 15,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 15",
+  "names": [
+   {
+    "name": "Shadow Bond",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Innate Ability",
+     "ch": 15,
+     "loc": "Chapter 15"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Divine",
+     "ch": 15,
+     "loc": "Chapter 15"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The hidden cost of Sunny’s Aspect. Anyone who speaks his True Name aloud in his presence becomes his master, and he cannot disobey.",
+    "ch": 15,
+    "loc": "Chapter 15"
+   },
+   {
+    "s": "capability",
+    "b": "The bond joins two souls. Sunny’s powers treat his master as a part of himself.",
+    "ch": 784,
+    "loc": "Chapter 784"
+   },
+   {
+    "s": "history",
+    "b": "The bond is broken when his fate, and his True Name with it, are stolen.",
+    "ch": 1589,
+    "loc": "Chapter 1589"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-control",
+  "kind": "ability",
+  "ch": 16,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 16",
+  "names": [
+   {
+    "name": "Shadow Control",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Dormant Ability",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Dormant",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The first Ability of Sunny’s Aspect: his shadow moves on its own and does as he asks, usually with an attitude.",
+    "ch": 16,
+    "loc": "Chapter 16"
+   },
+   {
+    "s": "capability",
+    "b": "The shadow can be sent away as a scout, and he sees and hears through it. It cannot touch the material world.",
+    "ch": 18,
+    "loc": "Chapter 18"
+   },
+   {
+    "s": "capability",
+    "b": "Wrapped around his body or a weapon, it makes that body or weapon stronger.",
+    "ch": 34,
+    "loc": "Chapter 34"
+   },
+   {
+    "s": "capability",
+    "b": "His sight through it ends at the edge of his range, though he still feels that it exists.",
+    "ch": 701,
+    "loc": "Chapter 701"
+   },
+   {
+    "s": "capability",
+    "b": "As an Ascended being he commands shadows across a radius of about twenty kilometres.",
+    "ch": 1548,
+    "loc": "Chapter 1548"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-dance",
+  "kind": "ability",
+  "ch": 219,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 219",
+  "names": [
+   {
+    "name": "Shadow Dance",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Aspect Legacy",
+     "ch": 219,
+     "loc": "Chapter 219"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A shapeless battle art that Sunny has to complete by himself. It copies an opponent until it understands them well enough to beat them.",
+    "ch": 219,
+    "loc": "Chapter 219"
+   },
+   {
+    "s": "origin",
+    "b": "In a dream he sees a woman dancing with seven shadows. It is a memory of the slave whose place he took in his First Nightmare.",
+    "ch": 219,
+    "loc": "Chapter 219"
+   },
+   {
+    "s": "capability",
+    "b": "He learns to mirror one enemy, then any style he meets, then even the movements of monsters.",
+    "t": "First steps",
+    "ch": 1291,
+    "loc": "Chapter 1291"
+   },
+   {
+    "s": "capability",
+    "b": "Whoever imitates everyone may forget who they are. His True Name is what brings him back.",
+    "t": "The danger",
+    "ch": 1291,
+    "loc": "Chapter 1291"
+   },
+   {
+    "s": "capability",
+    "b": "He understands bodies so well that he can take the shape of another being, though not its magical powers.",
+    "t": "Fourth step",
+    "ch": 1946,
+    "loc": "Chapter 1946"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-incarnation",
+  "kind": "ability",
+  "ch": 1583,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1583",
+  "names": [
+   {
+    "name": "Shadow Incarnation",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Transformation Ability",
+     "ch": 1583,
+     "loc": "Chapter 1583"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 1583,
+     "loc": "Chapter 1583"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny’s Transformation turns each of his shadows into a perfect copy of himself, so that one man can be in several places.",
+    "ch": 1583,
+    "loc": "Chapter 1583"
+   },
+   {
+    "s": "capability",
+    "b": "He uses it to live more than one life at the same time.",
+    "ch": 1592,
+    "loc": "Chapter 1592"
+   },
+   {
+    "s": "capability",
+    "b": "An incarnation can give up its human form and become a shadow again without losing control.",
+    "ch": 1888,
+    "loc": "Chapter 1888"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-legion",
+  "kind": "ability",
+  "ch": 2251,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 2251",
+  "names": [
+   {
+    "name": "Shadow Legion",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Domain Ability",
+     "ch": 2251,
+     "loc": "Chapter 2251"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Supreme",
+     "ch": 2251,
+     "loc": "Chapter 2251"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny carries his Domain within his soul and can open its gates: every shadow he has collected marches out.",
+    "ch": 2251,
+    "loc": "Chapter 2251"
+   },
+   {
+    "s": "capability",
+    "b": "A fallen shade is not lost. It rises again in his soul after some time.",
+    "ch": 2664,
+    "loc": "Chapter 2664"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-manifestation",
+  "kind": "ability",
+  "ch": 744,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 744",
+  "names": [
+   {
+    "name": "Shadow Manifestation",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Ascended Ability",
+     "ch": 744,
+     "loc": "Chapter 744"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Ascended",
+     "ch": 744,
+     "loc": "Chapter 744"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny’s third Ability gives substance to shadows.",
+    "ch": 744,
+    "loc": "Chapter 744"
+   },
+   {
+    "s": "capability",
+    "b": "He can shape them into chains, blades, hands and walls, using any shadow within reach.",
+    "ch": 749,
+    "loc": "Chapter 749"
+   },
+   {
+    "s": "capability",
+    "b": "With practice he can change how a manifested shadow feels: hard as steel, slippery or sticky.",
+    "ch": 1255,
+    "loc": "Chapter 1255"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-sense",
+  "kind": "ability",
+  "ch": 105,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 105",
+  "names": [
+   {
+    "name": "Shadow Sense",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Passive",
+     "ch": 105,
+     "loc": "Chapter 105"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny feels the shape and movement of the shadows around him, even with his eyes closed.",
+    "ch": 105,
+    "loc": "Chapter 105"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shadow-step",
+  "kind": "ability",
+  "ch": 354,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 354",
+  "names": [
+   {
+    "name": "Shadow Step",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Awakened Ability",
+     "ch": 354,
+     "loc": "Chapter 354"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Awakened",
+     "ch": 354,
+     "loc": "Chapter 354"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny’s second Ability: he dives into one shadow and comes out of another.",
+    "ch": 354,
+    "loc": "Chapter 354"
+   },
+   {
+    "s": "capability",
+    "b": "The distance is limited by his shadow sense, but he can cross to one of his own shadows wherever it is.",
+    "ch": 358,
+    "loc": "Chapter 358"
+   },
+   {
+    "s": "capability",
+    "b": "After his Transcendence he can take living beings along.",
+    "ch": 1657,
+    "loc": "Chapter 1657"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "soul-flame",
+  "kind": "ability",
+  "ch": 353,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 353",
+  "names": [
+   {
+    "name": "Soul Flame",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "type": [
+    {
+     "v": "Dormant Ability",
+     "ch": 353,
+     "loc": "Chapter 353"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Dormant",
+     "ch": 353,
+     "loc": "Chapter 353"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The Dormant Ability of Nephis: a white flame of the soul that heals, strengthens and burns.",
+    "ch": 353,
+    "loc": "Chapter 353"
+   },
+   {
+    "s": "capability",
+    "b": "It hurts her every time, whether she uses it on herself or on others.",
+    "ch": 353,
+    "loc": "Chapter 353"
+   },
+   {
+    "s": "capability",
+    "b": "As a Saint she can heal at a distance.",
+    "ch": 1617,
+    "loc": "Chapter 1617"
+   },
+   {
+    "s": "capability",
+    "b": "As a Sovereign she can heal and strengthen hundreds of thousands of people without being there.",
+    "ch": 2250,
+    "loc": "Chapter 2250"
+   },
+   {
+    "s": "capability",
+    "b": "Her flame can be divided freely between many targets or gathered into one.",
+    "ch": 2574,
+    "loc": "Chapter 2574"
+   }
+  ],
+  "links": []
+ }
+]

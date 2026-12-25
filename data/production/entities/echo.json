@@ -200,16 +200,24 @@
   "links": []
  },
  {
-  "id": "marvelous-mimic-shadow",
+  "id": "marvelous-mimic",
   "kind": "echo",
   "ch": 1592,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 1592",
   "names": [
    {
     "name": "Marvelous Mimic",
     "type": "primary"
+   },
+   {
+    "name": "Dark Castle",
+    "type": "alias",
+    "ch": 2274,
+    "basis": "cited",
+    "loc": "Chapter 2274",
+    "src": "fandom"
    }
   ],
   "states": {
@@ -217,23 +225,6 @@
     {
      "v": "Shadow",
      "ch": 1592,
-     "basis": "cited",
-     "loc": "Chapter 1592"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Ascended",
-     "ch": 1592,
-     "basis": "cited",
-     "loc": "Chapter 1592"
-    }
-   ],
-   "class": [
-    {
-     "v": "Devil",
-     "ch": 1592,
-     "basis": "cited",
      "loc": "Chapter 1592"
     }
    ]
@@ -241,9 +232,8 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Shadow that appears in chapter 1592, an Ascended Devil.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "A hungry treasure chest turned into a charming cottage. It is the café, the shop and the guard dog at once.",
+    "ch": 1592,
     "loc": "Chapter 1592"
    }
   ],
@@ -300,16 +290,24 @@
   ]
  },
  {
-  "id": "nightmare-shadow",
+  "id": "nightmare-steed",
   "kind": "echo",
   "ch": 644,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 644",
   "names": [
    {
     "name": "Nightmare",
     "type": "primary"
+   },
+   {
+    "name": "Lord Nightmare",
+    "type": "alias",
+    "ch": 2829,
+    "basis": "cited",
+    "loc": "Chapter 2829",
+    "src": "fandom"
    }
   ],
   "states": {
@@ -317,33 +315,15 @@
     {
      "v": "Shadow",
      "ch": 644,
-     "basis": "cited",
      "loc": "Chapter 644"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Awakened",
-     "ch": 655,
-     "basis": "cited",
-     "loc": "Chapter 655"
-    }
-   ],
-   "class": [
-    {
-     "v": "Terror",
-     "ch": 655,
-     "basis": "cited",
-     "loc": "Chapter 655"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "A Shadow that appears in chapter 644.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "A black horse with burning eyes that masters fear and dreams. Once the mount of a fallen lord, it now carries Sunny.",
+    "ch": 644,
     "loc": "Chapter 644"
    }
   ],
@@ -434,16 +414,54 @@
   "links": []
  },
  {
-  "id": "ravenous-fiend-echo",
+  "id": "ravenous-fiend",
   "kind": "echo",
   "ch": 1046,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 1046",
   "names": [
    {
     "name": "Ravenous Fiend",
     "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Fiend",
+    "ch": 1079,
+    "loc": "Chapter 1079"
+   },
+   {
+    "name": "Shadow Fiend",
+    "type": "alias",
+    "ch": 1592,
+    "basis": "cited",
+    "loc": "Chapter 1592",
+    "src": "fandom"
+   },
+   {
+    "name": "Imp",
+    "type": "alias",
+    "ch": 1158,
+    "basis": "cited",
+    "loc": "Chapter 1158",
+    "src": "fandom"
+   },
+   {
+    "name": "Wretch Waif",
+    "type": "alias",
+    "ch": 1080,
+    "basis": "cited",
+    "loc": "Chapter 1080",
+    "src": "fandom"
+   },
+   {
+    "name": "Ugly Idiot",
+    "type": "alias",
+    "ch": 1315,
+    "basis": "cited",
+    "loc": "Chapter 1315",
+    "src": "fandom"
    }
   ],
   "states": {
@@ -451,68 +469,22 @@
     {
      "v": "Echo",
      "ch": 1046,
-     "basis": "cited",
+     "until": 1079,
      "loc": "Chapter 1046"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "An Echo that appears in chapter 1046.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 1046"
-   }
-  ],
-  "links": []
- },
- {
-  "id": "ravenous-fiend-shadow",
-  "kind": "echo",
-  "ch": 1079,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 1079",
-  "names": [
-   {
-    "name": "Ravenous Fiend",
-    "type": "primary"
-   }
-  ],
-  "states": {
-   "form": [
+    },
     {
      "v": "Shadow",
      "ch": 1079,
-     "basis": "cited",
      "loc": "Chapter 1079"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Transcendent",
-     "ch": 1080,
-     "basis": "cited",
-     "loc": "Chapter 1080"
-    }
-   ],
-   "class": [
-    {
-     "v": "Devil",
-     "ch": 1080,
-     "basis": "cited",
-     "loc": "Chapter 1080"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "A Shadow that appears in chapter 1079.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 1079"
+    "b": "A small, hungry steel demon that grows by eating metal, monsters and almost everything else.",
+    "ch": 1046,
+    "loc": "Chapter 1046"
    }
   ],
   "links": []
@@ -568,16 +540,79 @@
   "links": []
  },
  {
-  "id": "soul-serpent-shadow",
+  "id": "shadow-slayer",
+  "kind": "echo",
+  "ch": 2131,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 2131",
+  "names": [
+   {
+    "name": "Shadow Slayer",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Slayer",
+    "ch": 2131,
+    "loc": "Chapter 2131"
+   },
+   {
+    "name": "—",
+    "type": "alias",
+    "ch": 2980,
+    "basis": "cited",
+    "loc": "Chapter 2980",
+    "src": "fandom"
+   },
+   {
+    "name": "Mysterious Archer",
+    "type": "alias",
+    "ch": 2260,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 2131",
+    "review": "The source gives this value without a chapter reference.",
+    "src": "fandom"
+   }
+  ],
+  "states": {
+   "form": [
+    {
+     "v": "Shadow",
+     "ch": 2131,
+     "loc": "Chapter 2131"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A murderous archer from the realm of the dead whom Sunny defeats and makes into a Shadow. She would rather kill him.",
+    "ch": 2131,
+    "loc": "Chapter 2131"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "soul-serpent",
   "kind": "echo",
   "ch": 358,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 358",
   "names": [
    {
     "name": "Soul Serpent",
     "type": "primary"
+   },
+   {
+    "name": "Shadow Serpent",
+    "type": "alias",
+    "ch": 527,
+    "basis": "cited",
+    "loc": "Chapter 527",
+    "src": "fandom"
    }
   ],
   "states": {
@@ -585,49 +620,67 @@
     {
      "v": "Shadow",
      "ch": 358,
-     "basis": "cited",
      "loc": "Chapter 358"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Dormant",
-     "ch": 359,
-     "basis": "cited",
-     "loc": "Chapter 359"
-    }
-   ],
-   "class": [
-    {
-     "v": "Monster",
-     "ch": 359,
-     "basis": "cited",
-     "loc": "Chapter 359"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "A Shadow that appears in chapter 358.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "A black serpent that came with Sunny’s Aspect Legacy. It can also take the shape of a long black blade.",
+    "ch": 358,
     "loc": "Chapter 358"
    }
   ],
   "links": []
  },
  {
-  "id": "stone-saint-echo",
+  "id": "stone-saint",
   "kind": "echo",
   "ch": 103,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 103",
   "names": [
    {
     "name": "Stone Saint",
     "type": "primary"
+   },
+   {
+    "type": "primary",
+    "name": "Shadow Saint",
+    "ch": 106,
+    "loc": "Chapter 106"
+   },
+   {
+    "type": "alias",
+    "name": "Saint",
+    "ch": 106,
+    "loc": "Chapter 106"
+   },
+   {
+    "name": "Marble Saint",
+    "type": "alias",
+    "ch": 310,
+    "basis": "cited",
+    "loc": "Chapter 310",
+    "src": "fandom"
+   },
+   {
+    "name": "Onyx Saint",
+    "type": "alias",
+    "ch": 1000,
+    "basis": "cited",
+    "loc": "Chapter 1000",
+    "src": "fandom"
+   },
+   {
+    "name": "Jade Saint",
+    "type": "alias",
+    "ch": 2567,
+    "basis": "cited",
+    "loc": "Chapter 2567",
+    "src": "fandom"
    }
   ],
   "states": {
@@ -635,73 +688,12 @@
     {
      "v": "Echo",
      "ch": 103,
-     "basis": "cited",
+     "until": 106,
      "loc": "Chapter 103"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Awakened",
-     "ch": 105,
-     "basis": "cited",
-     "loc": "Chapter 105"
-    }
-   ],
-   "class": [
-    {
-     "v": "Monster",
-     "ch": 105,
-     "basis": "cited",
-     "loc": "Chapter 105"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "An Echo that appears in chapter 103.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 103"
-   }
-  ],
-  "links": []
- },
- {
-  "id": "stone-saint-shadow",
-  "kind": "echo",
-  "ch": 106,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 106",
-  "names": [
-   {
-    "name": "Stone Saint",
-    "type": "primary"
-   }
-  ],
-  "states": {
-   "form": [
+    },
     {
      "v": "Shadow",
      "ch": 106,
-     "basis": "cited",
-     "loc": "Chapter 106"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Awakened",
-     "ch": 106,
-     "basis": "cited",
-     "loc": "Chapter 106"
-    }
-   ],
-   "class": [
-    {
-     "v": "Monster",
-     "ch": 106,
-     "basis": "cited",
      "loc": "Chapter 106"
     }
    ]
@@ -709,13 +701,27 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Shadow that appears in chapter 106, an Awakened Monster.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "A silent knight of black stone who guarded a dark hall until Sunny defeated her. She becomes his first silent companion and the best of his teachers.",
+    "ch": 103,
+    "loc": "Chapter 103"
+   },
+   {
+    "s": "capability",
+    "b": "She never speaks, fights with perfect calm and improves with every Memory he feeds her.",
+    "ch": 106,
     "loc": "Chapter 106"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "to": "forsaken-knight",
+    "type": "killed",
+    "ch": 272,
+    "basis": "cited",
+    "loc": "Chapter 272"
+   }
+  ],
+  "featured": true
  },
  {
   "id": "vile-shadow",

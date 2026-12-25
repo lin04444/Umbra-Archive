@@ -1,5 +1,299 @@
 [
  {
+  "kind": "concept",
+  "id": "aspect-abilities",
+  "ch": 16,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 16",
+  "names": [
+   {
+    "name": "Aspect Abilities",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Aspects",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The powers an Aspect grants. One opens with each rank, starting with the Dormant Ability.",
+    "ch": 16,
+    "loc": "Chapter 16"
+   },
+   {
+    "s": "mechanic",
+    "b": "Reaching the rank of Awakened unlocks a second Ability, which often changes how the first one can be used.",
+    "ch": 354,
+    "loc": "Chapter 354"
+   },
+   {
+    "s": "mechanic",
+    "b": "Masters receive an Ascended Ability.",
+    "ch": 744,
+    "loc": "Chapter 744"
+   },
+   {
+    "s": "mechanic",
+    "b": "Saints receive a Transformation: another shape in which their Aspect can show its full extent.",
+    "ch": 1583,
+    "loc": "Chapter 1583"
+   },
+   {
+    "s": "mechanic",
+    "b": "The Ability of a Supreme is tied to their Domain.",
+    "ch": 2265,
+    "loc": "Chapter 2265"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "aspect-legacies",
+  "ch": 218,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 218",
+  "names": [
+   {
+    "name": "Aspect Legacies",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Aspect Legacies",
+     "ch": 218,
+     "loc": "Chapter 218"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 218,
+     "loc": "Chapter 218"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "An inheritance tied to certain Aspects. It has to be earned through mastery and pays out one relic at a time.",
+    "ch": 218,
+    "loc": "Chapter 218"
+   },
+   {
+    "s": "mechanic",
+    "b": "Not every legacy grants objects. Some of them give knowledge.",
+    "ch": 1525,
+    "loc": "Chapter 1525"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "aspects",
+  "kind": "concept",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Aspects",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Aspects",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A person’s own form of magic, grown from their nature and their choices. It grants extraordinary abilities and always comes with a Flaw.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Aspects are ranked on the same ladder as people and items. Divine is the highest rank, and almost nobody has ever seen one.",
+    "ch": 16,
+    "loc": "Chapter 16"
+   },
+   {
+    "s": "mechanic",
+    "b": "Not every Aspect is made for war. Utility Aspects may be useless in a fight and still make their bearers indispensable.",
+    "ch": 390,
+    "loc": "Chapter 390"
+   },
+   {
+    "s": "mechanic",
+    "b": "An Aspect does more than grant Abilities: it also opens the Soul Sea, controls essence and, much later, allows a Domain.",
+    "ch": 1073,
+    "loc": "Chapter 1073"
+   },
+   {
+    "s": "mechanic",
+    "b": "An Aspect belongs to its bearer. The Spell awakens it but does not own it.",
+    "ch": 1582,
+    "loc": "Chapter 1582"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "attributes",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Attributes",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Attributes",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Innate qualities that the Spell lists in a person’s runes. Some are talents, some are marks of ancestry and a few are closer to a prophecy.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "awakened-people",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Awakened",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Ranks",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "People who passed their First Nightmare and returned from the Dream Realm. They are humanity’s defence against the Gates.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "In strict use the word means the second rank. In daily life it covers everyone who carries the Spell.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "call-of-the-nightmare",
+  "ch": 828,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 828",
+  "names": [
+   {
+    "name": "Call of the Nightmare",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "The Spell",
+     "ch": 828,
+     "loc": "Chapter 828"
+    }
+   ],
+   "order": [
+    {
+     "v": "5",
+     "ch": 828,
+     "loc": "Chapter 828"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The pull that Awakened feel near a Seed or a Gate that is about to open.",
+    "ch": 828,
+    "loc": "Chapter 828"
+   }
+  ],
+  "links": []
+ },
+ {
   "id": "chain-breaker",
   "kind": "concept",
   "ch": 1163,
@@ -34,6 +328,646 @@
   "links": []
  },
  {
+  "kind": "concept",
+  "id": "citadels",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Citadels",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Domains",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Human fortresses in the Dream Realm, built around conquered Gateways.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Some hold a few dozen Awakened. The largest are cities, visited by hundreds of thousands of people.",
+    "ch": 398,
+    "loc": "Chapter 398"
+   },
+   {
+    "s": "mechanic",
+    "b": "A Saint can bind a Citadel to themselves. When that Saint serves a Sovereign, the Sovereign’s Domain grows with it.",
+    "ch": 1074,
+    "loc": "Chapter 1074"
+   },
+   {
+    "s": "mechanic",
+    "b": "Each Citadel has qualities of its own that a sufficiently strong owner can use.",
+    "ch": 2301,
+    "loc": "Chapter 2301"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "classes",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Classes",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Nightmare Creatures",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Classes",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Nightmare Creatures are measured twice: by rank, and by the number of their soul cores. From one core to seven they are Beast, Monster, Demon, Devil, Tyrant, Terror and Titan.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Humans have a single core and therefore no class. A creature with several cores is stronger, and often cleverer, than its rank suggests.",
+    "ch": 332,
+    "loc": "Chapter 332"
+   },
+   {
+    "s": "mechanic",
+    "b": "In the Dream Realm they fight and eat each other as readily as they hunt humans.",
+    "ch": 385,
+    "loc": "Chapter 385"
+   },
+   {
+    "s": "mechanic",
+    "b": "Their minds are not simply mad. They are bent into something that people cannot follow.",
+    "ch": 610,
+    "loc": "Chapter 610"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "corruption",
+  "kind": "concept",
+  "ch": 1262,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1262",
+  "names": [
+   {
+    "name": "Corruption",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Defilement",
+    "ch": 1289,
+    "loc": "Chapter 1289"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Cosmology",
+     "ch": 1262,
+     "loc": "Chapter 1262"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 1262,
+     "loc": "Chapter 1262"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The force that turns living beings into Nightmare Creatures by bending mind, soul and body.",
+    "ch": 1262,
+    "loc": "Chapter 1262"
+   },
+   {
+    "s": "mechanic",
+    "b": "It comes from the Void beyond the world. Merely knowing about the Void can be enough to be changed by it.",
+    "ch": 1568,
+    "loc": "Chapter 1568"
+   },
+   {
+    "s": "mechanic",
+    "b": "“Corruption” is a human word for it. Those who stand on the other side do not agree with it.",
+    "ch": 2834,
+    "loc": "Chapter 2834"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "daemons",
+  "ch": 372,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 372",
+  "names": [
+   {
+    "name": "Daemons",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Cosmology",
+     "ch": 372,
+     "loc": "Chapter 372"
+    }
+   ],
+   "order": [
+    {
+     "v": "5",
+     "ch": 372,
+     "loc": "Chapter 372"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Seven powerful beings who were neither gods nor mortals and who eventually rebelled against the gods.",
+    "ch": 372,
+    "loc": "Chapter 372"
+   },
+   {
+    "s": "mechanic",
+    "b": "Seven names are known: Weaver, Hope, Nether, Ariel, Oblivion, Mirage and Rime.",
+    "ch": 1327,
+    "loc": "Chapter 1327"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "divine-lineages",
+  "ch": 85,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 85",
+  "names": [
+   {
+    "name": "Divine Lineages",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Attributes",
+     "ch": 85,
+     "loc": "Chapter 85"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 85,
+     "loc": "Chapter 85"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A trace of something divine in the blood or soul of a mortal. Most lineages are inherited, but not all of them are.",
+    "ch": 85,
+    "loc": "Chapter 85"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "domains",
+  "kind": "concept",
+  "ch": 1073,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1073",
+  "names": [
+   {
+    "name": "Domains",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Domains",
+     "ch": 1073,
+     "loc": "Chapter 1073"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 1073,
+     "loc": "Chapter 1073"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The reach of a Supreme’s authority. Inside it the Sovereign’s Aspect sets the rules.",
+    "ch": 1073,
+    "loc": "Chapter 1073"
+   },
+   {
+    "s": "mechanic",
+    "b": "A human Domain grows through Citadels, territory and the people who follow it.",
+    "ch": 1075,
+    "loc": "Chapter 1075"
+   },
+   {
+    "s": "mechanic",
+    "b": "The step to Supremacy itself depends on understanding one’s own authority.",
+    "ch": 2126,
+    "loc": "Chapter 2126"
+   },
+   {
+    "s": "mechanic",
+    "b": "Two Sovereigns break this pattern. One keeps a Domain in the hearts of people, the other in his own soul.",
+    "ch": 2251,
+    "loc": "Chapter 2251"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "dream-gates",
+  "ch": 1586,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1586",
+  "names": [
+   {
+    "name": "Dream Gates",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Domains",
+     "ch": 1586,
+     "loc": "Chapter 1586"
+    }
+   ],
+   "order": [
+    {
+     "v": "4",
+     "ch": 1586,
+     "loc": "Chapter 1586"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A Sovereign can open a gate straight into their own Domain. It lets living people cross without falling asleep.",
+    "ch": 1586,
+    "loc": "Chapter 1586"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "dream-realm",
+  "kind": "concept",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Dream Realm",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Cosmology",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The vast, ruined world to which the Spell sends its chosen. Nightmare Creatures live in it, and people can leave only through special portals.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "It is mostly unexplored and seems dead. Its ruins show that several civilisations once lived there.",
+    "ch": 23,
+    "loc": "Chapter 23"
+   },
+   {
+    "s": "mechanic",
+    "b": "It is much larger than Earth, and its regions do not always share the same sky.",
+    "ch": 178,
+    "loc": "Chapter 178"
+   }
+  ],
+  "links": [],
+  "featured": true
+ },
+ {
+  "kind": "concept",
+  "id": "dreamscape",
+  "ch": 391,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 391",
+  "names": [
+   {
+    "name": "Dreamscape",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Other",
+     "ch": 391,
+     "loc": "Chapter 391"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 391,
+     "loc": "Chapter 391"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A shared illusion in which people duel without dying. It has leagues, stars, sponsors and fan clubs.",
+    "ch": 391,
+    "loc": "Chapter 391"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "echoes",
+  "kind": "concept",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Echoes",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Memories & Echoes",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Rare, obedient copies of slain Nightmare Creatures. They can fight and carry, but they have no soul.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "An Echo never changes. It stays exactly what its original was at the moment of death.",
+    "ch": 107,
+    "loc": "Chapter 107"
+   },
+   {
+    "s": "mechanic",
+    "b": "The Spell can also leave an Echo of a human being.",
+    "ch": 508,
+    "loc": "Chapter 508"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "flaws",
+  "kind": "concept",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Flaws",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Flaws",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The curse that comes with every Aspect. It can be an inconvenience, a lasting pain or a death sentence, so sensible people keep theirs secret.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Reversing a Flaw does not lift it. It turns into another curse, usually a worse one.",
+    "ch": 778,
+    "loc": "Chapter 778"
+   },
+   {
+    "s": "mechanic",
+    "b": "A Flaw is never random. It touches something fundamental about the person who bears it.",
+    "ch": 2032,
+    "loc": "Chapter 2032"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "gateways",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Gateways",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "The Spell",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "4",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Portals that let people leave the Dream Realm. A Gateway is also the anchor to which an Awakened returns the next time they fall asleep.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "A Gateway usually stands in or near the most prominent landmark of its region, and is rarely unguarded.",
+    "ch": 23,
+    "loc": "Chapter 23"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "gods",
+  "ch": 372,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 372",
+  "names": [
+   {
+    "name": "Gods",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Cosmology",
+     "ch": 372,
+     "loc": "Chapter 372"
+    }
+   ],
+   "order": [
+    {
+     "v": "6",
+     "ch": 372,
+     "loc": "Chapter 372"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The six gods whom history remembers: Sun, War, Heart, Beast, Storm and Shadow. All of them are dead.",
+    "ch": 372,
+    "loc": "Chapter 372"
+   },
+   {
+    "s": "mechanic",
+    "b": "There was a seventh, and the others made sure that nobody would know.",
+    "ch": 1570,
+    "loc": "Chapter 1570"
+   }
+  ],
+  "links": []
+ },
+ {
   "id": "guiding-light",
   "kind": "concept",
   "ch": 1390,
@@ -55,6 +989,45 @@
     "ch": 1390,
     "basis": "cited",
     "loc": "Chapter 1390"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "innate-abilities",
+  "ch": 15,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 15",
+  "names": [
+   {
+    "name": "Innate Abilities",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Aspects",
+     "ch": 15,
+     "loc": "Chapter 15"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 15,
+     "loc": "Chapter 15"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A rare extra property that is part of the Aspect itself. It is not learned, and it may be a burden.",
+    "ch": 15,
+    "loc": "Chapter 15"
    }
   ],
   "links": []
@@ -118,6 +1091,57 @@
   "links": []
  },
  {
+  "id": "memories",
+  "kind": "concept",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Memories",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Memories & Echoes",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Enchanted items made of essence. The Spell awards them for kills and trials. They are stored in the soul and appear when called.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Memories have ranks like creatures and tiers from one to seven, which follow the class of whatever they came from.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "A Memory is a woven object. The threads inside it let it dissolve into essence, return as matter and repair itself while it is away.",
+    "ch": 2895,
+    "loc": "Chapter 2895"
+   }
+  ],
+  "links": []
+ },
+ {
   "id": "monster-almanach",
   "kind": "concept",
   "ch": 1596,
@@ -139,6 +1163,210 @@
     "ch": 1596,
     "basis": "cited",
     "loc": "Chapter 1596"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "nightmare-gates",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Nightmare Gates",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "The Spell",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Rifts through which the horrors of the Dream Realm invade the waking world.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Governments can detect a Gate before it opens, sometimes by minutes and sometimes by days, and can estimate its Category.",
+    "t": "Warning signs",
+    "ch": 484,
+    "loc": "Chapter 484"
+   },
+   {
+    "s": "mechanic",
+    "b": "The scale used for these predictions is named after the scientist who created it.",
+    "ch": 509,
+    "loc": "Chapter 509"
+   }
+  ],
+  "links": [
+   {
+    "type": "associated_with",
+    "to": "obel-scale",
+    "ch": 509,
+    "loc": "Chapter 509"
+   }
+  ]
+ },
+ {
+  "id": "nightmare-spell",
+  "kind": "concept",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Nightmare Spell",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "The Spell",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "The Spell",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A phenomenon that appeared without warning and began to choose young people. Those it infects fall asleep and wake up inside a trial. Those who fail do not wake up as themselves.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "The infected are called Aspirants. Whoever survives the First Nightmare receives an Aspect and a tie to the Dream Realm. Whoever dies in it becomes a doorway for a monster.",
+    "t": "The trial",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "After each Nightmare the Spell weighs what a person did and rewards them accordingly. Feats that should have been impossible count for most.",
+    "t": "Appraisal",
+    "ch": 15,
+    "loc": "Chapter 15"
+   },
+   {
+    "s": "mechanic",
+    "b": "Seen from within, the Spell is a black void with countless stars joined by silver threads. Nobody can say whether it is alive.",
+    "t": "Inside the Spell",
+    "ch": 15,
+    "loc": "Chapter 15"
+   },
+   {
+    "s": "history",
+    "b": "The Spell was made by a daemon and carried to mortals by priests who believed they were saving them.",
+    "t": "A gift",
+    "ch": 1296,
+    "loc": "Chapter 1296"
+   }
+  ],
+  "links": [
+   {
+    "type": "associated_with",
+    "to": "dream-realm",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "featured": true
+ },
+ {
+  "kind": "concept",
+  "id": "nightmares",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Nightmares",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Seeds of Nightmare",
+    "ch": 458,
+    "loc": "Chapter 458"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "The Spell",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Trials of the Spell. Each is a piece of the past in which challengers take the place of someone who once lived there.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "A Nightmare grows from a Seed in the Dream Realm. If nobody conquers it in time, it blossoms and tears open a Gate into the waking world.",
+    "t": "Seeds",
+    "ch": 458,
+    "loc": "Chapter 458"
+   },
+   {
+    "s": "mechanic",
+    "b": "The First Nightmare gives a person an Aspect. The Second leads to the rank of Master and the Third to that of Saint, and each is challenged by choice.",
+    "ch": 458,
+    "loc": "Chapter 458"
+   },
+   {
+    "s": "mechanic",
+    "b": "Finding a Seed before it blooms is safer than fighting through an open Gate, but the Dream Realm is too large to search completely.",
+    "ch": 459,
+    "loc": "Chapter 459"
    }
   ],
   "links": []
@@ -196,6 +1424,51 @@
   "links": []
  },
  {
+  "kind": "concept",
+  "id": "paths-of-ascension",
+  "ch": 1306,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1306",
+  "names": [
+   {
+    "name": "Paths of Ascension",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Ranks",
+     "ch": 1306,
+     "loc": "Chapter 1306"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 1306,
+     "loc": "Chapter 1306"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Before the Spell there were other ways to climb the ranks. They were slower and harder, and they asked for no Nightmares.",
+    "ch": 1306,
+    "loc": "Chapter 1306"
+   },
+   {
+    "s": "mechanic",
+    "b": "A girl from the waking world proves that at least one of them still works.",
+    "ch": 1825,
+    "loc": "Chapter 1825"
+   }
+  ],
+  "links": []
+ },
+ {
   "id": "quiet-dancer",
   "kind": "concept",
   "ch": 193,
@@ -217,6 +1490,587 @@
     "ch": 193,
     "basis": "cited",
     "loc": "Chapter 193"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "ranks",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Ranks",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Seven Ranks",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Ranks",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Everything touched by the Spell has a rank: Dormant, Awakened, Ascended, Transcendent, Supreme, Sacred and Divine. Each step changes what a being is.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "People climb toward divinity. Creatures of the Dream Realm descend toward profanity on a ladder of their own: Dormant, Awakened, Fallen, Corrupted, Great, Cursed and Unholy.",
+    "ch": 23,
+    "loc": "Chapter 23"
+   },
+   {
+    "s": "mechanic",
+    "b": "A person who survives the First Nightmare is a Sleeper. After the first journey home they are Awakened, after a second trial a Master, and after a third a Saint.",
+    "t": "Titles",
+    "ch": 23,
+    "loc": "Chapter 23"
+   },
+   {
+    "s": "mechanic",
+    "b": "Officially nobody has gone further than Saint. Those who know better speak of Sovereigns, humans who have reached the Supreme rank.",
+    "t": "Beyond Saints",
+    "ch": 504,
+    "loc": "Chapter 504"
+   }
+  ],
+  "links": [],
+  "featured": true
+ },
+ {
+  "id": "runic-sorcery",
+  "kind": "concept",
+  "ch": 613,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 613",
+  "names": [
+   {
+    "name": "Runic Sorcery",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Sorcery",
+     "ch": 613,
+     "loc": "Chapter 613"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 613,
+     "loc": "Chapter 613"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Enchantment through inscribed runes, the kind of sorcery most mortals used.",
+    "ch": 613,
+    "loc": "Chapter 613"
+   },
+   {
+    "s": "mechanic",
+    "b": "In the Kingdom of Hope it was called Hope’s magic.",
+    "ch": 693,
+    "loc": "Chapter 693"
+   }
+  ],
+  "links": [
+   {
+    "type": "derived_from",
+    "to": "sorcery-of-names",
+    "ch": 693,
+    "loc": "Chapter 693"
+   }
+  ]
+ },
+ {
+  "kind": "concept",
+  "id": "shadows",
+  "ch": 106,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 106",
+  "names": [
+   {
+    "name": "Shadows",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Memories & Echoes",
+     "ch": 106,
+     "loc": "Chapter 106"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 106,
+     "loc": "Chapter 106"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "What Sunny’s Aspect can make of an Echo: a being of shadow that serves him, thinks and can grow stronger.",
+    "ch": 106,
+    "loc": "Chapter 106"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "shaping",
+  "kind": "concept",
+  "ch": 1318,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1318",
+  "names": [
+   {
+    "name": "Shaping",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Sorcery",
+     "ch": 1318,
+     "loc": "Chapter 1318"
+    }
+   ],
+   "order": [
+    {
+     "v": "4",
+     "ch": 1318,
+     "loc": "Chapter 1318"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The oldest form of sorcery: True Names are joined into Verses that persuade the world to change.",
+    "ch": 1318,
+    "loc": "Chapter 1318"
+   }
+  ],
+  "links": [
+   {
+    "type": "derived_from",
+    "to": "sorcery-of-names",
+    "ch": 1318,
+    "loc": "Chapter 1318"
+   }
+  ]
+ },
+ {
+  "kind": "concept",
+  "id": "shard-memories",
+  "ch": 314,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 314",
+  "names": [
+   {
+    "name": "Shard Memories",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Memories & Echoes",
+     "ch": 314,
+     "loc": "Chapter 314"
+    }
+   ],
+   "order": [
+    {
+     "v": "4",
+     "ch": 314,
+     "loc": "Chapter 314"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Seven relics of the Forgotten Shore. Together they yield the oath keys that open the way into the Crimson Spire.",
+    "ch": 314,
+    "loc": "Chapter 314"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "sorcery",
+  "ch": 613,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 613",
+  "names": [
+   {
+    "name": "Sorcery",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Sorcery",
+     "ch": 613,
+     "loc": "Chapter 613"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 613,
+     "loc": "Chapter 613"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Arts that change the world without relying on an Aspect. Waking humanity had lost them.",
+    "ch": 613,
+    "loc": "Chapter 613"
+   },
+   {
+    "s": "mechanic",
+    "b": "The best-known schools work with True Names, with runes and with threads of essence.",
+    "ch": 1318,
+    "loc": "Chapter 1318"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "sorcery-of-names",
+  "kind": "concept",
+  "ch": 693,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 693",
+  "names": [
+   {
+    "name": "Sorcery of Names",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Sorcery",
+     "ch": 693,
+     "loc": "Chapter 693"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 693,
+     "loc": "Chapter 693"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sorcery that calls on the True Names of things.",
+    "ch": 693,
+    "loc": "Chapter 693"
+   },
+   {
+    "s": "mechanic",
+    "b": "The speaker becomes the channel. A Name that is too great will break the one who speaks it.",
+    "ch": 1318,
+    "loc": "Chapter 1318"
+   },
+   {
+    "s": "mechanic",
+    "b": "Talent matters. Most people cannot hold a Name in their mind, no matter how much they practise.",
+    "ch": 2296,
+    "loc": "Chapter 2296"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "soul-cores",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Soul Cores",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Soul Cores",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "1",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The centre of a being’s spirit, where soul essence gathers. In humans it sits near the heart.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Inside the Soul Sea a core looks like a star, and it should shine.",
+    "ch": 16,
+    "loc": "Chapter 16"
+   },
+   {
+    "s": "mechanic",
+    "b": "Awakened grow by absorbing soul shards taken from slain Nightmare Creatures. There are exceptions.",
+    "ch": 34,
+    "loc": "Chapter 34"
+   },
+   {
+    "s": "mechanic",
+    "b": "Older people have trouble forming a stable core. That may be why the Spell now chooses teenagers.",
+    "ch": 912,
+    "loc": "Chapter 912"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "soul-essence",
+  "ch": 16,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 16",
+  "names": [
+   {
+    "name": "Soul Essence",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Soul Cores",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The energy that fills an Awakened body and feeds every Aspect, Memory and Echo.",
+    "ch": 16,
+    "loc": "Chapter 16"
+   },
+   {
+    "s": "mechanic",
+    "b": "It runs out in battle and recovers with rest, so long fights between Awakened are as much about saving essence as about skill.",
+    "ch": 912,
+    "loc": "Chapter 912"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "soul-sea",
+  "ch": 16,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 16",
+  "names": [
+   {
+    "name": "Soul Sea",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Soul Cores",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ],
+   "order": [
+    {
+     "v": "3",
+     "ch": 16,
+     "loc": "Chapter 16"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The inner space of an Awakened, a still sea beneath a shining core. Memories and Echoes rest there until they are called.",
+    "ch": 16,
+    "loc": "Chapter 16"
+   },
+   {
+    "s": "mechanic",
+    "b": "Its owner can look inside while still aware of the world around them, as if remembering a landscape.",
+    "ch": 591,
+    "loc": "Chapter 591"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "sovereigns",
+  "ch": 504,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 504",
+  "names": [
+   {
+    "name": "Sovereigns",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Domains",
+     "ch": 504,
+     "loc": "Chapter 504"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 504,
+     "loc": "Chapter 504"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Humans of the Supreme rank. The three who reached it rule the strongest clans in secret, and the public is not told that they exist.",
+    "ch": 504,
+    "loc": "Chapter 504"
+   },
+   {
+    "s": "mechanic",
+    "b": "Within a Domain its Sovereign is close to invincible.",
+    "ch": 1073,
+    "loc": "Chapter 1073"
+   },
+   {
+    "s": "history",
+    "b": "A new generation takes the place of the first three.",
+    "ch": 2556,
+    "loc": "Chapter 2556"
+   }
+  ],
+  "links": []
+ },
+ {
+  "id": "strings-of-fate",
+  "kind": "concept",
+  "ch": 430,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 430",
+  "names": [
+   {
+    "name": "Strings of Fate",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Cosmology",
+     "ch": 430,
+     "loc": "Chapter 430"
+    }
+   ],
+   "order": [
+    {
+     "v": "4",
+     "ch": 430,
+     "loc": "Chapter 430"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Threads that connect everything that exists, has existed or will exist. Hardly anyone can see them.",
+    "ch": 430,
+    "loc": "Chapter 430"
+   },
+   {
+    "s": "mechanic",
+    "b": "They make people part of the world. Someone without fate cannot keep a True Name, and nobody remembers them.",
+    "ch": 1589,
+    "loc": "Chapter 1589"
    }
   ],
   "links": []
@@ -276,6 +2130,147 @@
     "ch": 1594,
     "basis": "cited",
     "loc": "Chapter 1594"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "true-names",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "True Names",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Attributes",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A name the Spell gives to very few people for remarkable deeds. It is a great honour, and those who have one are watched closely.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   },
+   {
+    "s": "mechanic",
+    "b": "Bearers of a True Name are tied more closely to the mystical side of the world, for better and for worse.",
+    "ch": 1318,
+    "loc": "Chapter 1318"
+   },
+   {
+    "s": "mechanic",
+    "b": "In sorcery everything has a True Name. Most people cannot remember one even after hearing it.",
+    "ch": 2296,
+    "loc": "Chapter 2296"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "waking-world",
+  "ch": 1,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1",
+  "names": [
+   {
+    "name": "Waking World",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Cosmology",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ],
+   "order": [
+    {
+     "v": "2",
+     "ch": 1,
+     "loc": "Chapter 1"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The real world: a damaged planet of walled megacities, where Gates to the Dream Realm can open at any moment.",
+    "ch": 1,
+    "loc": "Chapter 1"
+   }
+  ],
+  "links": []
+ },
+ {
+  "kind": "concept",
+  "id": "weaving",
+  "ch": 430,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 430",
+  "names": [
+   {
+    "name": "Weaving",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "system": [
+    {
+     "v": "Sorcery",
+     "ch": 430,
+     "loc": "Chapter 430"
+    }
+   ],
+   "order": [
+    {
+     "v": "5",
+     "ch": 430,
+     "loc": "Chapter 430"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The craft of building enchantments from threads of essence. Sunny discovers it by studying the threads inside his Memories.",
+    "ch": 430,
+    "loc": "Chapter 430"
+   },
+   {
+    "s": "mechanic",
+    "b": "It is the art of the Demon of Fate, and even gods had trouble learning it.",
+    "ch": 1320,
+    "loc": "Chapter 1320"
+   },
+   {
+    "s": "mechanic",
+    "b": "Good material can replace some skill. The bones of a Great creature need little help to become a dangerous weapon.",
+    "ch": 1482,
+    "loc": "Chapter 1482"
    }
   ],
   "links": []

@@ -19,17 +19,17 @@
 overview 1-355 A half-starved young man from the outskirts who has survived alone for years by lying, cheating and expecting the worst. The Nightmare Spell has just chosen him.
 overview 355-1593 A survivor of the Forgotten Shore and bearer of a Divine Aspect that he hides from everyone who might want to own him.
 overview 1593-2252 A Saint whom the whole world has forgotten. He lives several lives at once, and nobody he loves knows his name.
-overview 2252 The Sovereign of Death: officially dead, ruler of a legion of shadows and of a kingdom he keeps in secret.
+overview 2252 A Supreme who is officially dead, ruler of a legion of shadows and of a kingdom he keeps in secret.
 biography 14 First Nightmare | Cast as a temple slave in a doomed caravan, Sunny outlives soldiers and monsters through patience and deceit. The Spell remarks on his treachery and rewards him far beyond expectation.
 biography 95 The way west | He wakes in the drowned Labyrinth of the Forgotten Shore and meets Nephis and Cassie. Learning to rely on them is harder for him than learning to fight.
 biography 161 The Dark City | In the outer settlement he kills a man to protect his secret and leaves the group. He spends months alone among the ruins and comes close to losing his mind.
 biography 350 A choice taken away | At the foot of the Gateway, Nephis uses his True Name and orders him to go home without her. She saves him, and proves that he can be commanded.
-biography 600 The Chained Isles | Now independent and wealthy, he hunts coins and secrets under two skies, finds his lost sister and prepares for a Second Nightmare.
+biography 601 The Chained Isles | Now independent and wealthy, he hunts coins and secrets under two skies, finds his lost sister and prepares for a Second Nightmare.
 biography 1000 The Devil of Antarctica | He refuses the great clans and leads a cohort of Irregulars through the evacuation of the south. The fall of Falcon Scott takes almost all of them.
 biography 1593 Forgotten | At the end of the Third Nightmare the Vile Thieving Bird tears his fate out of him. He is free of every chain and erased from every memory.
 biography 1758 Four years alone | Cut off from the Spell, he teaches himself what it once did for him, wanders the Dream Realm for three years and comes back to open a small café.
 biography 2247 Supremacy | Losing to the King of Swords, he understands that the last step is to choose his own death. He drives a blade into his heart and returns as a Supreme.
-biography 2573 Weaver’s heir | He travels after the remaining pieces of Weaver’s lineage, through a daemon’s game, an imagined city and the Eternal City.
+biography 2573 Weaver’s heir | He travels after the remaining pieces of Weaver’s lineage, through a daemon’s game, an imagined city and a city of the undying.
 biography 2987 Fate restored | The road to defeating the Dreamspawn leads him into the real Tomb of Ariel, where he regains the fate that was stolen from him.
 appearance 1 Small, pale and underfed, with dark hair and dark eyes that miss very little.
 aspect 15 Shadow Slave | A Divine Aspect left behind by a dead god. It gives him power over shadows, and it makes him a slave in waiting: whoever speaks his True Name aloud becomes his master.
@@ -84,7 +84,7 @@ soul 352 His soul can hold more than one core, so he climbs the classes of a Nig
 = attribute 353 Nephilim
 = attribute 353 Flame of Divinity
 = legacy 1525 Memory of Light
-overview 24-350 The last daughter of the Immortal Flame clan. She speaks little, fights better than anyone her age and has already received a True Name.
+overview 24-350 The last daughter of a famous clan. She speaks little, fights better than anyone her age and has already received a True Name.
 overview 350-772 Lost in the Dream Realm. She killed the ruler of the Crimson Spire and stayed behind so that others could go home.
 overview 772-2248 She walks out of the Dream Realm after two years alone, stronger and harder to reach, with a single goal: to end the Spell and those who profit from it.
 overview 2248 The Sovereign whose Domain lives in people’s hopes. Under her, humanity is one realm for the first time.
@@ -113,7 +113,7 @@ flaw 353 Pristine Soul | Using her power brings unbearable pain and wears away a
 > has_ability longing 1588
 > has_ability sorcery-of-names 1299
 > has_ability memory-of-light 1525
-> associated_with sun-god 353 Carries the lineage of Sun God.
+> associated_with sun-god 372 Carries the lineage of Sun God.
 - affiliation
 - status
 
@@ -194,11 +194,11 @@ ability 3146 As a Supreme she shares a weaker form of her strength with everyone
 = rank 1581 Transcendent
 = rank 3143 Supreme
 = attribute 1526 Dragonslayer
-overview 115 A famous singer with an impossibly handsome face, a kind heart and a talent for archery. Sunny finds him at the bottom of a hole in the Dark City.
+overview 115 A famous singer with an impossibly handsome face, a kind heart and a talent for archery. Sunny finds him at the bottom of a hole.
 biography 190 A useful friend | He buys Memories for Sunny at the castle and becomes one of the few people whose word Sunny trusts completely.
 biography 661 Burned | The Second Nightmare puts him in a ruined body, in constant pain, waiting alone for friends who may never read his message.
 biography 1085 Nightsingers | He leads an elite troop of the Evacuation Army that takes its name from his.
-biography 1521 Dragonslayer | In Twilight he faces a corrupted version of himself, the Dread Lord, and kills it with a single arrow.
+biography 1521 Dragonslayer | In Twilight he faces a corrupted version of himself and kills it with a single arrow.
 biography 2310 The Snow and the Ash | He is pulled into Ariel’s jade game with Sunny and fights in it as a piece on the board.
 ability 119 He can sense when he is being lied to. It has made him careful with people, and fond of the few who tell the truth.
 > friend_of sunny 115
@@ -222,7 +222,7 @@ ability 119 He can sense when he is being lied to. It has made him careful with 
 = aspect_rank 1061 Supreme
 overview 17 A government Master with a lazy smile and a frightening reputation. She is the first Awakened who treats Sunny as a person, because she comes from the outskirts too.
 biography 25 Advice | Before Sunny enters the Academy, she tells him what a boy from the outskirts most needs to know to stay alive.
-biography 814 Special company | She invites him into the First Irregular Company and leads it through the evacuation of Antarctica.
+biography 816 Special company | She invites him into the First Irregular Company and leads it through the evacuation of Antarctica.
 biography 1061 What is left | She is no longer truly alive. Her soul core is broken, and only the essence of what she kills keeps her body moving.
 biography 1479 Wind Flower | On an island trapped in a loop she destroys one of the Six Plagues and unlocks her Aspect Legacy.
 biography 2271 The living ship | After the Domain War she commands the Night Garden and, in all but name, the government.
@@ -257,7 +257,7 @@ flaw 2038 Crown of Thorns | She cannot kill a living person. Her body refuses as
 ability 2296 She has a rare gift for True Names and for shaping them into Verses.
 > friend_of tamar 1786
 > participated_in rains-awakening 1825
-> participated_in domain-war 1832
+> participated_in domain-war 1844
 - affiliation
 - status
 
@@ -298,7 +298,7 @@ ability 1499 Behind every mirror lies a space that belongs to him alone, a refle
 = rank 1640 Transcendent
 = rank 3143 Supreme
 = flaw 1108 Everything she touches is cut
-overview 545 Princess of Valor: sharp in mind, tongue and touch, and raised to be a weapon.
+overview 545 The heiress of a great clan, sharp in mind, tongue and touch, and raised to be a weapon.
 biography 1108 Commander in the south | She leads Valor’s forces in Antarctica and treats a war against another clan as an interesting problem.
 biography 1640 The dark forest | Blamed for the defeat at the Black Skull, she is sent into the reflection of Bastion until she has earned her place again. She comes out two years later as a Saint.
 biography 1910 Seven against a brother | With a handful of borrowed champions she defends Bastion against Mordret.
@@ -342,8 +342,8 @@ leadership 149 He gave up on escape and made the castle a kingdom of rent, guard
 = rank 1102 Ascended
 = rank 1603 Transcendent
 = rank 3143 Supreme
-overview 142 The grey-skinned leader of the castle’s Handmaidens. She is beautiful, quiet and always three thoughts ahead of the room.
-biography 308 She was never just a survivor. She is an adopted daughter of Ki Song, one of the most powerful people alive.
+overview 142 The grey-skinned leader of the women who serve in the castle. She is beautiful, quiet and always three thoughts ahead of the room.
+biography 308 She was never just a survivor. She is an adopted daughter of the woman who heads one of the Great Clans.
 biography 1105 A decade on the Forgotten Shore made her unlike any other noble: she learned to rule among people with nothing.
 biography 2183 Captive and captor | A blind prisoner plants a doubt in her: whether her mother is still the woman who raised her.
 - status
@@ -379,7 +379,7 @@ biography 1937 As a young Awakened she fought beside the parents of Nephis, befo
 biography 2185 More than one | When Cassie finally meets her, the queen is no longer a single person but a will that lives in countless corpses.
 > leads song-clan 368
 > rules ravenheart 369
-> parent_of seishan 308 Adopted
+> parent_of seishan 367 Adopted
 > parent_of revel 1856 Adopted
 > parent_of moonveil 1856 Adopted
 > parent_of silent-stalker 1102 Adopted
@@ -394,7 +394,7 @@ biography 2185 More than one | When Cassie finally meets her, the queen is no lo
 ~ primary 1528 Asterion
 ~ title 1528 Dreamspawn
 = status 3000? Imprisoned
-overview 368-1528 A name in an old list next to Song and Vale. Every other trace of him seems to have been removed.
+overview 368-1528 A name in an old list next to other names of power. Every other trace of him seems to have been removed.
 overview 1528-2721 The Dreamspawn: the first human child born in the Dream Realm, and a Sovereign whom the other Sovereigns erased.
 overview 2721 The Sovereign of the Hunger Domain. Anyone who thinks of him can become part of him.
 biography 2192 Exile | While he was on the moon, the two other Sovereigns killed his followers and forbade his name. Without people who knew him, his Domain collapsed.
@@ -415,7 +415,7 @@ biography 2760 The harvest | He wants to become a deity by consuming his own Dom
 overview 81-372 A name in an old riddle about a spider, a nest and a drop of golden blood.
 overview 372 The Demon of Fate, first of the seven daemons: a sorcerer, a liar and the most feared of all of them.
 biography 85 Ichor | One drop of Weaver’s blood is enough to change Sunny’s body for good.
-biography 1296 The Doom War | When the daemons rose against the gods, Weaver refused to join them. Hunted by both sides, Weaver gave mortals the Nightmare Spell.
+biography 1296 The war against the gods | When the daemons rose against the gods, Weaver refused to join them. Hunted by both sides, Weaver gave mortals the Nightmare Spell.
 biography 1295 Weaver had no great strength in battle, and was feared all the same, as people fear fate.
 significance 1320 Weaver’s sorcery is woven from strings of fate. Gods struggled to understand it.
 > created nightmare-spell 1296
@@ -433,7 +433,7 @@ biography 649 The bargain | He agrees to replace Sunny’s torn-out heart if Sun
 biography 707 Rebel | He was made one of Hope’s jailers. Centuries later he decides to free her, though he knows what it will cost him.
 ability 658 His power concerns souls. He can remove a memory, destroy it or keep it for himself.
 ability 731 In his Transcendent form he is a giant wolf made of moonlight.
-> owns chain-breaker 649
+> owns chain-breaker 1163
 > friend_of sunny 649
 > participated_in second-nightmare 631
 - status
@@ -463,11 +463,28 @@ biography 1051 In Antarctica she holds back a Corrupted Titan of cold almost by 
 - links
 - status
 
-@ character sable 3230 "Sable" page="Smile of Heaven"
-overview 3230 A woman met inside the Fifth Nightmare. Those who know another name for her understand why it matters.
+@ character smile-of-heaven 25 "Smile of Heaven" page="Smile of Heaven"
+~ alias 3230 Sable
+= species 25 Human
+overview 25 A famous name of the generation before Sunny’s, spoken with respect at the Academy.
+overview 27 Mother of Nephis, daughter of Immortal Flame and wife of Broken Sword.
+biography 3230 Inside the Fifth Nightmare a woman called Sable crosses the path of her grown daughter.
+> parent_of nephis 27
+> romance_with broken-sword 27
+> member_of immortal-flame-clan 27
 - names
 - links
 - status
+
+@ character orphne 2410 "Orphne" page="Orphne"
+overview 2410 A huntress in deerskin who can take the shape of beasts. She is one of the Nine.
+> associated_with shadow-slayer 2410
+- names
+
+@ character daeron 1279 "Daeron" page="Daeron"
+overview 1279 The king who led his people into the Tomb of Ariel after losing his realm. What became of him swims in the Great River.
+> parent_of wind-flower-saint 1449
+- names
 - species
 
 @ character shadow-god 2 "Shadow God" page="Shadow God"

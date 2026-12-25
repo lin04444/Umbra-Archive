@@ -1,0 +1,124 @@
+@ location forgotten-shore 30 "Forgotten Shore" page="Forgotten Shore" featured
+= realm 30 Dream Realm
+overview 30 A grey wasteland covered by a maze of blood-red coral. At night a black sea rises over it, and whatever cannot climb is taken by the water.
+history 54 Ruined statues of seven heroes stand above the coral. They once fought to bring light to this land.
+description 129 Sleepers who arrive here cannot leave. For years nobody has returned from this region.
+description 178 It lies far away from every known human Citadel, unlike any other region.
+significance 350 The Dreamer Army breaks the curse of the red spire, and hundreds of people go home in one night.
+% dream-realm 560 105 region approximate
+
+@ location chained-isles 378 "Chained Isles" page="Chained Isles" featured
+= realm 378 Dream Realm
+overview 378 Hundreds of floating islands held together by giant chains between two skies.
+description 380 Sky Below | Beneath the islands is an abyss with stars of its own, so that at night it looks like a reflection.
+description 385 The Crushing | From time to time an island rises, and a terrible weight presses down on everything on its surface. Crossing the region is a matter of timing.
+history 601 Once this was one land, green and whole, and people called it the Kingdom of Hope.
+% dream-realm 775 335 region approximate
+
+@ faction sybils 1022 "Sybils" page="Sybils"
+overview 1022 Seers of the Tomb of Ariel who guided the first settlers of the Great River.
+history 1286 Every great city of the river once had a sybil. Only one of these cities still does.
+
+@ event sunnys-first-nightmare 2 "Sunny’s First Nightmare" page="Sunny's First Nightmare"
+overview 2 The Spell sends Sunny into the past as a temple slave in a caravan crossing a frozen mountain. He has no weapon, no power and no friends.
+history 15 He is the only one who comes down from the mountain alive, with a True Name and a Divine Aspect.
+* nightmare 2 15 2 relative
+
+@ event second-nightmare-of-tamars-cohort 3006 "Second Nightmare of Tamar’s Cohort" page="Tamar's Cohort Second Nightmare"
+overview 3006 Rain’s former companions accept the trial that will make them Masters.
+* nightmare 3006 0 3006 relative
+
+@ event three-against-the-labyrinth 95 "Three against the Labyrinth"
+overview 95 Sunny, Nephis and Cassie decide to cross the crimson Labyrinth together, toward a castle that one of them has only dreamed of.
+* story 95 126 95 certain
+> took_place_at forgotten-shore 95
+
+@ event duel-for-the-bright-castle 296 "Duel for the Bright Castle"
+overview 296 Changing Star challenges Gunlaug to single combat in his own throne room.
+history 297 The Bright Lord falls. The castle turns on itself, and the survivors have to choose a new leader.
+* story 296 298 296 certain
+> took_place_at bright-castle 296
+> related_to nephis 296
+> related_to gunlaug 296
+
+@ event return-of-changing-star 772 "Return of Changing Star"
+overview 772 Two years after she was lost, Nephis appears in the waking world, a Master who conquered a Second Nightmare alone.
+* story 772 0 772 relative
+> related_to nephis 772
+
+@ event the-fateless 1589 "The Fateless"
+overview 1589 A thief that steals the uncatchable takes Sunny’s fate. The bond that enslaved him breaks, and everyone who loved him forgets that he existed.
+* story 1589 1593 1589 relative
+> related_to sunny 1589
+> related_to vile-thieving-bird 1589
+
+@ event the-last-day-of-the-first-sovereigns 2257 "The Last Day of the First Sovereigns"
+overview 2257 On the bones of Godgrave two new Supremes face the rulers of the Sword and Song Domains and win.
+* story 2257 2258 2257 certain
+> took_place_at godgrave 2257
+> related_to anvil 2257
+> related_to ki-song 2258
+> related_to sunny 2257
+> related_to nephis 2258
+
+@ event age-of-chaos 1387 "Age of Chaos"
+overview 1387 The first age anyone can speak of. There was only the Void, until gods were born in it and defeated its oldest inhabitants.
+history 1388 It ended when the Void was sealed away and the world was made.
+* world 0 0 -9000 relative Before the world
+
+@ event age-of-gods 1387 "Age of Gods"
+overview 1387 Gods, daemons and the first living creatures fought the remnants of the Void across a newborn world.
+* world 0 0 -8000 relative Prehistory
+
+@ event age-of-heroes 1387 "Age of Heroes"
+overview 1387 Humans were few and still had to conquer the land they lived on. Champions of that time could rise to extraordinary power.
+history 1388 The fall of the Kingdom of Hope marks its end.
+* world 0 0 -7000 relative Ancient era
+> related_to kingdom-of-hope 1388
+
+@ event golden-age 1388 "Golden Age"
+overview 1388 Peace, prosperity and no serious enemies. The gods grew distant, and their followers began to quarrel.
+* world 0 0 -6000 relative Ancient era
+
+@ event doom-war 1388 "Doom War"
+~ alias 1388 Age of Daemons
+overview 1388 The daemons rebelled against the gods. Mortals and other races were drawn in on both sides, and the war ruined the realm that people now call the Dream Realm.
+* world 0 0 -5000 relative Ancient era
+> related_to weaver 1388
+
+@ event age-of-the-nightmare-spell 1388 "Age of the Nightmare Spell"
+overview 1388 The present age, in which the Spell sends its chosen into the ruins of everything that came before.
+* world 0 0 -1000 relative Present era
+> related_to nightmare-spell 1388
+
+// ── Sunny's Shadows ──
+@ echo stone-saint 103 "Stone Saint" page="Shadow Saint" featured
+~ primary 106 Shadow Saint
+~ alias 106 Saint
+= form 103-106 Echo
+= form 106 Shadow
+overview 103 A silent knight of black stone who guarded a dark hall until Sunny defeated her. She becomes his first silent companion and the best of his teachers.
+capability 106 She never speaks, fights with perfect calm and improves with every Memory he feeds her.
+
+@ echo ravenous-fiend 1046 "Ravenous Fiend" page="Ravenous Fiend"
+~ alias 1079 Fiend
+= form 1046-1079 Echo
+= form 1079 Shadow
+overview 1046 A small, hungry steel demon that grows by eating metal, monsters and almost everything else.
+
+@ echo nightmare-steed 644 "Nightmare" page="Nightmare (Black Steed)"
+= form 644 Shadow
+overview 644 A black horse with burning eyes that masters fear and dreams. Once the mount of a fallen lord, it now carries Sunny.
+
+@ echo soul-serpent 358 "Soul Serpent" page="Soul Serpent"
+= form 358 Shadow
+overview 358 A black serpent that came with Sunny’s Aspect Legacy. It can also take the shape of a long black blade.
+
+@ echo marvelous-mimic 1592 "Marvelous Mimic" page="Marvelous Mimic"
+= form 1592 Shadow
+overview 1592 A hungry treasure chest turned into a charming cottage. It is the café, the shop and the guard dog at once.
+
+@ echo shadow-slayer 2131 "Shadow Slayer" page="Shadow Slayer"
+~ alias 2131 Slayer
+= form 2131 Shadow
+overview 2131 A murderous archer from the realm of the dead whom Sunny defeats and makes into a Shadow. She would rather kill him.

@@ -1,1 +1,938 @@
-[]
+[
+ {
+  "id": "q001",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "What was Sunny’s role in his First Nightmare?",
+  "choices": [
+   "A soldier",
+   "A temple slave",
+   "A prince",
+   "A sorcerer"
+  ],
+  "answer": 1,
+  "explanation": "The Spell cast him as a slave in a caravan on a frozen mountain.",
+  "ch": 3,
+  "entity": "sunny",
+  "src": "umbra",
+  "loc": "Chapter 3"
+ },
+ {
+  "id": "q002",
+  "category": "power",
+  "difficulty": 1,
+  "prompt": "Which item from his First Nightmare can be heard from miles away?",
+  "choices": [
+   "Silver Bell",
+   "A clay whistle",
+   "A war horn",
+   "A string of beads"
+  ],
+  "answer": 0,
+  "explanation": "The Silver Bell is a small memento of a long-lost home.",
+  "ch": 8,
+  "entity": "silver-bell",
+  "src": "umbra",
+  "loc": "Chapter 8"
+ },
+ {
+  "id": "q003",
+  "category": "power",
+  "difficulty": 1,
+  "prompt": "What is the name of Sunny’s Aspect?",
+  "choices": [
+   "Child of Shadows",
+   "Shadow Slave",
+   "Lost Shadow",
+   "Hidden Blade"
+  ],
+  "answer": 1,
+  "explanation": "The Spell awarded him Shadow Slave, an Aspect of the highest rank.",
+  "ch": 15,
+  "entity": "sunny",
+  "src": "umbra",
+  "loc": "Chapter 15"
+ },
+ {
+  "id": "q004",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "Which True Name did Sunny receive?",
+  "choices": [
+   "Lord of Ashes",
+   "Last Lantern",
+   "Lost from Light",
+   "Silent Blade"
+  ],
+  "answer": 2,
+  "explanation": "His True Name is Lost from Light, and he has good reason to keep it secret.",
+  "ch": 15,
+  "entity": "sunny",
+  "src": "umbra",
+  "loc": "Chapter 15"
+ },
+ {
+  "id": "q005",
+  "category": "power",
+  "difficulty": 1,
+  "prompt": "What does Sunny’s Flaw prevent?",
+  "choices": [
+   "Sleeping",
+   "Lying",
+   "Feeling pain",
+   "Using fire"
+  ],
+  "answer": 1,
+  "explanation": "Clear Conscience makes it impossible for him to lie.",
+  "ch": 17,
+  "entity": "sunny",
+  "src": "umbra",
+  "loc": "Chapter 17"
+ },
+ {
+  "id": "q006",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "Which government Master helps Sunny after his First Nightmare?",
+  "choices": [
+   "Jet",
+   "Rock",
+   "Julius",
+   "Caster"
+  ],
+  "answer": 0,
+  "explanation": "Jet is known as Soul Reaper.",
+  "ch": 25,
+  "entity": "jet",
+  "src": "umbra",
+  "loc": "Chapter 25"
+ },
+ {
+  "id": "q007",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "What subject does Julius teach at the Academy?",
+  "choices": [
+   "Swordsmanship",
+   "Wilderness Survival",
+   "Runes",
+   "Law"
+  ],
+  "answer": 1,
+  "explanation": "Sunny is one of his very few students.",
+  "ch": 25,
+  "entity": "julius",
+  "src": "umbra",
+  "loc": "Chapter 25"
+ },
+ {
+  "id": "q008",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "What True Name does Nephis bear?",
+  "choices": [
+   "Changing Star",
+   "Silver Flame",
+   "Last Dawn",
+   "White Lioness"
+  ],
+  "answer": 0,
+  "explanation": "She is one of the few people who received a True Name in the First Nightmare.",
+  "ch": 26,
+  "entity": "nephis",
+  "src": "umbra",
+  "loc": "Chapter 26"
+ },
+ {
+  "id": "q009",
+  "category": "world",
+  "difficulty": 1,
+  "prompt": "What covers the Forgotten Shore every night?",
+  "choices": [
+   "Snow",
+   "A black sea",
+   "Mist",
+   "Burning rain"
+  ],
+  "answer": 1,
+  "explanation": "The dark sea rises after sunset and retreats at dawn.",
+  "ch": 30,
+  "entity": "forgotten-shore",
+  "src": "umbra",
+  "loc": "Chapter 30"
+ },
+ {
+  "id": "q010",
+  "category": "power",
+  "difficulty": 2,
+  "prompt": "How does Sunny’s soul grow stronger?",
+  "choices": [
+   "By absorbing soul shards",
+   "With fragments of shadow from his kills",
+   "By meditating",
+   "With gold"
+  ],
+  "answer": 1,
+  "explanation": "Soul shards are useless to him, so he has to make each kill himself.",
+  "ch": 34,
+  "entity": "sunny",
+  "src": "umbra",
+  "loc": "Chapter 34"
+ },
+ {
+  "id": "q011",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "What did Cassie’s Flaw take from her?",
+  "choices": [
+   "Her voice",
+   "Her sight",
+   "Her memory",
+   "Her hearing"
+  ],
+  "answer": 1,
+  "explanation": "She is blind, but she has visions.",
+  "ch": 37,
+  "entity": "cassia",
+  "src": "umbra",
+  "loc": "Chapter 37"
+ },
+ {
+  "id": "q012",
+  "category": "world",
+  "difficulty": 2,
+  "prompt": "What makes the great tree of the Ashen Barrow so dangerous?",
+  "choices": [
+   "It throws spears",
+   "It makes people forget that they want to leave",
+   "It explodes",
+   "It copies faces"
+  ],
+  "answer": 1,
+  "explanation": "The Soul Devouring Tree calms its victims until they stop resisting.",
+  "ch": 86,
+  "entity": "soul-devouring-tree",
+  "src": "umbra",
+  "loc": "Chapter 86"
+ },
+ {
+  "id": "q013",
+  "category": "power",
+  "difficulty": 2,
+  "prompt": "What did a drop of golden ichor change in Sunny?",
+  "choices": [
+   "His eyes",
+   "His blood",
+   "His voice",
+   "His height"
+  ],
+  "answer": 1,
+  "explanation": "It is the source of Blood Weave.",
+  "ch": 85,
+  "entity": "blood-weave",
+  "src": "umbra",
+  "loc": "Chapter 85"
+ },
+ {
+  "id": "q014",
+  "category": "power",
+  "difficulty": 2,
+  "prompt": "What does Sunny gain when his first Echo changes in his soul?",
+  "choices": [
+   "A Memory",
+   "A Shadow",
+   "A second Flaw",
+   "A Citadel"
+  ],
+  "answer": 1,
+  "explanation": "Stone Saint becomes his Shadow and can grow stronger.",
+  "ch": 106,
+  "entity": "stone-saint",
+  "src": "umbra",
+  "loc": "Chapter 106"
+ },
+ {
+  "id": "q015",
+  "category": "characters",
+  "difficulty": 1,
+  "prompt": "What was Kai famous for before he came to the Forgotten Shore?",
+  "choices": [
+   "Singing",
+   "Cooking",
+   "Politics",
+   "Chess"
+  ],
+  "answer": 0,
+  "explanation": "Kai is a celebrated singer.",
+  "ch": 118,
+  "entity": "kai",
+  "src": "umbra",
+  "loc": "Chapter 118"
+ },
+ {
+  "id": "q016",
+  "category": "world",
+  "difficulty": 1,
+  "prompt": "Who rules the Bright Castle when Sunny’s group arrives in the Dark City?",
+  "choices": [
+   "Caster",
+   "Gunlaug",
+   "Seishan",
+   "Harper"
+  ],
+  "answer": 1,
+  "explanation": "The Bright Lord wears golden armour that no weapon there can scratch.",
+  "ch": 142,
+  "entity": "gunlaug",
+  "src": "umbra",
+  "loc": "Chapter 142"
+ },
+ {
+  "id": "q017",
+  "category": "characters",
+  "difficulty": 2,
+  "prompt": "How did Gunlaug get his golden armour?",
+  "choices": [
+   "He inherited it",
+   "He forged it",
+   "It is an Echo from a dying leviathan",
+   "He bought it"
+  ],
+  "answer": 2,
+  "explanation": "He struck the last blow against a creature that was already dying.",
+  "ch": 149,
+  "entity": "gunlaug",
+  "src": "umbra",
+  "loc": "Chapter 149"
+ },
+ {
+  "id": "q018",
+  "category": "power",
+  "difficulty": 2,
+  "prompt": "What is Shadow Dance?",
+  "choices": [
+   "A song",
+   "Sunny’s Aspect Legacy",
+   "A Citadel",
+   "A Memory of Nephis"
+  ],
+  "answer": 1,
+  "explanation": "It is a battle art that he has to complete by himself.",
+  "ch": 219,
+  "entity": "shadow-dance",
+  "src": "umbra",
+  "loc": "Chapter 219"
+ },
+ {
+  "id": "q019",
+  "category": "world",
+  "difficulty": 2,
+  "prompt": "What lies between the Forgotten Shore and the regions of human Citadels?",
+  "choices": [
+   "The Hollow Mountains",
+   "A frozen sea",
+   "A forest of glass",
+   "A second labyrinth"
+  ],
+  "answer": 0,
+  "explanation": "They are a Death Zone wrapped in white mist.",
+  "ch": 244,
+  "entity": "hollow-mountains",
+  "src": "umbra",
+  "loc": "Chapter 244"
+ },
+ {
+  "id": "q020",
+  "category": "story",
+  "difficulty": 2,
+  "prompt": "How is the fate of the Bright Castle decided?",
+  "choices": [
+   "By a vote",
+   "By a duel",
+   "By a flood",
+   "By a treaty"
+  ],
+  "answer": 1,
+  "explanation": "Nephis challenges Gunlaug in his own throne room.",
+  "ch": 297,
+  "entity": "duel-for-the-bright-castle",
+  "src": "umbra",
+  "loc": "Chapter 297"
+ },
+ {
+  "id": "q021",
+  "category": "memories",
+  "difficulty": 2,
+  "prompt": "How many Shard Memories open the way into the Crimson Spire?",
+  "choices": [
+   "Three",
+   "Five",
+   "Seven",
+   "Twelve"
+  ],
+  "answer": 2,
+  "explanation": "Seven relics yield seven oath keys.",
+  "ch": 314,
+  "entity": "shard-memories",
+  "src": "umbra",
+  "loc": "Chapter 314"
+ },
+ {
+  "id": "q022",
+  "category": "characters",
+  "difficulty": 2,
+  "prompt": "What does Caster’s speed cost him?",
+  "choices": [
+   "His sight",
+   "Years of his life",
+   "His memories",
+   "His voice"
+  ],
+  "answer": 1,
+  "explanation": "Every use of his Ability ages him.",
+  "ch": 338,
+  "entity": "caster",
+  "src": "umbra",
+  "loc": "Chapter 338"
+ },
+ {
+  "id": "q023",
+  "category": "story",
+  "difficulty": 2,
+  "prompt": "Who stays behind when the Gateway of the Forgotten Shore is used?",
+  "choices": [
+   "Effie",
+   "Kai",
+   "Nephis",
+   "Cassie"
+  ],
+  "answer": 2,
+  "explanation": "She orders Sunny to leave and remains in the Dream Realm.",
+  "ch": 350,
+  "entity": "nephis",
+  "src": "umbra",
+  "loc": "Chapter 350"
+ },
+ {
+  "id": "q024",
+  "category": "power",
+  "difficulty": 2,
+  "prompt": "What is the Dormant Ability of Nephis called?",
+  "choices": [
+   "Longing",
+   "Soul Flame",
+   "Light Bringer",
+   "Halfbreed"
+  ],
+  "answer": 1,
+  "explanation": "Soul Flame heals, strengthens and burns, and always hurts her.",
+  "ch": 353,
+  "entity": "soul-flame",
+  "src": "umbra",
+  "loc": "Chapter 353"
+ },
+ {
+  "id": "q025",
+  "category": "world",
+  "difficulty": 2,
+  "prompt": "What connects the islands of the Chained Isles?",
+  "choices": [
+   "Bridges of light",
+   "Giant chains",
+   "Roots",
+   "Ice"
+  ],
+  "answer": 1,
+  "explanation": "Many of the chains are old and some are broken.",
+  "ch": 380,
+  "entity": "chained-isles",
+  "src": "umbra",
+  "loc": "Chapter 380"
+ },
+ {
+  "id": "q026",
+  "category": "characters",
+  "difficulty": 2,
+  "prompt": "Under which name does Sunny fight, and lose, hundreds of duels in the Dreamscape?",
+  "choices": [
+   "Mongrel",
+   "Paradise in Red",
+   "Shadow",
+   "Wolf"
+  ],
+  "answer": 0,
+  "explanation": "He wears a mask and studies the styles of others.",
+  "ch": 393,
+  "entity": "mongrel",
+  "src": "umbra",
+  "loc": "Chapter 393"
+ },
+ {
+  "id": "q027",
+  "category": "memories",
+  "difficulty": 2,
+  "prompt": "What is hiding inside the treasure chest on the Shipwreck Island?",
+  "choices": [
+   "A map",
+   "A mimic",
+   "A sleeping knight",
+   "Nothing"
+  ],
+  "answer": 1,
+  "explanation": "The Mordant Mimic nearly eats Sunny.",
+  "ch": 420,
+  "entity": "mordant-mimic",
+  "src": "umbra",
+  "loc": "Chapter 420"
+ },
+ {
+  "id": "q028",
+  "category": "characters",
+  "difficulty": 2,
+  "prompt": "Where does Sunny first hear Mordret?",
+  "choices": [
+   "In a dream",
+   "In a shard of mirror",
+   "On the radio",
+   "In a letter"
+  ],
+  "answer": 1,
+  "explanation": "The Prince of Nothing speaks from a mirror.",
+  "ch": 438,
+  "entity": "mordret",
+  "src": "umbra",
+  "loc": "Chapter 438"
+ },
+ {
+  "id": "q029",
+  "category": "power",
+  "difficulty": 2,
+  "prompt": "What does the Obel Scale measure?",
+  "choices": [
+   "The strength of Aspects",
+   "The signs of an opening Gate",
+   "The depth of the sea",
+   "The purity of Memories"
+  ],
+  "answer": 1,
+  "explanation": "It lets governments warn cities in time.",
+  "ch": 509,
+  "entity": "obel-scale",
+  "src": "umbra",
+  "loc": "Chapter 509"
+ },
+ {
+  "id": "q030",
+  "category": "factions",
+  "difficulty": 2,
+  "prompt": "Which clan rules the Night Temple?",
+  "choices": [
+   "Song",
+   "Valor",
+   "House of Night",
+   "White Feather"
+  ],
+  "answer": 1,
+  "explanation": "It is officially a frontier post of Valor.",
+  "ch": 563,
+  "entity": "night-temple",
+  "src": "umbra",
+  "loc": "Chapter 563"
+ },
+ {
+  "id": "q031",
+  "category": "story",
+  "difficulty": 2,
+  "prompt": "Which land do the challengers see in the Second Nightmare?",
+  "choices": [
+   "The Kingdom of Hope",
+   "The Underworld",
+   "Ravenheart",
+   "The Empire of War"
+  ],
+  "answer": 0,
+  "explanation": "It is what the Chained Isles once were.",
+  "ch": 601,
+  "entity": "kingdom-of-hope",
+  "src": "umbra",
+  "loc": "Chapter 601"
+ },
+ {
+  "id": "q032",
+  "category": "characters",
+  "difficulty": 2,
+  "prompt": "Which immortal sorcerer makes a bargain with Sunny?",
+  "choices": [
+   "Solvane",
+   "Noctis",
+   "Eurys",
+   "Aidre"
+  ],
+  "answer": 1,
+  "explanation": "Noctis is vain, lonely and a good friend.",
+  "ch": 649,
+  "entity": "noctis",
+  "src": "umbra",
+  "loc": "Chapter 649"
+ },
+ {
+  "id": "q033",
+  "category": "factions",
+  "difficulty": 3,
+  "prompt": "Which daemon is the prisoner of the Kingdom of Hope?",
+  "choices": [
+   "The Demon of Desire",
+   "The Demon of Fate",
+   "The Prince of the Underworld",
+   "A demon without a name"
+  ],
+  "answer": 0,
+  "explanation": "Hope is the Demon of Desire.",
+  "ch": 601,
+  "entity": "hope",
+  "src": "umbra",
+  "loc": "Chapter 601"
+ },
+ {
+  "id": "q034",
+  "category": "story",
+  "difficulty": 2,
+  "prompt": "How does Nephis come back to the waking world?",
+  "choices": [
+   "As a Sleeper",
+   "As a Master",
+   "As a ghost",
+   "She was never away"
+  ],
+  "answer": 1,
+  "explanation": "She conquered a Second Nightmare by herself.",
+  "ch": 772,
+  "entity": "nephis",
+  "src": "umbra",
+  "loc": "Chapter 772"
+ },
+ {
+  "id": "q035",
+  "category": "factions",
+  "difficulty": 2,
+  "prompt": "Which unit does Sunny join for the Antarctica campaign?",
+  "choices": [
+   "The naval escort",
+   "The First Irregular Company",
+   "The city guard",
+   "The Fire Keepers"
+  ],
+  "answer": 1,
+  "explanation": "He leads one of its seven cohorts.",
+  "ch": 818,
+  "entity": "first-irregular-company",
+  "src": "umbra",
+  "loc": "Chapter 818"
+ },
+ {
+  "id": "q036",
+  "category": "characters",
+  "difficulty": 2,
+  "prompt": "What is wrong with Jet’s soul core?",
+  "choices": [
+   "It is made of ice",
+   "It is fractured",
+   "It belongs to someone else",
+   "She has two"
+  ],
+  "answer": 1,
+  "explanation": "Her essence leaks out and does not return by itself.",
+  "ch": 863,
+  "entity": "jet",
+  "src": "umbra",
+  "loc": "Chapter 863"
+ },
+ {
+  "id": "q037",
+  "category": "world",
+  "difficulty": 2,
+  "prompt": "Which creature hides in the blizzard of the Antarctic Center?",
+  "choices": [
+   "Winter Beast",
+   "Dread Wolf",
+   "Chain Worm",
+   "Condemnation"
+  ],
+  "answer": 0,
+  "explanation": "It is a Corrupted Titan.",
+  "ch": 902,
+  "entity": "winter-beast",
+  "src": "umbra",
+  "loc": "Chapter 902"
+ },
+ {
+  "id": "q038",
+  "category": "power",
+  "difficulty": 3,
+  "prompt": "What is the relation between a Citadel and a Domain?",
+  "choices": [
+   "None",
+   "A bound Citadel extends its Sovereign’s Domain",
+   "A Domain destroys Citadels",
+   "Every Citadel is a Domain"
+  ],
+  "answer": 1,
+  "explanation": "Saints who serve a Sovereign bind Citadels on their behalf.",
+  "ch": 1075,
+  "entity": "domains",
+  "src": "umbra",
+  "loc": "Chapter 1075"
+ },
+ {
+  "id": "q039",
+  "category": "factions",
+  "difficulty": 2,
+  "prompt": "Which two clans fight the Battle of the Black Skull?",
+  "choices": [
+   "Valor and Song",
+   "Song and Night",
+   "Valor and Night",
+   "White Feather and Sorrow"
+  ],
+  "answer": 0,
+  "explanation": "They fight over a Citadel in the Nightmare Desert.",
+  "ch": 1187,
+  "entity": "battle-of-the-black-skull",
+  "src": "umbra",
+  "loc": "Chapter 1187"
+ },
+ {
+  "id": "q040",
+  "category": "world",
+  "difficulty": 3,
+  "prompt": "What happens to a Riverborn who travels upstream on the Great River?",
+  "choices": [
+   "They grow older",
+   "They grow younger",
+   "They fall asleep",
+   "They lose their voice"
+  ],
+  "answer": 1,
+  "explanation": "Upstream lies the past.",
+  "ch": 1303,
+  "entity": "riverborn",
+  "src": "umbra",
+  "loc": "Chapter 1303"
+ },
+ {
+  "id": "q041",
+  "category": "factions",
+  "difficulty": 3,
+  "prompt": "Who first brought the Nightmare Spell to mortals?",
+  "choices": [
+   "The gods",
+   "The followers of Weaver",
+   "Clan Valor",
+   "The Seekers"
+  ],
+  "answer": 1,
+  "explanation": "They believed that it was a gift.",
+  "ch": 1296,
+  "entity": "followers-of-weaver",
+  "src": "umbra",
+  "loc": "Chapter 1296"
+ },
+ {
+  "id": "q042",
+  "category": "story",
+  "difficulty": 3,
+  "prompt": "What does Nephis sacrifice to defeat Soul Stealer?",
+  "choices": [
+   "Her sword",
+   "One of her soul cores",
+   "Her sight",
+   "Her True Name"
+  ],
+  "answer": 1,
+  "explanation": "The conflagration also gives her the first knowledge of her Aspect Legacy.",
+  "ch": 1525,
+  "entity": "nephis",
+  "src": "umbra",
+  "loc": "Chapter 1525"
+ },
+ {
+  "id": "q043",
+  "category": "story",
+  "difficulty": 3,
+  "prompt": "What is taken from Sunny at the end of the Third Nightmare?",
+  "choices": [
+   "His shadow",
+   "His fate",
+   "His sword",
+   "His rank"
+  ],
+  "answer": 1,
+  "explanation": "Without it nobody remembers him, and nobody can command him.",
+  "ch": 1589,
+  "entity": "the-fateless",
+  "src": "umbra",
+  "loc": "Chapter 1589"
+ },
+ {
+  "id": "q044",
+  "category": "world",
+  "difficulty": 2,
+  "prompt": "What does Sunny open in Bastion?",
+  "choices": [
+   "A school",
+   "A café with a Memory boutique",
+   "A bank",
+   "A theatre"
+  ],
+  "answer": 1,
+  "explanation": "The coffee is good and the owner is a mystery.",
+  "ch": 1594,
+  "entity": "sunnys-brilliant-emporium-cafe-memory-boutique",
+  "src": "umbra",
+  "loc": "Chapter 1594"
+ },
+ {
+  "id": "q045",
+  "category": "world",
+  "difficulty": 3,
+  "prompt": "What happens in Godgrave when the clouds break?",
+  "choices": [
+   "It rains",
+   "Everything that moves is burned",
+   "Night falls",
+   "The bones move"
+  ],
+  "answer": 1,
+  "explanation": "Only complete stillness helps.",
+  "ch": 1608,
+  "entity": "godgrave",
+  "src": "umbra",
+  "loc": "Chapter 1608"
+ },
+ {
+  "id": "q046",
+  "category": "characters",
+  "difficulty": 3,
+  "prompt": "How does Rain become an Awakened?",
+  "choices": [
+   "In the First Nightmare",
+   "Without the Nightmare Spell",
+   "With a Memory",
+   "She does not"
+  ],
+  "answer": 1,
+  "explanation": "She is the first person of the waking world to do so.",
+  "ch": 1825,
+  "entity": "rain",
+  "src": "umbra",
+  "loc": "Chapter 1825"
+ },
+ {
+  "id": "q047",
+  "category": "factions",
+  "difficulty": 3,
+  "prompt": "Whom does Morgan defend Bastion against?",
+  "choices": [
+   "Ki Song",
+   "Mordret",
+   "The Skinwalker",
+   "Asterion"
+  ],
+  "answer": 1,
+  "explanation": "Her brother attacks with an army of stolen vessels.",
+  "ch": 1910,
+  "entity": "siege-of-bastion",
+  "src": "umbra",
+  "loc": "Chapter 1910"
+ },
+ {
+  "id": "q048",
+  "category": "power",
+  "difficulty": 3,
+  "prompt": "Where does Sunny carry his Domain as a Supreme?",
+  "choices": [
+   "In Bastion",
+   "In his soul",
+   "In Godgrave",
+   "In his sword"
+  ],
+  "answer": 1,
+  "explanation": "He can open his soul and let the Shadow Legion out.",
+  "ch": 2251,
+  "entity": "shadow-legion",
+  "src": "umbra",
+  "loc": "Chapter 2251"
+ },
+ {
+  "id": "q049",
+  "category": "story",
+  "difficulty": 3,
+  "prompt": "Who kills the King of Swords?",
+  "choices": [
+   "Nephis",
+   "Mordret",
+   "Sunny",
+   "Ki Song"
+  ],
+  "answer": 2,
+  "explanation": "It happens on the last day of the Domain War.",
+  "ch": 2257,
+  "entity": "anvil",
+  "src": "umbra",
+  "loc": "Chapter 2257"
+ },
+ {
+  "id": "q050",
+  "category": "characters",
+  "difficulty": 3,
+  "prompt": "Which three new Sovereigns meet after the Domain War?",
+  "choices": [
+   "Sunny, Nephis and Mordret",
+   "Effie, Kai and Jet",
+   "Morgan, Seishan and Jest",
+   "Cassie, Rain and Tamar"
+  ],
+  "answer": 0,
+  "explanation": "They divide what the first Sovereigns left behind.",
+  "ch": 2556,
+  "entity": "meeting-of-the-new-sovereigns",
+  "src": "umbra",
+  "loc": "Chapter 2556"
+ },
+ {
+  "id": "q051",
+  "category": "factions",
+  "difficulty": 3,
+  "prompt": "What makes the Dreamspawn’s influence spread?",
+  "choices": [
+   "Touch",
+   "Knowledge of him",
+   "Water",
+   "Gold"
+  ],
+  "answer": 1,
+  "explanation": "Those who think of him can become part of him.",
+  "ch": 2723,
+  "entity": "asterions-plague",
+  "src": "umbra",
+  "loc": "Chapter 2723"
+ },
+ {
+  "id": "q052",
+  "category": "characters",
+  "difficulty": 3,
+  "prompt": "What is Cassie’s Domain built on?",
+  "choices": [
+   "Fire",
+   "Remembrance",
+   "Hunger",
+   "Mirrors"
+  ],
+  "answer": 1,
+  "explanation": "She can call up what she remembers and make the world forget.",
+  "ch": 2985,
+  "entity": "cassia",
+  "src": "umbra",
+  "loc": "Chapter 2985"
+ }
+]

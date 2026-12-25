@@ -1,5 +1,151 @@
 [
  {
+  "kind": "event",
+  "id": "age-of-chaos",
+  "ch": 1387,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1387",
+  "names": [
+   {
+    "name": "Age of Chaos",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The first age anyone can speak of. There was only the Void, until gods were born in it and defeated its oldest inhabitants.",
+    "ch": 1387,
+    "loc": "Chapter 1387"
+   },
+   {
+    "s": "history",
+    "b": "It ended when the Void was sealed away and the world was made.",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "world",
+   "order": -9000,
+   "certainty": "relative",
+   "label": "Before the world"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "age-of-gods",
+  "ch": 1387,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1387",
+  "names": [
+   {
+    "name": "Age of Gods",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Gods, daemons and the first living creatures fought the remnants of the Void across a newborn world.",
+    "ch": 1387,
+    "loc": "Chapter 1387"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "world",
+   "order": -8000,
+   "certainty": "relative",
+   "label": "Prehistory"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "age-of-heroes",
+  "ch": 1387,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1387",
+  "names": [
+   {
+    "name": "Age of Heroes",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Humans were few and still had to conquer the land they lived on. Champions of that time could rise to extraordinary power.",
+    "ch": 1387,
+    "loc": "Chapter 1387"
+   },
+   {
+    "s": "history",
+    "b": "The fall of the Kingdom of Hope marks its end.",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "links": [
+   {
+    "type": "related_to",
+    "to": "kingdom-of-hope",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "event": {
+   "lane": "world",
+   "order": -7000,
+   "certainty": "relative",
+   "label": "Ancient era"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "age-of-the-nightmare-spell",
+  "ch": 1388,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1388",
+  "names": [
+   {
+    "name": "Age of the Nightmare Spell",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The present age, in which the Spell sends its chosen into the ruins of everything that came before.",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "links": [
+   {
+    "type": "related_to",
+    "to": "nightmare-spell",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "event": {
+   "lane": "world",
+   "order": -1000,
+   "certainty": "relative",
+   "label": "Present era"
+  }
+ },
+ {
   "id": "antarctica-campaign",
   "kind": "event",
   "ch": 843,
@@ -410,13 +556,120 @@
     "loc": "Chapter 1844"
    }
   ],
-  "links": [],
+  "links": [
+   {
+    "to": "dream-realm",
+    "type": "took_place_at",
+    "ch": 1844,
+    "basis": "cited",
+    "loc": "Chapter 1844"
+   }
+  ],
   "event": {
    "lane": "story",
    "start": 1844,
    "end": 2260,
    "order": 1844,
    "certainty": "relative"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "doom-war",
+  "ch": 1388,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1388",
+  "names": [
+   {
+    "name": "Doom War",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Age of Daemons",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "The daemons rebelled against the gods. Mortals and other races were drawn in on both sides, and the war ruined the realm that people now call the Dream Realm.",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "links": [
+   {
+    "type": "related_to",
+    "to": "weaver",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "event": {
+   "lane": "world",
+   "order": -5000,
+   "certainty": "relative",
+   "label": "Ancient era"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "duel-for-the-bright-castle",
+  "ch": 296,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 296",
+  "names": [
+   {
+    "name": "Duel for the Bright Castle",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Changing Star challenges Gunlaug to single combat in his own throne room.",
+    "ch": 296,
+    "loc": "Chapter 296"
+   },
+   {
+    "s": "history",
+    "b": "The Bright Lord falls. The castle turns on itself, and the survivors have to choose a new leader.",
+    "ch": 297,
+    "loc": "Chapter 297"
+   }
+  ],
+  "links": [
+   {
+    "type": "took_place_at",
+    "to": "bright-castle",
+    "ch": 296,
+    "loc": "Chapter 296"
+   },
+   {
+    "type": "related_to",
+    "to": "nephis",
+    "ch": 296,
+    "loc": "Chapter 296"
+   },
+   {
+    "type": "related_to",
+    "to": "gunlaug",
+    "ch": 296,
+    "loc": "Chapter 296"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 296,
+   "end": 298,
+   "order": 296,
+   "certainty": "certain"
   }
  },
  {
@@ -787,7 +1040,15 @@
     "loc": "Chapter 2054"
    }
   ],
-  "links": [],
+  "links": [
+   {
+    "to": "dream-realm",
+    "type": "took_place_at",
+    "ch": 2054,
+    "basis": "cited",
+    "loc": "Chapter 2054"
+   }
+  ],
   "event": {
    "lane": "story",
    "start": 2054,
@@ -855,6 +1116,36 @@
    "end": 3142,
    "order": 3041,
    "certainty": "relative"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "golden-age",
+  "ch": 1388,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1388",
+  "names": [
+   {
+    "name": "Golden Age",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Peace, prosperity and no serious enemies. The gods grew distant, and their followers began to quarrel.",
+    "ch": 1388,
+    "loc": "Chapter 1388"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "world",
+   "order": -6000,
+   "certainty": "relative",
+   "label": "Ancient era"
   }
  },
  {
@@ -1003,7 +1294,15 @@
     "loc": "Chapter 2145"
    }
   ],
-  "links": [],
+  "links": [
+   {
+    "to": "dream-realm",
+    "type": "took_place_at",
+    "ch": 2145,
+    "basis": "cited",
+    "loc": "Chapter 2145"
+   }
+  ],
   "event": {
    "lane": "story",
    "start": 2145,
@@ -1321,7 +1620,15 @@
     "loc": "Chapter 1928"
    }
   ],
-  "links": [],
+  "links": [
+   {
+    "to": "dream-realm",
+    "type": "took_place_at",
+    "ch": 1928,
+    "basis": "cited",
+    "loc": "Chapter 1928"
+   }
+  ],
   "event": {
    "lane": "story",
    "start": 1928,
@@ -1377,6 +1684,13 @@
     "ch": 1844,
     "basis": "cited",
     "loc": "Chapter 1844"
+   },
+   {
+    "to": "dream-realm",
+    "type": "took_place_at",
+    "ch": 1815,
+    "basis": "cited",
+    "loc": "Chapter 1815"
    },
    {
     "to": "third-nightmare",
@@ -1470,12 +1784,57 @@
     "loc": "Chapter 3009"
    }
   ],
-  "links": [],
+  "links": [
+   {
+    "to": "dream-realm",
+    "type": "took_place_at",
+    "ch": 3001,
+    "basis": "cited",
+    "loc": "Chapter 3001"
+   }
+  ],
   "event": {
    "lane": "story",
    "start": 3001,
    "end": 3031,
    "order": 3001,
+   "certainty": "relative"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "return-of-changing-star",
+  "ch": 772,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 772",
+  "names": [
+   {
+    "name": "Return of Changing Star",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Two years after she was lost, Nephis appears in the waking world, a Master who conquered a Second Nightmare alone.",
+    "ch": 772,
+    "loc": "Chapter 772"
+   }
+  ],
+  "links": [
+   {
+    "type": "related_to",
+    "to": "nephis",
+    "ch": 772,
+    "loc": "Chapter 772"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 772,
+   "order": 772,
    "certainty": "relative"
   }
  },
@@ -1544,6 +1903,46 @@
    "start": 601,
    "end": 742,
    "order": 601,
+   "certainty": "relative"
+  }
+ },
+ {
+  "id": "second-nightmare-of-tamars-cohort",
+  "kind": "event",
+  "ch": 3006,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 3006",
+  "names": [
+   {
+    "name": "Second Nightmare of Tamar’s Cohort",
+    "type": "primary"
+   }
+  ],
+  "states": {
+   "outcome": [
+    {
+     "v": "Survived/Conquered",
+     "ch": 3006,
+     "basis": "cited",
+     "loc": "Chapter 3006",
+     "src": "fandom"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Rain’s former companions accept the trial that will make them Masters.",
+    "ch": 3006,
+    "loc": "Chapter 3006"
+   }
+  ],
+  "links": [],
+  "event": {
+   "lane": "nightmare",
+   "start": 3006,
+   "order": 3006,
    "certainty": "relative"
   }
  },
@@ -1716,11 +2115,11 @@
   "kind": "event",
   "ch": 2,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 2",
   "names": [
    {
-    "name": "Sunny's First Nightmare",
+    "name": "Sunny’s First Nightmare",
     "type": "primary"
    }
   ],
@@ -1730,7 +2129,8 @@
      "v": "Nightmare",
      "ch": 2,
      "basis": "cited",
-     "loc": "Chapter 2"
+     "loc": "Chapter 2",
+     "src": "fandom"
     }
    ],
    "outcome": [
@@ -1738,73 +2138,31 @@
      "v": "Survived",
      "ch": 14,
      "basis": "cited",
-     "loc": "Chapter 14"
+     "loc": "Chapter 14",
+     "src": "fandom"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "Begins in chapter 2. Sunny's First Nightmare is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "The Spell sends Sunny into the past as a temple slave in a caravan crossing a frozen mountain. He has no weapon, no power and no friends.",
+    "ch": 2,
     "loc": "Chapter 2"
+   },
+   {
+    "s": "history",
+    "b": "He is the only one who comes down from the mountain alive, with a True Name and a Divine Aspect.",
+    "ch": 15,
+    "loc": "Chapter 15"
    }
   ],
   "links": [],
   "event": {
    "lane": "nightmare",
    "start": 2,
-   "end": 14,
+   "end": 15,
    "order": 2,
-   "certainty": "relative"
-  }
- },
- {
-  "id": "tamars-cohort-second-nightmare",
-  "kind": "event",
-  "ch": 3006,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 3006",
-  "names": [
-   {
-    "name": "Tamar's Cohort Second Nightmare",
-    "type": "primary"
-   }
-  ],
-  "states": {
-   "outcome": [
-    {
-     "v": "Survived/Conquered",
-     "ch": 3006,
-     "basis": "cited",
-     "loc": "Chapter 3006"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Begins in chapter 3006. Tamar's Cohort Second Nightmare is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 3006"
-   }
-  ],
-  "links": [
-   {
-    "to": "mictlan",
-    "type": "took_place_at",
-    "ch": 3006,
-    "basis": "cited",
-    "loc": "Chapter 3006"
-   }
-  ],
-  "event": {
-   "lane": "nightmare",
-   "start": 3006,
-   "order": 3006,
    "certainty": "relative"
   }
  },
@@ -1874,6 +2232,50 @@
   }
  },
  {
+  "kind": "event",
+  "id": "the-fateless",
+  "ch": 1589,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1589",
+  "names": [
+   {
+    "name": "The Fateless",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A thief that steals the uncatchable takes Sunny’s fate. The bond that enslaved him breaks, and everyone who loved him forgets that he existed.",
+    "ch": 1589,
+    "loc": "Chapter 1589"
+   }
+  ],
+  "links": [
+   {
+    "type": "related_to",
+    "to": "sunny",
+    "ch": 1589,
+    "loc": "Chapter 1589"
+   },
+   {
+    "type": "related_to",
+    "to": "vile-thieving-bird",
+    "ch": 1589,
+    "loc": "Chapter 1589"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 1589,
+   "end": 1593,
+   "order": 1589,
+   "certainty": "relative"
+  }
+ },
+ {
   "id": "the-gathering-of-demigods",
   "kind": "event",
   "ch": 3144,
@@ -1919,6 +2321,68 @@
    "end": 3148,
    "order": 3144,
    "certainty": "relative"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "the-last-day-of-the-first-sovereigns",
+  "ch": 2257,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 2257",
+  "names": [
+   {
+    "name": "The Last Day of the First Sovereigns",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "On the bones of Godgrave two new Supremes face the rulers of the Sword and Song Domains and win.",
+    "ch": 2257,
+    "loc": "Chapter 2257"
+   }
+  ],
+  "links": [
+   {
+    "type": "took_place_at",
+    "to": "godgrave",
+    "ch": 2257,
+    "loc": "Chapter 2257"
+   },
+   {
+    "type": "related_to",
+    "to": "anvil",
+    "ch": 2257,
+    "loc": "Chapter 2257"
+   },
+   {
+    "type": "related_to",
+    "to": "ki-song",
+    "ch": 2258,
+    "loc": "Chapter 2258"
+   },
+   {
+    "type": "related_to",
+    "to": "sunny",
+    "ch": 2257,
+    "loc": "Chapter 2257"
+   },
+   {
+    "type": "related_to",
+    "to": "nephis",
+    "ch": 2258,
+    "loc": "Chapter 2258"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 2257,
+   "end": 2258,
+   "order": 2257,
+   "certainty": "certain"
   }
  },
  {
@@ -1972,6 +2436,44 @@
    "end": 1580,
    "order": 1231,
    "certainty": "relative"
+  }
+ },
+ {
+  "kind": "event",
+  "id": "three-against-the-labyrinth",
+  "ch": 95,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 95",
+  "names": [
+   {
+    "name": "Three against the Labyrinth",
+    "type": "primary"
+   }
+  ],
+  "states": {},
+  "facts": [
+   {
+    "s": "overview",
+    "b": "Sunny, Nephis and Cassie decide to cross the crimson Labyrinth together, toward a castle that one of them has only dreamed of.",
+    "ch": 95,
+    "loc": "Chapter 95"
+   }
+  ],
+  "links": [
+   {
+    "type": "took_place_at",
+    "to": "forgotten-shore",
+    "ch": 95,
+    "loc": "Chapter 95"
+   }
+  ],
+  "event": {
+   "lane": "story",
+   "start": 95,
+   "end": 126,
+   "order": 95,
+   "certainty": "certain"
   }
  },
  {

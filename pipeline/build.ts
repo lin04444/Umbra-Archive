@@ -165,7 +165,7 @@ for (const p of [...pages.values()].sort((a, b) => a.title.localeCompare(b.title
   if (kind === "location") {
     for (const v of all("type")) st("type", v.v, v.ch, "arc_end");
     for (const v of all("realm")) { const r = /dream/i.test(v.v) ? "Dream Realm" : /waking|earth|real/i.test(v.v) ? "Waking World" : /nightmare/i.test(v.v) ? "Nightmare" : null; if (r) st("realm", r, v.ch, "arc_end"); }
-    for (const v of all("status")) st("status", v.v, v.ch);
+    for (const v of all("status")) if (!/^(exists?|active|intact|known)$/i.test(v.v)) st("status", v.v, v.ch);
     const at1 = all("location")[0], reg = all("region")[0];
     if (at1?.link) link(e, "located_in", at1.link, at1.ch, seen);
     if (reg?.link) link(e, at1?.link ? "part_of" : "located_in", reg.link, reg.ch, seen);
@@ -216,7 +216,7 @@ const chapters = (c: string) => {
 const proper = (s: string) => s.length > 2 && s.length < 50 && !/unnamed|unknown|collection|\d/i.test(s) && s.split(/\s+/).every((w) => /^[A-Z(]/.test(w) || /^(of|the|a|an|in|to|and|for|at|on|not|be|it)$/.test(w));
 
 /** Table rows that describe an item instead of naming it. */
-const PLAIN = new Set(["Armor", "Longbow", "Long Knife", "Eye"]);
+const PLAIN = new Set(["Armor", "Longbow", "Long Knife", "Eye", "Sling", "Spear"]);
 const owners = ["Sunny", "Nephis", "Cassie", "Kai", "Effie", "Jet", "Rain", "Morgan", "Mordret", "Anvil"];
 const memByName = new Map<string, string>();
 for (const e of drafts.values()) if (e.kind === "memory") memByName.set(slugify(e.names[0]?.name ?? clean(e.page)), e.id);
@@ -314,7 +314,6 @@ for (const l of lore) {
   const states: EntityInput["states"] = {};
   for (const [k, v] of Object.entries(g.states)) if (!drop.has(k)) states[k] = v.map((x) => ({ ...x, src: x.src ?? "fandom" }));
   Object.assign(states, own.states);
-  if (drop.has("links")) (g as Draft & { noLinks?: boolean }).noLinks = true;
   drafts.set(l.id, { ...g, ...own, src: "umbra", page: g.page, event: own.event ?? g.event, names: names.map((n) => ("src" in n || own.names.includes(n) ? n : { ...n, src: "fandom" })), states, facts: own.facts, links: own.links });
 }
 /** Short overviews: "id chapter text" per line. The chapter is the one the wiki cites for the statement. */
@@ -327,8 +326,24 @@ for (const f of readdirSync(CURATED).filter((f) => f.endsWith(".notes")).sort())
     if (lore.some((l) => l.id === m[1])) continue;
     e.facts.push({ s: "overview", b: m[3], src: "umbra", ...at(Math.max(Number(m[2]), e.ch)) });
   }
+type Placement = [NonNullable<EntityInput["map"]>["map"], number, number, NonNullable<EntityInput["map"]>["layer"], "approximate" | "schematic", number?];
+for (const [id, [map, x, y, layer, precision, r]] of Object.entries((JSON.parse(readFileSync(`${CURATED}/placements.json`, "utf8")) as { places: Record<string, Placement> }).places)) {
+  const e = drafts.get(id); if (!e) { unknownNotes.push(`placements.json: ${id}`); continue; }
+  e.map = { map, x, y, layer, precision, ...(r ? { r } : {}) };
+}
 for (const f of later) f();
+/** Relationships dated by hand: they replace the undated ones from the infoboxes. */
+const relations = readFileSync(`${CURATED}/relations.rel`, "utf8").split("\n").flatMap((line) => {
+  const m = /^([a-z0-9-]+) ([a-z_]+) ([a-z0-9-]+) (\d+)(?:-(\d+))?(\?)?$/.exec(line.trim()); return m ? [m] : [];
+});
 for (const l of lore) if (l.drop.has("links")) { const e = drafts.get(l.id)!; e.links = l.links; }
+for (const [, from, type, to, ch, until, soft] of relations) {
+  const a = drafts.get(from), b = drafts.get(to); if (!a || !b) { unknownNotes.push(`relations.rel: ${from} ${to}`); continue; }
+  for (const [x, y] of [[a, to], [b, from]] as const) x.links = x.links.filter((k) => !(k.to === y && k.type === type && k.review));
+  if (a.links.some((k) => k.to === to && k.type === type && !k.review)) continue;
+  const from_ch = Math.max(Number(ch), a.ch, b.ch);
+  a.links.push({ to, type, ...(soft ? { ch: Math.max(arcEnd(Number(ch)), from_ch), basis: "arc_end" as const } : at(from_ch)), ...(until ? { until: Number(until) } : {}) });
+}
 
 // ── Original one-line descriptions, composed from the facts above ───────────
 const an = (s: string) => (/^[aeiou]/i.test(s) ? "An" : "A");
@@ -359,6 +374,7 @@ for (const e of drafts.values()) {
   if (e.kind === "memory") {
     const owner = [...drafts.values()].flatMap((o) => o.links.filter((l) => l.type === "owns" && l.to === e.id && !l.review).map((l) => ({ o, l }))).sort((a, b) => a.l.ch! - b.l.ch!)[0];
     if (!written.length) say(owner ? `A Memory that enters ${nameOf(owner.o.id)}’s arsenal in chapter ${Math.max(owner.l.ch!, e.ch)}.` : `A Memory first seen in chapter ${e.ch}.`, Math.max(e.ch, owner?.l.ch ?? 0));
+    if (!written.length && (owner?.l.ch ?? 0) > e.ch) e.facts.push({ s: "overview", b: `A Memory first seen in chapter ${e.ch}.`, src: "umbra", until: owner.l.ch!, loc: e.loc });
     if (rank) { const t = type && /weapon|armor|charm|tool/i.test(type.v) ? type.v.toLowerCase() : "Memory", tier = now("tier");
       e.facts.push({ s: "description", b: `${an(rank.v)} ${rank.v} ${t}${tier ? ` of tier ${tier.v}` : ""}.`, src: "umbra", ch: chOf(rank, type, tier), basis: [rank, type, tier].some((s) => s?.basis === "arc_end") ? "arc_end" : "cited", loc: rank.loc }); }
   } else if (e.kind === "echo") say(`${an(e.states.form?.[0].v ?? "Echo")} ${e.states.form?.[0].v ?? "Echo"} that appears in chapter ${e.ch}${rank && cls && chOf(rank, cls) === e.ch ? `, ${an(rank.v).toLowerCase()} ${rank.v} ${cls.v}` : ""}.`, e.ch);

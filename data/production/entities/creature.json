@@ -41,8 +41,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2437, in Godgrave.",
+    "b": "A Cursed Demon that can reject and undo things: a mountain of grey flesh with red moss and a hundred arms.",
     "src": "umbra",
+    "ch": 2437,
     "basis": "cited",
     "loc": "Chapter 2437"
    },
@@ -408,8 +409,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1796.",
+    "b": "A tide of glossy black millipedes, some of them as long as a street, that pours out of the Burned Forest.",
     "src": "umbra",
+    "ch": 1796,
     "basis": "cited",
     "loc": "Chapter 1796"
    }
@@ -623,8 +625,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1241.",
+    "b": "A dark island on a strange river, which turns out to be the shell of something dead.",
     "src": "umbra",
+    "ch": 1241,
     "basis": "cited",
     "loc": "Chapter 1241"
    },
@@ -805,8 +808,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 416.",
+    "b": "A giant, worm-like thing that nests beneath an island and pulls its prey into the dark.",
     "src": "umbra",
+    "ch": 416,
     "basis": "cited",
     "loc": "Chapter 416"
    },
@@ -937,8 +941,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 928.",
+    "b": "Thousands of flying leeches that look from afar like a coming storm.",
     "src": "umbra",
+    "ch": 928,
     "basis": "cited",
     "loc": "Chapter 928"
    },
@@ -1102,8 +1107,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 63.",
+    "b": "A steel-shelled champion the size of a house, on eight legs like pillars.",
     "src": "umbra",
+    "ch": 63,
     "basis": "cited",
     "loc": "Chapter 63"
    },
@@ -1160,8 +1166,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 31, in Forgotten Shore.",
+    "b": "A crab-like monster of the Labyrinth with two large pincers. Hunting it is the first lesson of the Forgotten Shore.",
     "src": "umbra",
+    "ch": 31,
     "basis": "cited",
     "loc": "Chapter 31"
    },
@@ -1456,8 +1463,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1682.",
+    "b": "A giant several kilometres tall that commands the asuras of Godgrave.",
     "src": "umbra",
+    "ch": 1682,
     "basis": "cited",
     "loc": "Chapter 1682"
    },
@@ -1572,8 +1580,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2628.",
+    "b": "Bodies that cannot die, worn by something else.",
     "src": "umbra",
+    "ch": 2628,
     "basis": "cited",
     "loc": "Chapter 2628"
    }
@@ -1612,8 +1621,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 698.",
+    "b": "Something at the bottom of a lake that even Saints prefer not to wake.",
     "src": "umbra",
+    "ch": 698,
     "basis": "cited",
     "loc": "Chapter 698"
    }
@@ -1752,8 +1762,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 132.",
+    "b": "A pale winged giant with bloodstained black feathers. It flies out from the red spire over the Forgotten Shore.",
     "src": "umbra",
+    "ch": 132,
     "basis": "cited",
     "loc": "Chapter 132"
    },
@@ -1825,8 +1836,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2672.",
+    "b": "A captain sentenced to sail forever because he swore to find a city and declare his love there.",
     "src": "umbra",
+    "ch": 2672,
     "basis": "cited",
     "loc": "Chapter 2672"
    },
@@ -1965,8 +1977,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 30.",
+    "b": "A sea of living darkness that covers the Forgotten Shore each night and is gone by morning.",
     "src": "umbra",
+    "ch": 30,
     "basis": "cited",
     "loc": "Chapter 30"
    },
@@ -2015,8 +2028,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2845.",
+    "b": "The dead of an ancient battlefield. A god’s curse does not let them rest.",
     "src": "umbra",
+    "ch": 2845,
     "basis": "cited",
     "loc": "Chapter 2845"
    }
@@ -2247,8 +2261,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 3160.",
+    "b": "A Cursed abomination whose body fills the horizon, guarding a Gate on a lost continent.",
     "src": "umbra",
+    "ch": 3160,
     "basis": "cited",
     "loc": "Chapter 3160"
    }
@@ -2390,8 +2405,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2769.",
+    "b": "A chained beast from beyond the sky, offered on an altar with a knife of bone.",
     "src": "umbra",
+    "ch": 2769,
     "basis": "cited",
     "loc": "Chapter 2769"
    },
@@ -2456,8 +2472,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2654.",
+    "b": "A parasite that moved into the immortals of a dead city and never left.",
     "src": "umbra",
+    "ch": 2654,
     "basis": "cited",
     "loc": "Chapter 2654"
    },
@@ -2602,8 +2619,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 272.",
+    "b": "The black-armoured guardian of the ruined cathedral. For a long time Sunny lives a few metres above it and never wakes it.",
     "src": "umbra",
+    "ch": 272,
     "basis": "cited",
     "loc": "Chapter 272"
    },
@@ -2748,8 +2766,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 3204.",
+    "b": "An ancient horror that crawls beneath the world, known by many names and all of them afraid.",
     "src": "umbra",
+    "ch": 3204,
     "basis": "cited",
     "loc": "Chapter 3204"
    }
@@ -2782,8 +2801,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 940.",
+    "b": "A swarm that thinks as one, living in old tunnels and wrapped in true darkness.",
     "src": "umbra",
+    "ch": 940,
     "basis": "cited",
     "loc": "Chapter 940"
    }
@@ -2848,8 +2868,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1723.",
+    "b": "A Gate Guardian made of sand that seeps through the smallest crack.",
     "src": "umbra",
+    "ch": 1723,
     "basis": "cited",
     "loc": "Chapter 1723"
    },
@@ -2980,8 +3001,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1309.",
+    "b": "The dragon among the Six Plagues. It once wore a much kinder face.",
     "src": "umbra",
+    "ch": 1309,
     "basis": "cited",
     "loc": "Chapter 1309"
    },
@@ -3002,6 +3024,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1309",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "six-plagues",
+    "type": "member_of",
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
    }
   ]
  },
@@ -3246,8 +3275,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1309.",
+    "b": "A scarred swordsman in rags, one of the Six Plagues. His madness spreads like a disease.",
     "src": "umbra",
+    "ch": 1309,
     "basis": "cited",
     "loc": "Chapter 1309"
    },
@@ -3264,10 +3294,9 @@
    {
     "to": "six-plagues",
     "type": "member_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1309",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
    }
   ]
  },
@@ -3297,8 +3326,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2688.",
+    "b": "A dried-out figure in a torn spacesuit, one piece of a king who was cut apart.",
     "src": "umbra",
+    "ch": 2688,
     "basis": "cited",
     "loc": "Chapter 2688"
    }
@@ -3453,8 +3483,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1721.",
+    "b": "A giant mouth of a creature, one piece of a king who was cut apart.",
     "src": "umbra",
+    "ch": 1721,
     "basis": "cited",
     "loc": "Chapter 1721"
    },
@@ -3600,8 +3631,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 413.",
+    "b": "The creature of Reckoning Island. People in the Sanctuary warn that it plays tricks on the eyes.",
     "src": "umbra",
+    "ch": 413,
     "basis": "cited",
     "loc": "Chapter 413"
    }
@@ -3666,8 +3698,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 420.",
+    "b": "A treasure chest with teeth. It nearly eats Sunny and leaves him with a lifelong respect for furniture.",
     "src": "umbra",
+    "ch": 420,
     "basis": "cited",
     "loc": "Chapter 420"
    },
@@ -3868,8 +3901,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2607.",
+    "b": "An enormous tentacled thing from the deep that keeps attacking the same living ship.",
     "src": "umbra",
+    "ch": 2607,
     "basis": "cited",
     "loc": "Chapter 2607"
    }
@@ -4057,8 +4091,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2392.",
+    "b": "A black moth on a peak of silk that rules the snow side of Ariel’s board.",
     "src": "umbra",
+    "ch": 2392,
     "basis": "cited",
     "loc": "Chapter 2392"
    },
@@ -4528,8 +4563,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 601.",
+    "b": "A tall, stone-grey creature of the god of death. In the Second Nightmare, Sunny is one.",
     "src": "umbra",
+    "ch": 601,
     "basis": "cited",
     "loc": "Chapter 601"
    },
@@ -4652,8 +4688,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1214, in Nightmare Desert.",
+    "b": "Something that wears dead Awakened and plays them so well that their friends cannot tell.",
     "src": "umbra",
+    "ch": 1214,
     "basis": "cited",
     "loc": "Chapter 1214"
    },
@@ -4734,8 +4771,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 77.",
+    "b": "A tree as tall as a tower with black bark and red leaves. Those who rest beneath it slowly forget that they wanted to leave.",
     "src": "umbra",
+    "ch": 77,
     "basis": "cited",
     "loc": "Chapter 77"
    },
@@ -4824,8 +4862,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2686.",
+    "b": "The spirit behind a cursed ship, one piece of a king who was cut apart.",
     "src": "umbra",
+    "ch": 2686,
     "basis": "cited",
     "loc": "Chapter 2686"
    },
@@ -4890,8 +4929,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1309.",
+    "b": "One of the Six Plagues: a shifting mass of stolen people that lives in many bodies at once.",
     "src": "umbra",
+    "ch": 1309,
     "basis": "cited",
     "loc": "Chapter 1309"
    },
@@ -4908,10 +4948,9 @@
    {
     "to": "six-plagues",
     "type": "member_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1309",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
    }
   ]
  },
@@ -5087,8 +5126,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1309.",
+    "b": "A veiled woman in red, one of the Six Plagues, who knows the future and wields memories like knives.",
     "src": "umbra",
+    "ch": 1309,
     "basis": "cited",
     "loc": "Chapter 1309"
    }
@@ -5097,10 +5137,9 @@
    {
     "to": "six-plagues",
     "type": "member_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1309",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
    }
   ]
  },
@@ -5204,8 +5243,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 1309.",
+    "b": "One of the Six Plagues, a cold-eyed killer who seems strangely familiar.",
     "src": "umbra",
+    "ch": 1309,
     "basis": "cited",
     "loc": "Chapter 1309"
    },
@@ -5222,10 +5262,9 @@
    {
     "to": "six-plagues",
     "type": "member_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1309",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
    }
   ]
  },
@@ -5329,8 +5368,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 81.",
+    "b": "A thief so skilled that it stole from a daemon. What it saw in the stolen eye drove it mad.",
     "src": "umbra",
+    "ch": 81,
     "basis": "cited",
     "loc": "Chapter 81"
    },
@@ -5525,8 +5565,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 2891.",
+    "b": "A colossal skeleton in torn robes that rises from the dunes of a dead realm.",
     "src": "umbra",
+    "ch": 2891,
     "basis": "cited",
     "loc": "Chapter 2891"
    }
@@ -5624,8 +5665,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 902.",
+    "b": "A Corrupted Titan hidden inside an endless blizzard in the centre of Antarctica.",
     "src": "umbra",
+    "ch": 902,
     "basis": "cited",
     "loc": "Chapter 902"
    },
@@ -5756,8 +5798,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A creature first recorded in chapter 418.",
+    "b": "A reddish-brown vine with a sweet, poisonous smell that has covered a wrecked ship.",
     "src": "umbra",
+    "ch": 418,
     "basis": "cited",
     "loc": "Chapter 418"
    },

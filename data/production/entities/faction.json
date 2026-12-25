@@ -193,6 +193,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 469",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "tower-of-longing",
+    "type": "associated_with",
+    "ch": 1593,
+    "basis": "cited",
+    "loc": "Chapter 1593"
    }
   ]
  },
@@ -297,19 +304,11 @@
   "facts": [
    {
     "s": "overview",
-    "b": "The authority of what remains of civilisation.",
+    "b": "The authority of what remains of civilisation. It registers every Awakened and tries to keep the clans in balance.",
     "src": "umbra",
     "ch": 1,
     "basis": "cited",
     "loc": "Chapter 1"
-   },
-   {
-    "s": "overview",
-    "b": "The authority of what remains of civilisation. It registers every Awakened and tries to keep the clans in balance.",
-    "src": "umbra",
-    "ch": 364,
-    "basis": "cited",
-    "loc": "Chapter 364"
    }
   ],
   "links": [
@@ -359,10 +358,10 @@
    {
     "to": "night-garden",
     "type": "rules",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 454",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1859,
+    "basis": "cited",
+    "loc": "Chapter 1859",
+    "until": 2271
    }
   ]
  },
@@ -846,10 +845,9 @@
    {
     "to": "ravenheart",
     "type": "rules",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 308",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 369,
+    "basis": "cited",
+    "loc": "Chapter 369"
    }
   ]
  },
@@ -980,7 +978,7 @@
   "kind": "faction",
   "ch": 1022,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 1022",
   "names": [
    {
@@ -992,10 +990,15 @@
   "facts": [
    {
     "s": "overview",
-    "b": "First named in chapter 1022. Sybils is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "Seers of the Tomb of Ariel who guided the first settlers of the Great River.",
+    "ch": 1022,
     "loc": "Chapter 1022"
+   },
+   {
+    "s": "history",
+    "b": "Every great city of the river once had a sybil. Only one of these cities still does.",
+    "ch": 1286,
+    "loc": "Chapter 1286"
    }
   ],
   "links": []
@@ -1037,10 +1040,9 @@
    {
     "to": "bastion",
     "type": "rules",
-    "ch": 350,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 244",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 369,
+    "basis": "cited",
+    "loc": "Chapter 369"
    }
   ]
  },

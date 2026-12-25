@@ -28,15 +28,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 19"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 95,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 19",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -65,7 +56,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 19"
    }
-  ]
+  ],
+  "map": {
+   "map": "waking-world",
+   "x": 345,
+   "y": 128,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "barrows",
@@ -88,15 +86,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 2289"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2720,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 2289",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -117,7 +106,14 @@
     "basis": "cited",
     "loc": "Chapter 2289"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 500,
+   "y": 48,
+   "layer": "natural",
+   "precision": "approximate"
+  }
  },
  {
   "id": "bastion",
@@ -148,15 +144,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 532"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 532",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -178,7 +165,14 @@
     "loc": "First appearance in chapter 532",
     "review": "The source gives this value without a chapter reference."
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 770,
+   "y": 488,
+   "layer": "settlement",
+   "precision": "approximate"
+  }
  },
  {
   "id": "beast-farm",
@@ -209,15 +203,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1599"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1840,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1599",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -245,7 +230,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1599"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 808,
+   "y": 506,
+   "layer": "settlement",
+   "precision": "approximate"
+  }
  },
  {
   "id": "black-obelisk",
@@ -276,15 +268,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 3021"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 3160,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 3021",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -313,7 +296,14 @@
     "loc": "First appearance in chapter 3021",
     "review": "The source gives this value without a chapter reference."
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 355,
+   "y": 592,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "black-skies",
@@ -388,15 +378,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1175"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1230,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1175",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -416,7 +397,14 @@
     "loc": "Chapter 1187"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 165,
+   "y": 160,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "breastbone-hollow",
@@ -439,15 +427,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1854"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1854",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -468,7 +447,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1854"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 455,
+   "y": 372,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "bright-castle",
@@ -550,7 +536,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 124"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 632,
+   "y": 128,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "brilliant-emporium",
@@ -610,7 +603,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 189"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 590,
+   "y": 118,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "burned-forest",
@@ -641,15 +641,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1795"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1840,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1795",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -669,7 +660,15 @@
     "loc": "Chapter 1796"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 560,
+   "y": 22,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 45
+  }
  },
  {
   "id": "catacombs",
@@ -736,14 +735,21 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 193"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 598,
+   "y": 166,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "chained-isles",
   "kind": "location",
   "ch": 378,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 378",
   "names": [
    {
@@ -757,37 +763,56 @@
      "v": "Region",
      "ch": 600,
      "basis": "arc_end",
-     "loc": "First appearance in chapter 379"
+     "loc": "First appearance in chapter 379",
+     "src": "fandom"
     }
    ],
    "realm": [
     {
      "v": "Dream Realm",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 379"
-    }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 379",
-     "review": "The source gives this value without a chapter reference."
+     "ch": 378,
+     "loc": "Chapter 378"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "First named in chapter 378. Chained Isles is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "Hundreds of floating islands held together by giant chains between two skies.",
+    "ch": 378,
     "loc": "Chapter 378"
+   },
+   {
+    "s": "description",
+    "b": "Beneath the islands is an abyss with stars of its own, so that at night it looks like a reflection.",
+    "t": "Sky Below",
+    "ch": 380,
+    "loc": "Chapter 380"
+   },
+   {
+    "s": "description",
+    "b": "From time to time an island rises, and a terrible weight presses down on everything on its surface. Crossing the region is a matter of timing.",
+    "t": "The Crushing",
+    "ch": 385,
+    "loc": "Chapter 385"
+   },
+   {
+    "s": "history",
+    "b": "Once this was one land, green and whole, and people called it the Kingdom of Hope.",
+    "ch": 601,
+    "loc": "Chapter 601"
    }
   ],
-  "links": []
+  "links": [],
+  "featured": true,
+  "map": {
+   "map": "dream-realm",
+   "x": 775,
+   "y": 345,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 85
+  }
  },
  {
   "id": "collarbone-hollow",
@@ -810,15 +835,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1854"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1854",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -839,7 +855,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1854"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 436,
+   "y": 342,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "crimson-spire",
@@ -907,7 +930,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 315"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 556,
+   "y": 138,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "dark-city",
@@ -967,7 +997,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 126"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 618,
+   "y": 150,
+   "layer": "historical",
+   "precision": "approximate"
+  }
  },
  {
   "id": "desecrated-grove",
@@ -1000,13 +1037,6 @@
     }
    ],
    "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 468",
-     "review": "The source gives this value without a chapter reference."
-    },
     {
      "v": "Burned Down",
      "ch": 600,
@@ -1050,7 +1080,14 @@
     "loc": "First appearance in chapter 468",
     "review": "The source gives this value without a chapter reference."
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 770,
+   "y": 402,
+   "layer": "natural",
+   "precision": "approximate"
+  }
  },
  {
   "id": "eastern-quadrant",
@@ -1081,15 +1118,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 754"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1060,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 754",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1102,7 +1130,15 @@
     "loc": "Chapter 754"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "waking-world",
+   "x": 800,
+   "y": 240,
+   "layer": "region",
+   "precision": "schematic",
+   "r": 95
+  }
  },
  {
   "id": "ebony-tower",
@@ -1133,15 +1169,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 443"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 443",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1169,7 +1196,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 443"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 806,
+   "y": 358,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "erebus-field",
@@ -1242,7 +1276,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 904"
    }
-  ]
+  ],
+  "map": {
+   "map": "waking-world",
+   "x": 440,
+   "y": 560,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "estuary",
@@ -1268,7 +1309,14 @@
     "loc": "Chapter 923"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 345,
+   "y": 38,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "eternal-city",
@@ -1319,7 +1367,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 2602"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 378,
+   "y": 548,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "falcon-scott",
@@ -1385,7 +1440,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 843"
    }
-  ]
+  ],
+  "map": {
+   "map": "waking-world",
+   "x": 520,
+   "y": 490,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "fallen-grace",
@@ -1437,7 +1499,14 @@
     "loc": "Chapter 1286"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 120,
+   "y": 40,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "femur-hollow",
@@ -1460,15 +1529,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1854"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1854",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1489,14 +1549,21 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1854"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 470,
+   "y": 440,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "forgotten-shore",
   "kind": "location",
   "ch": 30,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 30",
   "names": [
    {
@@ -1510,37 +1577,60 @@
      "v": "Region",
      "ch": 95,
      "basis": "arc_end",
-     "loc": "First appearance in chapter 30"
+     "loc": "First appearance in chapter 30",
+     "src": "fandom"
     }
    ],
    "realm": [
     {
      "v": "Dream Realm",
-     "ch": 95,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 30"
-    }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 95,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 30",
-     "review": "The source gives this value without a chapter reference."
+     "ch": 30,
+     "loc": "Chapter 30"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "First named in chapter 30. Forgotten Shore is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "A grey wasteland covered by a maze of blood-red coral. At night a black sea rises over it, and whatever cannot climb is taken by the water.",
+    "ch": 30,
     "loc": "Chapter 30"
+   },
+   {
+    "s": "history",
+    "b": "Ruined statues of seven heroes stand above the coral. They once fought to bring light to this land.",
+    "ch": 54,
+    "loc": "Chapter 54"
+   },
+   {
+    "s": "description",
+    "b": "Sleepers who arrive here cannot leave. For years nobody has returned from this region.",
+    "ch": 129,
+    "loc": "Chapter 129"
+   },
+   {
+    "s": "description",
+    "b": "It lies far away from every known human Citadel, unlike any other region.",
+    "ch": 178,
+    "loc": "Chapter 178"
+   },
+   {
+    "s": "significance",
+    "b": "The Dreamer Army breaks the curse of the red spire, and hundreds of people go home in one night.",
+    "ch": 350,
+    "loc": "Chapter 350"
    }
   ],
-  "links": []
+  "links": [],
+  "featured": true,
+  "map": {
+   "map": "dream-realm",
+   "x": 560,
+   "y": 140,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 95
+  }
  },
  {
   "id": "garden-of-prosperity",
@@ -1563,15 +1653,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 3137"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 3160,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 3137",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1584,7 +1665,15 @@
     "loc": "Chapter 3137"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "to": "soul-sea",
+    "type": "located_in",
+    "ch": 3160,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 3137"
+   }
+  ]
  },
  {
   "id": "glass-hell",
@@ -1615,15 +1704,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 2775"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 3000,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 2775",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1636,7 +1716,15 @@
     "loc": "Chapter 2775"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 628,
+   "y": 360,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 52
+  }
  },
  {
   "id": "godgrave",
@@ -1667,15 +1755,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1607"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1840,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1607",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1688,7 +1767,15 @@
     "loc": "Chapter 1607"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 455,
+   "y": 385,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 92
+  }
  },
  {
   "id": "godgraves-hollows",
@@ -1719,15 +1806,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 2081"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 2081",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1748,7 +1826,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 2081"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 420,
+   "y": 424,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "great-river",
@@ -1782,7 +1867,14 @@
     "loc": "Chapter 1335"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 190,
+   "y": 60,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "hell-of-ariel",
@@ -1804,15 +1896,6 @@
      "ch": 3000,
      "basis": "arc_end",
      "loc": "First appearance in chapter 2854"
-    }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 3000,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 2854",
-     "review": "The source gives this value without a chapter reference."
     }
    ]
   },
@@ -1857,15 +1940,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 244"
     }
-   ],
-   "status": [
-    {
-     "v": "Exist",
-     "ch": 350,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 244",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -1886,7 +1960,15 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 244"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 560,
+   "y": 258,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 70
+  }
  },
  {
   "id": "ivory-city",
@@ -1946,7 +2028,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 611"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 905,
+   "y": 322,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "ivory-tower",
@@ -1977,15 +2066,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 382"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 382",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2013,7 +2093,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 382"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 790,
+   "y": 330,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "jade-palace",
@@ -2036,15 +2123,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1246"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1590,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1246",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2065,7 +2143,14 @@
     "loc": "Chapter 2303"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 185,
+   "y": 425,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "kingdom-of-hope",
@@ -2110,14 +2195,22 @@
   "facts": [
    {
     "s": "overview",
-    "b": "The Chained Isles as they were in the Age of Heroes, before they were ruined.",
+    "b": "The Chained Isles as they were before they were ruined.",
     "src": "umbra",
     "ch": 601,
     "basis": "cited",
     "loc": "Chapter 601"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 905,
+   "y": 345,
+   "layer": "territory",
+   "precision": "schematic",
+   "r": 62
+  }
  },
  {
   "id": "lo49",
@@ -2147,15 +2240,6 @@
      "ch": 1060,
      "basis": "arc_end",
      "loc": "First appearance in chapter 876"
-    }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1060,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 876",
-     "review": "The source gives this value without a chapter reference."
     }
    ]
   },
@@ -2191,7 +2275,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 876"
    }
-  ]
+  ],
+  "map": {
+   "map": "waking-world",
+   "x": 540,
+   "y": 590,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "mictlan",
@@ -2274,15 +2365,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1780"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1840,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1780",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2303,7 +2385,15 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1780"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 285,
+   "y": 335,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 56
+  }
  },
  {
   "id": "nameless-temple",
@@ -2334,15 +2424,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1592"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1840,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1592",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2355,7 +2436,14 @@
     "loc": "Chapter 1592"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 482,
+   "y": 350,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "night-garden",
@@ -2385,15 +2473,6 @@
      "ch": 2260,
      "basis": "arc_end",
      "loc": "First appearance in chapter 1859"
-    }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1859",
-     "review": "The source gives this value without a chapter reference."
     }
    ]
   },
@@ -2437,7 +2516,14 @@
     "basis": "cited",
     "loc": "Chapter 2262"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 300,
+   "y": 548,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "night-temple",
@@ -2526,7 +2612,14 @@
     "loc": "First appearance in chapter 381",
     "review": "The source gives this value without a chapter reference."
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 742,
+   "y": 272,
+   "layer": "settlement",
+   "precision": "approximate"
+  }
  },
  {
   "id": "nightmare-desert",
@@ -2557,15 +2650,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1204"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1230,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1204",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2586,7 +2670,15 @@
     "basis": "cited",
     "loc": "Chapter 772"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 190,
+   "y": 180,
+   "layer": "region",
+   "precision": "schematic",
+   "r": 85
+  }
  },
  {
   "id": "northern-quadrant-siege-capital",
@@ -2617,15 +2709,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 754"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1060,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 754",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2638,7 +2721,14 @@
     "loc": "Chapter 754"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "waking-world",
+   "x": 300,
+   "y": 150,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "outskirts",
@@ -2662,15 +2752,6 @@
      "loc": "First appearance in chapter 1"
     }
    ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 95,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1",
-     "review": "The source gives this value without a chapter reference."
-    }
-   ],
    "region": [
     {
      "v": "All Quadrants",
@@ -2690,7 +2771,14 @@
     "loc": "Chapter 1"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "waking-world",
+   "x": 262,
+   "y": 182,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "ravenheart",
@@ -2724,15 +2812,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 369"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 369",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -2754,7 +2833,14 @@
     "loc": "First appearance in chapter 369",
     "review": "The source gives this value without a chapter reference."
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 165,
+   "y": 395,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "red-colosseum",
@@ -2821,7 +2907,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 604"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 880,
+   "y": 355,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "red-hill",
@@ -2871,7 +2964,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 2801"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 628,
+   "y": 400,
+   "layer": "settlement",
+   "precision": "approximate"
+  }
  },
  {
   "id": "rivergate",
@@ -2922,7 +3022,14 @@
     "loc": "Chapter 1910"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 690,
+   "y": 470,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "ruined-cathedral",
@@ -3004,7 +3111,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 96"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 640,
+   "y": 168,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "sanctuary-of-noctis",
@@ -3041,15 +3155,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 386"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 386",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3077,7 +3182,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 386"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 745,
+   "y": 375,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "shadow-realm",
@@ -3159,15 +3271,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1910"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1910",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3195,7 +3298,14 @@
     "basis": "cited",
     "loc": "Chapter 3021"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 265,
+   "y": 590,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "slaughterhouse",
@@ -3226,15 +3336,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 505"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 505",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3255,7 +3356,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 505"
    }
-  ]
+  ],
+  "map": {
+   "map": "waking-world",
+   "x": 330,
+   "y": 176,
+   "layer": "landmark",
+   "precision": "schematic"
+  }
  },
  {
   "id": "source-of-great-river",
@@ -3281,7 +3389,14 @@
     "loc": "Chapter 1487"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 70,
+   "y": 66,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "southern-quadrant",
@@ -3312,15 +3427,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 754"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1060,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 754",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3333,7 +3439,15 @@
     "loc": "Chapter 754"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "waking-world",
+   "x": 500,
+   "y": 540,
+   "layer": "region",
+   "precision": "approximate",
+   "r": 95
+  }
  },
  {
   "id": "spine-hollow",
@@ -3356,15 +3470,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1854"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 2260,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1854",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3385,7 +3490,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1854"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 500,
+   "y": 400,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  },
  {
   "id": "stormsea",
@@ -3416,15 +3528,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 454"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 454",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3445,7 +3548,15 @@
     "basis": "cited",
     "loc": "Chapter 1862"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 330,
+   "y": 565,
+   "layer": "region",
+   "precision": "schematic",
+   "r": 80
+  }
  },
  {
   "id": "sun-realm",
@@ -3520,15 +3631,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 1591"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1840,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1591",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3556,7 +3658,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1591"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 738,
+   "y": 512,
+   "layer": "settlement",
+   "precision": "approximate"
+  }
  },
  {
   "id": "temple-of-the-chalice",
@@ -3644,7 +3753,14 @@
     "loc": "First appearance in chapter 638",
     "review": "The source gives this value without a chapter reference."
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 930,
+   "y": 368,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "temple-of-the-nightmare-spell",
@@ -3696,7 +3812,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1311"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 140,
+   "y": 72,
+   "layer": "historical",
+   "precision": "schematic"
+  }
  },
  {
   "id": "temple-of-the-sun",
@@ -3752,15 +3875,6 @@
      "ch": 1060,
      "basis": "arc_end",
      "loc": "First appearance in chapter 752"
-    }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1060,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 752",
-     "review": "The source gives this value without a chapter reference."
     }
    ]
   },
@@ -3846,7 +3960,14 @@
     "loc": "Chapter 1293"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 250,
+   "y": 40,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "twilight-sea",
@@ -3928,15 +4049,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 251"
     }
-   ],
-   "status": [
-    {
-     "v": "Exist",
-     "ch": 350,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 251",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -3964,7 +4076,14 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 251"
    }
-  ]
+  ],
+  "map": {
+   "map": "dream-realm",
+   "x": 470,
+   "y": 262,
+   "layer": "natural",
+   "precision": "approximate"
+  }
  },
  {
   "id": "verge",
@@ -4016,7 +4135,14 @@
     "loc": "Chapter 1293"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 300,
+   "y": 62,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "weave",
@@ -4077,7 +4203,14 @@
     "loc": "Chapter 1308"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 165,
+   "y": 32,
+   "layer": "settlement",
+   "precision": "schematic"
+  }
  },
  {
   "id": "western-quadrant",
@@ -4108,15 +4241,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 754"
     }
-   ],
-   "status": [
-    {
-     "v": "Exists",
-     "ch": 1060,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 754",
-     "review": "The source gives this value without a chapter reference."
-    }
    ]
   },
   "facts": [
@@ -4129,7 +4253,15 @@
     "loc": "Chapter 754"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "waking-world",
+   "x": 160,
+   "y": 300,
+   "layer": "region",
+   "precision": "schematic",
+   "r": 80
+  }
  },
  {
   "id": "wind-flower",
@@ -4184,6 +4316,13 @@
     "loc": "Chapter 1389"
    }
   ],
-  "links": []
+  "links": [],
+  "map": {
+   "map": "dream-realm",
+   "x": 222,
+   "y": 78,
+   "layer": "natural",
+   "precision": "schematic"
+  }
  }
 ]

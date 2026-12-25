@@ -16,8 +16,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1675.",
+    "b": "A Memory that makes essence last longer, on the condition that its owner stays in one place.",
     "src": "umbra",
+    "ch": 1675,
     "basis": "cited",
     "loc": "Chapter 1675"
    }
@@ -119,8 +120,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 392.",
+    "b": "A cosmetic Memory that changes the colour of its owner’s hair.",
     "src": "umbra",
+    "ch": 392,
     "basis": "cited",
     "loc": "Chapter 392"
    }
@@ -169,8 +171,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 33.",
+    "b": "A light, straight sword of blue steel and Sunny’s first real weapon on the Forgotten Shore.",
     "src": "umbra",
+    "ch": 33,
     "basis": "cited",
     "loc": "Chapter 33"
    },
@@ -219,8 +222,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1960.",
+    "b": "A small leather backpack with a large inside, made by Sunny for his sister.",
     "src": "umbra",
+    "ch": 1960,
     "basis": "cited",
     "loc": "Chapter 1960"
    },
@@ -252,8 +256,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Effie’s arsenal in chapter 1482.",
+    "b": "An iron locket that can carry living beings in the meadow painted inside it.",
     "src": "umbra",
+    "ch": 1482,
     "basis": "cited",
     "loc": "Chapter 1482"
    }
@@ -302,8 +307,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Rain’s arsenal in chapter 1845.",
+    "b": "A heavy green metal bow that can put ruinous force into a single arrow. Rain wins it in a trade.",
     "src": "umbra",
+    "ch": 1845,
     "basis": "cited",
     "loc": "Chapter 1845"
    },
@@ -359,6 +365,13 @@
     "loc": "Chapter 1606"
    },
    {
+    "s": "overview",
+    "b": "A Memory first seen in chapter 1606.",
+    "src": "umbra",
+    "until": 1840,
+    "loc": "Chapter 1606"
+   },
+   {
     "s": "description",
     "b": "A Transcendent Memory of tier IV.",
     "src": "umbra",
@@ -411,8 +424,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 922.",
+    "b": "A white jade chalice full of black liquid, left behind by one of the horrors of a Gate in Antarctica.",
     "src": "umbra",
+    "ch": 922,
     "basis": "cited",
     "loc": "Chapter 922"
    },
@@ -452,8 +466,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Kai’s arsenal in chapter 550.",
+    "b": "A strong bow with limbs of horn and black wood. It is paired with a quiver that is also a Memory.",
     "src": "umbra",
+    "ch": 550,
     "basis": "cited",
     "loc": "Chapter 550"
    }
@@ -502,9 +517,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 2260.",
+    "b": "A longsword Sunny forges for Nephis and binds to her shadow. It becomes a part of her rather than a possession.",
     "src": "umbra",
-    "ch": 2260,
+    "ch": 2060,
     "basis": "cited",
     "loc": "Chapter 2060"
    }
@@ -567,8 +582,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 203.",
+    "b": "An arrow whose description speaks of a debt that has to be repaid in kind.",
     "src": "umbra",
+    "ch": 203,
     "basis": "cited",
     "loc": "Chapter 203"
    },
@@ -641,8 +657,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 242.",
+    "b": "A pendant shaped like a red flower. Sunny later gives it to the swordsman of his cohort.",
     "src": "umbra",
+    "ch": 242,
     "basis": "cited",
     "loc": "Chapter 242"
    },
@@ -682,8 +699,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "b": "A flute cut from green bone or jade, carried out of the Kingdom of Hope.",
     "src": "umbra",
+    "ch": 848,
     "basis": "cited",
     "loc": "Chapter 848"
    }
@@ -756,8 +774,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 328.",
+    "b": "A gem of polished red coral, tied to an oath that seven people once swore and did not keep.",
     "src": "umbra",
+    "ch": 328,
     "basis": "cited",
     "loc": "Chapter 328"
    },
@@ -789,8 +808,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Anvil’s arsenal in chapter 2095.",
+    "b": "A fearsome greatsword taken from the master of the asuras of Godgrave.",
     "src": "umbra",
+    "ch": 2095,
     "basis": "cited",
     "loc": "Chapter 2095"
    }
@@ -865,8 +885,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 427.",
+    "b": "A small box of dark wood and iron that swallows things for safekeeping. It used to belong to a mimic.",
     "src": "umbra",
+    "ch": 427,
     "basis": "cited",
     "loc": "Chapter 427"
    },
@@ -976,8 +997,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1279.",
+    "b": "A band of black metal shaped like a river serpent, won from a creature that was once a king.",
     "src": "umbra",
+    "ch": 1279,
     "basis": "cited",
     "loc": "Chapter 1279"
    },
@@ -992,7 +1014,7 @@
   ],
   "links": [
    {
-    "to": "daeron-of-the-twilight-sea-2",
+    "to": "daeron",
     "type": "derived_from",
     "ch": 1279,
     "basis": "cited",
@@ -1068,8 +1090,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 413.",
+    "b": "A silver sword whose blade shows people their own reflection.",
     "src": "umbra",
+    "ch": 413,
     "basis": "cited",
     "loc": "Chapter 413"
    },
@@ -1139,6 +1162,14 @@
     "ch": 2572,
     "basis": "cited",
     "loc": "Chapter 2572"
+   },
+   {
+    "s": "overview",
+    "b": "A shadowbound charm that Sunny forges for himself out of seven rings of black iron.",
+    "src": "umbra",
+    "ch": 2572,
+    "basis": "cited",
+    "loc": "Chapter 2572"
    }
   ],
   "links": []
@@ -1185,8 +1216,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1246.",
+    "b": "A mallet with a head of black stone, found by Nephis in Antarctica.",
     "src": "umbra",
+    "ch": 1246,
     "basis": "cited",
     "loc": "Chapter 1246"
    },
@@ -1251,8 +1283,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Cassia’s arsenal in chapter 242.",
+    "b": "A transparent cloak that resembles the wings of a dragonfly.",
     "src": "umbra",
+    "ch": 242,
     "basis": "cited",
     "loc": "Chapter 242"
    },
@@ -1284,8 +1317,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1685.",
+    "b": "An expressionless mask made by Sunny for days when he needs to be someone else.",
     "src": "umbra",
+    "ch": 1685,
     "basis": "cited",
     "loc": "Chapter 1685"
    }
@@ -1309,8 +1343,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1675.",
+    "b": "A Memory that frightens off creatures weaker than its owner.",
     "src": "umbra",
+    "ch": 1675,
     "basis": "cited",
     "loc": "Chapter 1675"
    }
@@ -1384,8 +1419,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 353.",
+    "b": "The silver longsword Nephis received at the end of her First Nightmare. It protects against attacks on the soul.",
     "src": "umbra",
+    "ch": 353,
     "basis": "cited",
     "loc": "Chapter 353"
    },
@@ -1450,8 +1486,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1470.",
+    "b": "A blue, lotus-like flower with an intoxicating scent.",
     "src": "umbra",
+    "ch": 1470,
     "basis": "cited",
     "loc": "Chapter 1470"
    },
@@ -1557,8 +1594,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 260.",
+    "b": "A round shield forged from a piece of a fallen star. Its weight depends on the heart of the one who carries it.",
     "src": "umbra",
+    "ch": 260,
     "basis": "cited",
     "loc": "Chapter 260"
    },
@@ -1631,8 +1669,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 728.",
+    "b": "An iron statuette of a woman with a spear in one hand and a heart in the other.",
     "src": "umbra",
+    "ch": 728,
     "basis": "cited",
     "loc": "Chapter 728"
    },
@@ -1711,8 +1750,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Cassia’s arsenal in chapter 36.",
+    "b": "A blue glass bottle that never runs dry for long. In a land of salt and coral it is worth more than a sword.",
     "src": "umbra",
+    "ch": 36,
     "basis": "cited",
     "loc": "Chapter 36"
    },
@@ -1744,8 +1784,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 974.",
+    "b": "A white pearl that lets its owner breathe and see under water, and slowly restores essence.",
     "src": "umbra",
+    "ch": 974,
     "basis": "cited",
     "loc": "Chapter 974"
    }
@@ -1794,8 +1835,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Rain’s arsenal in chapter 2038.",
+    "b": "A quiver whose silent arrows never run out.",
     "src": "umbra",
+    "ch": 2038,
     "basis": "cited",
     "loc": "Chapter 2038"
    },
@@ -1827,9 +1869,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 2720.",
+    "b": "An amber star that Sunny carves for Saint out of sacred materials.",
     "src": "umbra",
-    "ch": 2720,
+    "ch": 2392,
     "basis": "cited",
     "loc": "Chapter 2392"
    }
@@ -1853,8 +1895,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Cassia’s arsenal in chapter 353.",
+    "b": "A golden rope carried by Nephis.",
     "src": "umbra",
+    "ch": 353,
     "basis": "cited",
     "loc": "Chapter 353"
    }
@@ -1878,8 +1921,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "b": "A charm that sharpens its owner’s sight. Sunny passes it on to the scout of his cohort.",
     "src": "umbra",
+    "ch": 848,
     "basis": "cited",
     "loc": "Chapter 848"
    }
@@ -1936,8 +1980,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 96.",
+    "b": "A plain grey rock that repeats sounds. Its owner finds more uses for it than its maker can have imagined.",
     "src": "umbra",
+    "ch": 96,
     "basis": "cited",
     "loc": "Chapter 96"
    },
@@ -1977,8 +2022,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1246.",
+    "b": "A dagger of cloudy steel whose description remembers a palace built for a queen.",
     "src": "umbra",
+    "ch": 1246,
     "basis": "cited",
     "loc": "Chapter 1246"
    }
@@ -2002,8 +2048,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Kai’s arsenal in chapter 550.",
+    "b": "A quiver of arrows that is summoned as one Memory instead of many.",
     "src": "umbra",
+    "ch": 550,
     "basis": "cited",
     "loc": "Chapter 550"
    }
@@ -2027,8 +2074,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "b": "Sunny’s own attempt at copying a certain bottle. It holds and cleans a great deal of water.",
     "src": "umbra",
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -2056,6 +2104,13 @@
     "src": "umbra",
     "ch": 1840,
     "basis": "cited",
+    "loc": "Chapter 1592"
+   },
+   {
+    "s": "overview",
+    "b": "A Memory first seen in chapter 1592.",
+    "src": "umbra",
+    "until": 1840,
     "loc": "Chapter 1592"
    }
   ],
@@ -2111,8 +2166,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 512.",
+    "b": "A long, sturdy needle of black steel wound with gold wire.",
     "src": "umbra",
+    "ch": 512,
     "basis": "cited",
     "loc": "Chapter 512"
    },
@@ -2144,8 +2200,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "b": "An arrow Sunny makes for Rain. It hits far harder than an arrow should.",
     "src": "umbra",
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -2169,8 +2226,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "b": "A long strip of embroidered black silk that can protect Rain from the sky of Godgrave.",
     "src": "umbra",
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -2203,8 +2261,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1026.",
+    "b": "An arrow that follows one chosen target.",
     "src": "umbra",
+    "ch": 1026,
     "basis": "cited",
     "loc": "Chapter 1026"
    }
@@ -2253,8 +2312,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1237.",
+    "b": "A rough piece of black stone that feels like the Tomb of Ariel itself.",
     "src": "umbra",
+    "ch": 1237,
     "basis": "cited",
     "loc": "Chapter 1237"
    },
@@ -2286,8 +2346,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1525.",
+    "b": "A weapon that changes its shape. Nephis carries it out of the Third Nightmare.",
     "src": "umbra",
+    "ch": 1525,
     "basis": "cited",
     "loc": "Chapter 1525"
    }
@@ -2320,8 +2381,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 173.",
+    "b": "An onyx armour whose earlier owner helped to conquer the Bright Castle. It protects Sunny for years.",
     "src": "umbra",
+    "ch": 173,
     "basis": "cited",
     "loc": "Chapter 173"
    }
@@ -2378,8 +2440,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 512.",
+    "b": "A bright ember, like solid flame, in a frame of dull metal.",
     "src": "umbra",
+    "ch": 512,
     "basis": "cited",
     "loc": "Chapter 512"
    },
@@ -2444,8 +2507,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 540.",
+    "b": "The cold counterpart of an ember charm. Its description remembers a winter without end.",
     "src": "umbra",
+    "ch": 540,
     "basis": "cited",
     "loc": "Chapter 540"
    },
@@ -2510,8 +2574,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 74.",
+    "b": "A plain, elegant tachi of the same lustrous metal as the demon it came from.",
     "src": "umbra",
+    "ch": 74,
     "basis": "cited",
     "loc": "Chapter 74"
    },
@@ -2592,8 +2657,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1118.",
+    "b": "A strangely heavy silver hand mirror. Its surface looks like still mercury.",
     "src": "umbra",
+    "ch": 1118,
     "basis": "cited",
     "loc": "Chapter 1118"
    },
@@ -2666,8 +2732,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 261.",
+    "b": "A slender dagger with a needle-like point, one of seven related relics.",
     "src": "umbra",
+    "ch": 261,
     "basis": "cited",
     "loc": "Chapter 261"
    },
@@ -2816,8 +2883,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 342.",
+    "b": "A Memory that lives inside another weapon and lets it destroy souls.",
     "src": "umbra",
+    "ch": 342,
     "basis": "cited",
     "loc": "Chapter 342"
    },
@@ -2882,8 +2950,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 974.",
+    "b": "A harness made from a fisherman’s net. It offers no protection but makes its wearer a very fast swimmer.",
     "src": "umbra",
+    "ch": 974,
     "basis": "cited",
     "loc": "Chapter 974"
    }
@@ -2940,8 +3009,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "b": "A white-feathered arrow with a point of Godgrave bone, made by Sunny for his sister.",
     "src": "umbra",
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -2965,8 +3035,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "b": "A designer saddle, turned into a Memory at a price Sunny would rather not discuss.",
     "src": "umbra",
+    "ch": 848,
     "basis": "cited",
     "loc": "Chapter 848"
    }
@@ -3035,8 +3106,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 542.",
+    "b": "A prize of the Dream Tournament that Sunny later gives to the shield of his cohort.",
     "src": "umbra",
+    "ch": 542,
     "basis": "cited",
     "loc": "Chapter 542"
    },
@@ -3068,9 +3140,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Rain’s arsenal in chapter 1978.",
+    "b": "A polished piece of volcanic glass on a cord, and the strongest protection Sunny can hide in a present.",
     "src": "umbra",
-    "ch": 1978,
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -3135,8 +3207,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 96.",
+    "b": "A leaf-shaped throwing dagger on an invisible string. It always comes back.",
     "src": "umbra",
+    "ch": 96,
     "basis": "cited",
     "loc": "Chapter 96"
    },
@@ -3254,8 +3327,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1592.",
+    "b": "Sunny’s improved version of a pearl he had lost.",
     "src": "umbra",
+    "ch": 1592,
     "basis": "cited",
     "loc": "Chapter 1592"
    }
@@ -3279,8 +3353,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "b": "A shirt of enchanted mail that Sunny makes for Rain.",
     "src": "umbra",
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -3304,8 +3379,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 848.",
+    "b": "A fine wooden chair borrowed from a sorcerer who never got it back.",
     "src": "umbra",
+    "ch": 848,
     "basis": "cited",
     "loc": "Chapter 848"
    }
@@ -3362,10 +3438,10 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 750.",
+    "b": "A palm-sized lantern made of a black material closer to stone than to metal.",
     "src": "umbra",
-    "ch": 750,
-    "basis": "arc_end",
+    "ch": 653,
+    "basis": "cited",
     "loc": "Chapter 653"
    },
    {
@@ -3421,8 +3497,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1021.",
+    "b": "A silk garment of a fallen sybil. Its runes name a river, an estuary and a truth that should have stayed hidden.",
     "src": "umbra",
+    "ch": 1021,
     "basis": "cited",
     "loc": "Chapter 1021"
    },
@@ -3471,8 +3548,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1026.",
+    "b": "A keepsake from the worst days of the Antarctica campaign.",
     "src": "umbra",
+    "ch": 1026,
     "basis": "cited",
     "loc": "Chapter 1026"
    }
@@ -3527,8 +3605,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 8.",
+    "b": "A small silver bell from a home that no longer exists. Its sound carries for miles.",
     "src": "umbra",
+    "ch": 8,
     "basis": "cited",
     "loc": "Chapter 8"
    },
@@ -3666,8 +3745,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Jet’s arsenal in chapter 493.",
+    "b": "A glaive carried by Saint.",
     "src": "umbra",
+    "ch": 493,
     "basis": "cited",
     "loc": "Chapter 493"
    }
@@ -3733,8 +3813,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 52.",
+    "b": "White plate armour from an ancient legion, light enough to run in.",
     "src": "umbra",
+    "ch": 52,
     "basis": "cited",
     "loc": "Chapter 52"
    },
@@ -3774,8 +3855,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Effie’s arsenal in chapter 313.",
+    "b": "A flowing white cloak, one of seven related relics.",
     "src": "umbra",
+    "ch": 313,
     "basis": "cited",
     "loc": "Chapter 313"
    }
@@ -3832,8 +3914,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 922.",
+    "b": "A trophy from one of the voiceless horrors behind a Gate in Antarctica.",
     "src": "umbra",
+    "ch": 922,
     "basis": "cited",
     "loc": "Chapter 922"
    },
@@ -3906,8 +3989,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 542.",
+    "b": "A single arrow that flies like captured lightning.",
     "src": "umbra",
+    "ch": 542,
     "basis": "cited",
     "loc": "Chapter 542"
    },
@@ -3939,8 +4023,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1675.",
+    "b": "A Memory that adds a slow, growing decay to every attack.",
     "src": "umbra",
+    "ch": 1675,
     "basis": "cited",
     "loc": "Chapter 1675"
    }
@@ -4017,8 +4102,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 521.",
+    "b": "A dark, close-fitting suit of Transcendent steel won on the Chained Isles.",
     "src": "umbra",
+    "ch": 521,
     "basis": "cited",
     "loc": "Chapter 521"
    },
@@ -4067,8 +4153,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 2896.",
+    "b": "A Memory won from a giant spirit in Ariel’s Hell.",
     "src": "umbra",
+    "ch": 2896,
     "basis": "cited",
     "loc": "Chapter 2896"
    }
@@ -4152,6 +4239,13 @@
     "loc": "Chapter 276"
    },
    {
+    "s": "overview",
+    "b": "A Memory first seen in chapter 276.",
+    "src": "umbra",
+    "until": 350,
+    "loc": "Chapter 276"
+   },
+   {
     "s": "description",
     "b": "A Divine tool of tier VII.",
     "src": "umbra",
@@ -4229,8 +4323,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Effie’s arsenal in chapter 221.",
+    "b": "A bronze spear forged from a piece of a fallen star. Effie carries it.",
     "src": "umbra",
+    "ch": 221,
     "basis": "cited",
     "loc": "Chapter 221"
    }

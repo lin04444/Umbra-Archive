@@ -123,20 +123,19 @@
   ],
   "links": [
    {
-    "to": "house-of-night",
-    "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1910",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "nightwalkers",
     "type": "member_of",
     "ch": 2260,
     "basis": "arc_end",
     "loc": "First appearance in chapter 756",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "house-of-night",
+    "type": "member_of",
+    "ch": 1910,
+    "basis": "cited",
+    "loc": "Chapter 1910"
    }
   ]
  },
@@ -241,6 +240,20 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 636",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "desecrated-grove",
+    "type": "associated_with",
+    "ch": 636,
+    "basis": "cited",
+    "loc": "Chapter 636"
+   },
+   {
+    "to": "heart-god",
+    "type": "serves",
+    "ch": 636,
+    "basis": "cited",
+    "loc": "Chapter 636"
    }
   ]
  },
@@ -362,6 +375,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 150",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "dreamer-army",
+    "type": "member_of",
+    "ch": 314,
+    "basis": "cited",
+    "loc": "Chapter 314"
    }
   ]
  },
@@ -819,8 +839,7 @@
     "ch": 3144,
     "loc": "Chapter 3144"
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "andel",
@@ -1107,8 +1126,7 @@
     "basis": "cited",
     "loc": "Chapter 2095"
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "ardon",
@@ -1332,14 +1350,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "weaver",
-    "type": "sibling_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 869",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "demon-of-oblivion",
     "type": "sibling_of",
     "ch": 1060,
@@ -1378,6 +1388,20 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 869",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "weaver",
+    "type": "sibling_of",
+    "ch": 1327,
+    "basis": "cited",
+    "loc": "Chapter 1327"
+   },
+   {
+    "to": "great-river",
+    "type": "created",
+    "ch": 923,
+    "basis": "cited",
+    "loc": "Chapter 923"
    }
   ]
  },
@@ -1496,7 +1520,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A name in an old list next to Song and Vale. Every other trace of him seems to have been removed.",
+    "b": "A name in an old list next to other names of power. Every other trace of him seems to have been removed.",
     "ch": 368,
     "until": 1528,
     "loc": "Chapter 368"
@@ -1575,8 +1599,7 @@
     "loc": "First appearance in chapter 1528",
     "review": "The source gives this value without a chapter reference."
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "auro",
@@ -1663,6 +1686,13 @@
    {
     "to": "scholar",
     "type": "killed",
+    "ch": 15,
+    "basis": "cited",
+    "loc": "Chapter 15"
+   },
+   {
+    "to": "sunnys-first-nightmare",
+    "type": "participated_in",
     "ch": 15,
     "basis": "cited",
     "loc": "Chapter 15"
@@ -1971,10 +2001,9 @@
    {
     "to": "sunnys-cohort",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 821",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 822,
+    "basis": "cited",
+    "loc": "Chapter 822"
    }
   ]
  },
@@ -2159,14 +2188,6 @@
   ],
   "links": [
    {
-    "to": "house-of-night",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 985",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "naeve",
     "type": "family_of",
     "ch": 1012,
@@ -2195,6 +2216,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 756",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "house-of-night",
+    "type": "member_of",
+    "ch": 985,
+    "basis": "cited",
+    "loc": "Chapter 985"
    }
   ]
  },
@@ -2317,17 +2345,9 @@
   ],
   "links": [
    {
-    "to": "immortal-flame-clan",
-    "type": "member_of",
-    "ch": 95,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 27",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "sable",
+    "to": "smile-of-heaven",
     "type": "romance_with",
-    "ch": 3258,
+    "ch": 95,
     "basis": "arc_end",
     "loc": "First appearance in chapter 27",
     "review": "The source gives this value without a chapter reference."
@@ -2335,10 +2355,16 @@
    {
     "to": "nephis",
     "type": "parent_of",
-    "ch": 95,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 27",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 27,
+    "basis": "cited",
+    "loc": "Chapter 27"
+   },
+   {
+    "to": "immortal-flame-clan",
+    "type": "member_of",
+    "ch": 27,
+    "basis": "cited",
+    "loc": "Chapter 27"
    }
   ]
  },
@@ -2752,6 +2778,13 @@
     "ch": 193,
     "basis": "cited",
     "loc": "Chapter 193"
+   },
+   {
+    "to": "fallen-grace",
+    "type": "associated_with",
+    "ch": 1358,
+    "basis": "cited",
+    "loc": "Chapter 1358"
    }
   ],
   "featured": true
@@ -3153,14 +3186,6 @@
   ],
   "links": [
    {
-    "to": "valor-clan",
-    "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 595",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "mordret",
     "type": "opposed_to",
     "ch": 600,
@@ -3199,6 +3224,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 595",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "valor-clan",
+    "type": "member_of",
+    "ch": 595,
+    "basis": "cited",
+    "loc": "Chapter 595"
    }
   ]
  },
@@ -3281,35 +3313,27 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1353",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "fallen-grace",
+    "type": "inhabits",
+    "ch": 1353,
+    "basis": "cited",
+    "loc": "Chapter 1353"
    }
   ]
  },
  {
-  "id": "daeron-of-the-twilight-sea-2",
+  "id": "daeron",
   "kind": "character",
   "ch": 1279,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 1279",
   "names": [
    {
-    "name": "Daeron of the Twilight Sea",
-    "type": "primary"
-   },
-   {
-    "name": "Serpent King",
-    "type": "title",
-    "ch": 1293,
-    "basis": "cited",
-    "loc": "Chapter 1293"
-   },
-   {
     "name": "Daeron",
-    "type": "alias",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1279",
-    "review": "The source gives this value without a chapter reference."
+    "type": "primary"
    }
   ],
   "states": {
@@ -3318,23 +3342,8 @@
      "v": "Male",
      "ch": 1279,
      "basis": "cited",
-     "loc": "Chapter 1279"
-    }
-   ],
-   "species": [
-    {
-     "v": "Human",
-     "ch": 1590,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1279",
-     "review": "The source gives this value without a chapter reference."
-    },
-    {
-     "v": "Nightmare Creature",
-     "ch": 1590,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 1279",
-     "review": "The source gives this value without a chapter reference."
+     "loc": "Chapter 1279",
+     "src": "fandom"
     }
    ],
    "rank": [
@@ -3343,7 +3352,8 @@
      "ch": 1590,
      "basis": "arc_end",
      "loc": "First appearance in chapter 1279",
-     "review": "The source gives this value without a chapter reference."
+     "review": "The source gives this value without a chapter reference.",
+     "src": "fandom"
     }
    ],
    "status": [
@@ -3351,43 +3361,25 @@
      "v": "Deceased",
      "ch": 1279,
      "basis": "cited",
-     "loc": "Chapter 1279"
+     "loc": "Chapter 1279",
+     "src": "fandom"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "Enters the story in chapter 1279. Daeron of the Twilight Sea is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "The king who led his people into the Tomb of Ariel after losing his realm. What became of him swims in the Great River.",
+    "ch": 1279,
     "loc": "Chapter 1279"
    }
   ],
   "links": [
    {
-    "to": "twilight",
-    "type": "member_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1279",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "twilight-sea",
-    "type": "member_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1279",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "wind-flower-saint",
     "type": "parent_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1279",
-    "review": "The source gives this value without a chapter reference."
+    "to": "wind-flower-saint",
+    "ch": 1449,
+    "loc": "Chapter 1449"
    }
   ]
  },
@@ -3483,10 +3475,9 @@
    {
     "to": "first-irregular-company",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 816,
+    "basis": "cited",
+    "loc": "Chapter 816"
    }
   ]
  },
@@ -3746,10 +3737,9 @@
    {
     "to": "first-irregular-company",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 816,
+    "basis": "cited",
+    "loc": "Chapter 816"
    }
   ]
  },
@@ -3812,14 +3802,6 @@
   ],
   "links": [
    {
-    "to": "weaver",
-    "type": "sibling_of",
-    "ch": 750,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 691",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "ariel",
     "type": "sibling_of",
     "ch": 1060,
@@ -3858,6 +3840,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 691",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "weaver",
+    "type": "sibling_of",
+    "ch": 1327,
+    "basis": "cited",
+    "loc": "Chapter 1327"
    }
   ]
  },
@@ -3979,6 +3968,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1102",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "serves",
+    "ch": 1102,
+    "basis": "cited",
+    "loc": "Chapter 1102"
    }
   ]
  },
@@ -4075,10 +4071,9 @@
    {
     "to": "sunnys-cohort",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 821",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 845,
+    "basis": "cited",
+    "loc": "Chapter 845"
    }
   ]
  },
@@ -4165,10 +4160,16 @@
    {
     "to": "war-empire",
     "type": "founded",
-    "ch": 3000,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 2855,
+    "basis": "cited",
+    "loc": "Chapter 2855"
+   },
+   {
+    "to": "war-god",
+    "type": "serves",
+    "ch": 2855,
+    "basis": "cited",
+    "loc": "Chapter 2855"
    }
   ]
  },
@@ -4266,6 +4267,20 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1022",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "fallen-grace",
+    "type": "rules",
+    "ch": 1286,
+    "basis": "cited",
+    "loc": "Chapter 1286"
+   },
+   {
+    "to": "sybils",
+    "type": "member_of",
+    "ch": 1286,
+    "basis": "cited",
+    "loc": "Chapter 1286"
    }
   ]
  },
@@ -4798,10 +4813,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1607",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1615,
+    "basis": "cited",
+    "loc": "Chapter 1615"
    }
   ]
  },
@@ -5086,10 +5100,9 @@
    {
     "to": "blood-sisters",
     "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1998",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1998,
+    "basis": "cited",
+    "loc": "Chapter 1998"
    }
   ]
  },
@@ -5455,10 +5468,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1607",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1615,
+    "basis": "cited",
+    "loc": "Chapter 1615"
    }
   ]
  },
@@ -5568,6 +5580,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 141",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "gunlaug",
+    "type": "serves",
+    "ch": 142,
+    "basis": "cited",
+    "loc": "Chapter 142"
    }
   ]
  },
@@ -5710,7 +5729,15 @@
     "loc": "Chapter 1128"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "to": "valor-clan",
+    "type": "member_of",
+    "ch": 1128,
+    "basis": "cited",
+    "loc": "Chapter 1128"
+   }
+  ]
  },
  {
   "id": "gorn",
@@ -5765,10 +5792,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1607",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1607,
+    "basis": "cited",
+    "loc": "Chapter 1607"
    }
   ]
  },
@@ -5977,22 +6003,6 @@
   ],
   "links": [
    {
-    "to": "anvil",
-    "type": "romance_with",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2166",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "mordret",
-    "type": "parent_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 438",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "mordret-other",
     "type": "parent_of",
     "ch": 2720,
@@ -6007,6 +6017,20 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 545",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "anvil",
+    "type": "romance_with",
+    "ch": 2166,
+    "basis": "cited",
+    "loc": "Chapter 2166"
+   },
+   {
+    "to": "mordret",
+    "type": "parent_of",
+    "ch": 2166,
+    "basis": "cited",
+    "loc": "Chapter 2166"
    }
   ]
  },
@@ -6177,6 +6201,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 143",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "gunlaug",
+    "type": "serves",
+    "ch": 143,
+    "basis": "cited",
+    "loc": "Chapter 143"
    }
   ]
  },
@@ -6291,14 +6322,6 @@
   ],
   "links": [
    {
-    "to": "song-clan",
-    "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1857",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "silent-stalker",
     "type": "sibling_of",
     "ch": 2260,
@@ -6351,6 +6374,13 @@
     "loc": "First appearance in chapter 1857",
     "note": "Adopted sister",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "member_of",
+    "ch": 1857,
+    "basis": "cited",
+    "loc": "Chapter 1857"
    }
   ]
  },
@@ -6526,14 +6556,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "weaver",
-    "type": "sibling_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 454",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "demon-of-oblivion",
     "type": "sibling_of",
     "ch": 750,
@@ -6572,6 +6594,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 454",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "weaver",
+    "type": "sibling_of",
+    "ch": 455,
+    "basis": "cited",
+    "loc": "Chapter 455"
    }
   ]
  },
@@ -6675,20 +6704,18 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "sable",
+    "to": "smile-of-heaven",
     "type": "parent_of",
-    "ch": 3258,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 27",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 27,
+    "basis": "cited",
+    "loc": "Chapter 27"
    },
    {
     "to": "immortal-flame-clan",
     "type": "founded",
-    "ch": 95,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 27",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 27,
+    "basis": "cited",
+    "loc": "Chapter 27"
    }
   ]
  },
@@ -6752,10 +6779,9 @@
    {
     "to": "ketzelkan",
     "type": "sibling_of",
-    "ch": 3000,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2769",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 2769,
+    "basis": "cited",
+    "loc": "Chapter 2769"
    }
   ]
  },
@@ -6961,20 +6987,19 @@
   ],
   "links": [
    {
-    "to": "first-irregular-company",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 816",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "government",
     "type": "member_of",
     "ch": 1060,
     "basis": "arc_end",
     "loc": "First appearance in chapter 815",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "first-irregular-company",
+    "type": "member_of",
+    "ch": 816,
+    "basis": "cited",
+    "loc": "Chapter 816"
    }
   ]
  },
@@ -7071,6 +7096,13 @@
     "ch": 2156,
     "basis": "cited",
     "loc": "Chapter 2156"
+   },
+   {
+    "to": "valor-clan",
+    "type": "member_of",
+    "ch": 1852,
+    "basis": "cited",
+    "loc": "Chapter 1852"
    }
   ]
  },
@@ -7221,8 +7253,8 @@
     "s": "biography",
     "b": "She invites him into the First Irregular Company and leads it through the evacuation of Antarctica.",
     "t": "Special company",
-    "ch": 814,
-    "loc": "Chapter 814"
+    "ch": 816,
+    "loc": "Chapter 816"
    },
    {
     "s": "soul",
@@ -7703,7 +7735,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A famous singer with an impossibly handsome face, a kind heart and a talent for archery. Sunny finds him at the bottom of a hole in the Dark City.",
+    "b": "A famous singer with an impossibly handsome face, a kind heart and a talent for archery. Sunny finds him at the bottom of a hole.",
     "ch": 115,
     "loc": "Chapter 115"
    },
@@ -7736,7 +7768,7 @@
    },
    {
     "s": "biography",
-    "b": "In Twilight he faces a corrupted version of himself, the Dread Lord, and kills it with a single arrow.",
+    "b": "In Twilight he faces a corrupted version of himself and kills it with a single arrow.",
     "t": "Dragonslayer",
     "ch": 1521,
     "loc": "Chapter 1521"
@@ -7959,10 +7991,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 516",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1615,
+    "basis": "cited",
+    "loc": "Chapter 1615"
    }
   ]
  },
@@ -8144,12 +8175,11 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "inti",
-    "type": "sibling_of",
-    "ch": 3000,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2769",
-    "review": "The source gives this value without a chapter reference."
+    "to": "mictlan",
+    "type": "rules",
+    "ch": 2769,
+    "basis": "cited",
+    "loc": "Chapter 2769"
    }
   ]
  },
@@ -8286,8 +8316,8 @@
    {
     "type": "parent_of",
     "to": "seishan",
-    "ch": 308,
-    "loc": "Chapter 308",
+    "ch": 367,
+    "loc": "Chapter 367",
     "note": "Adopted"
    },
    {
@@ -8338,8 +8368,7 @@
     "ch": 1844,
     "loc": "Chapter 1844"
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "kido",
@@ -8423,6 +8452,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 142",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "gunlaug",
+    "type": "serves",
+    "ch": 142,
+    "basis": "cited",
+    "loc": "Chapter 142"
    }
   ]
  },
@@ -8509,14 +8545,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "sunnys-cohort",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 820",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "shadow-clan",
     "type": "member_of",
     "ch": 2274,
@@ -8524,12 +8552,17 @@
     "loc": "Chapter 2274"
    },
    {
+    "to": "sunnys-cohort",
+    "type": "member_of",
+    "ch": 822,
+    "basis": "cited",
+    "loc": "Chapter 822"
+   },
+   {
     "to": "luster",
     "type": "romance_with",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 820",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 2720,
+    "basis": "arc_end"
    }
   ]
  },
@@ -8647,10 +8680,9 @@
    {
     "to": "house-of-night",
     "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1985",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1985,
+    "basis": "cited",
+    "loc": "Chapter 1985"
    }
   ]
  },
@@ -8965,14 +8997,6 @@
   ],
   "links": [
    {
-    "to": "song-clan",
-    "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1856",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "silent-stalker",
     "type": "sibling_of",
     "ch": 2260,
@@ -9025,6 +9049,13 @@
     "loc": "First appearance in chapter 1856",
     "note": "Adopted sister",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "member_of",
+    "ch": 1856,
+    "basis": "cited",
+    "loc": "Chapter 1856"
    }
   ]
  },
@@ -9156,14 +9187,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "sunnys-cohort",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "shadow-clan",
     "type": "member_of",
     "ch": 2274,
@@ -9171,12 +9194,11 @@
     "loc": "Chapter 2274"
    },
    {
-    "to": "kim",
-    "type": "romance_with",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
+    "to": "sunnys-cohort",
+    "type": "member_of",
+    "ch": 822,
+    "basis": "cited",
+    "loc": "Chapter 822"
    }
   ]
  },
@@ -9270,14 +9292,6 @@
   ],
   "links": [
    {
-    "to": "valor-clan",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 804",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "anvil",
     "type": "sibling_of",
     "ch": 1060,
@@ -9308,56 +9322,15 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 804",
     "review": "The source gives this value without a chapter reference."
-   }
-  ]
- },
- {
-  "id": "marvelous-mimic",
-  "kind": "character",
-  "ch": 1592,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 1592",
-  "names": [
-   {
-    "name": "Marvelous Mimic",
-    "type": "primary"
    },
    {
-    "name": "Dark Castle",
-    "type": "alias",
-    "ch": 2274,
+    "to": "valor-clan",
+    "type": "member_of",
+    "ch": 804,
     "basis": "cited",
-    "loc": "Chapter 2274"
+    "loc": "Chapter 804"
    }
-  ],
-  "states": {
-   "species": [
-    {
-     "v": "Dependent Shadow",
-     "ch": 1592,
-     "basis": "cited",
-     "loc": "Chapter 1592",
-     "until": 3152
-    },
-    {
-     "v": "True Shadow Creature",
-     "ch": 3152,
-     "basis": "cited",
-     "loc": "Chapter 3152"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Enters the story in chapter 1592. Marvelous Mimic is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 1592"
-   }
-  ],
-  "links": []
+  ]
  },
  {
   "id": "mason",
@@ -9561,14 +9534,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "weaver",
-    "type": "sibling_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1327",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "ariel",
     "type": "sibling_of",
     "ch": 1590,
@@ -9607,6 +9572,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1327",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "weaver",
+    "type": "sibling_of",
+    "ch": 1327,
+    "basis": "cited",
+    "loc": "Chapter 1327"
    }
   ]
  },
@@ -9697,8 +9669,7 @@
     "ch": 532,
     "loc": "Chapter 532"
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "moonveil",
@@ -9774,14 +9745,6 @@
   ],
   "links": [
    {
-    "to": "song-clan",
-    "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1856",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "silent-stalker",
     "type": "sibling_of",
     "ch": 2260,
@@ -9834,6 +9797,13 @@
     "loc": "First appearance in chapter 1856",
     "note": "Adopted sister",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "member_of",
+    "ch": 1856,
+    "basis": "cited",
+    "loc": "Chapter 1856"
    }
   ]
  },
@@ -10138,7 +10108,6 @@
     "loc": "Chapter 2552"
    }
   ],
-  "noLinks": true,
   "featured": true
  },
  {
@@ -10382,7 +10351,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "Princess of Valor: sharp in mind, tongue and touch, and raised to be a weapon.",
+    "b": "The heiress of a great clan, sharp in mind, tongue and touch, and raised to be a weapon.",
     "ch": 545,
     "loc": "Chapter 545"
    },
@@ -10545,10 +10514,9 @@
    {
     "to": "song-clan",
     "type": "member_of",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1143",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1143,
+    "basis": "cited",
+    "loc": "Chapter 1143"
    }
   ]
  },
@@ -10654,20 +10622,18 @@
     "loc": "Chapter 1012"
    },
    {
-    "to": "naeves-daughter",
-    "type": "parent_of",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2271",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "nightwalkers",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 756",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 831,
+    "basis": "cited",
+    "loc": "Chapter 831"
+   },
+   {
+    "to": "naeves-daughter",
+    "type": "parent_of",
+    "ch": 2271,
+    "basis": "cited",
+    "loc": "Chapter 2271"
    }
   ]
  },
@@ -11075,7 +11041,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "The last daughter of the Immortal Flame clan. She speaks little, fights better than anyone her age and has already received a True Name.",
+    "b": "The last daughter of a famous clan. She speaks little, fights better than anyone her age and has already received a True Name.",
     "ch": 24,
     "until": 350,
     "loc": "Chapter 24"
@@ -11264,8 +11230,8 @@
    {
     "type": "associated_with",
     "to": "sun-god",
-    "ch": 353,
-    "loc": "Chapter 353",
+    "ch": 372,
+    "loc": "Chapter 372",
     "note": "Carries the lineage of Sun God."
    },
    {
@@ -11502,9 +11468,9 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "sable",
+    "to": "smile-of-heaven",
     "type": "parent_of",
-    "ch": 3258,
+    "ch": 350,
     "basis": "arc_end",
     "loc": "First appearance in chapter 210",
     "review": "The source gives this value without a chapter reference."
@@ -11622,14 +11588,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "weaver",
-    "type": "sibling_of",
-    "ch": 350,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 105",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "hope",
     "type": "sibling_of",
     "ch": 600,
@@ -11668,6 +11626,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 105",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "weaver",
+    "type": "sibling_of",
+    "ch": 377,
+    "basis": "cited",
+    "loc": "Chapter 377"
    }
   ]
  },
@@ -11741,65 +11706,6 @@
   ]
  },
  {
-  "id": "nightmare",
-  "kind": "character",
-  "ch": 633,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 633",
-  "names": [
-   {
-    "name": "Nightmare",
-    "type": "primary",
-    "allow": [
-     "Nightmare"
-    ]
-   },
-   {
-    "name": "Lord Nightmare",
-    "type": "alias",
-    "ch": 2829,
-    "basis": "cited",
-    "loc": "Chapter 2829"
-   }
-  ],
-  "states": {
-   "gender": [
-    {
-     "v": "Male",
-     "ch": 633,
-     "basis": "cited",
-     "loc": "Chapter 633"
-    }
-   ],
-   "species": [
-    {
-     "v": "Dependent Shadow",
-     "ch": 750,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 633",
-     "review": "The source gives this value without a chapter reference."
-    },
-    {
-     "v": "True Shadow Creature",
-     "ch": 3152,
-     "basis": "cited",
-     "loc": "Chapter 3152"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Enters the story in chapter 633. Nightmare is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 633"
-   }
-  ],
-  "links": []
- },
- {
   "id": "nightwalker",
   "kind": "character",
   "ch": 533,
@@ -11865,14 +11771,6 @@
     "loc": "Chapter 3157"
    },
    {
-    "to": "house-of-night",
-    "type": "founded",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 454",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "naeve",
     "type": "parent_of",
     "ch": 2654,
@@ -11902,6 +11800,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 756",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "house-of-night",
+    "type": "founded",
+    "ch": 533,
+    "basis": "cited",
+    "loc": "Chapter 533"
    }
   ]
  },
@@ -12053,8 +11958,8 @@
    {
     "type": "owns",
     "to": "chain-breaker",
-    "ch": 649,
-    "loc": "Chapter 649"
+    "ch": 1163,
+    "loc": "Chapter 1163"
    },
    {
     "type": "friend_of",
@@ -12136,7 +12041,22 @@
     "loc": "Chapter 877"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "to": "obel-scale",
+    "type": "created",
+    "ch": 877,
+    "basis": "cited",
+    "loc": "Chapter 877"
+   },
+   {
+    "to": "lo49",
+    "type": "inhabits",
+    "ch": 877,
+    "basis": "cited",
+    "loc": "Chapter 877"
+   }
+  ]
  },
  {
   "id": "omer",
@@ -12326,35 +12246,27 @@
     "loc": "Chapter 2"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "to": "shadow-god",
+    "type": "serves",
+    "ch": 14,
+    "basis": "cited",
+    "loc": "Chapter 14"
+   }
+  ]
  },
  {
   "id": "orphne",
   "kind": "character",
   "ch": 2410,
   "basis": "cited",
-  "src": "fandom",
+  "src": "umbra",
   "loc": "Chapter 2410",
   "names": [
    {
     "name": "Orphne",
     "type": "primary"
-   },
-   {
-    "name": "Mysterious Archer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Slayer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -12363,99 +12275,8 @@
      "v": "Female",
      "ch": 2410,
      "basis": "cited",
-     "loc": "Chapter 2410"
-    }
-   ],
-   "species": [
-    {
-     "v": "Shadow being",
-     "ch": 2720,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 2410",
-     "review": "The source gives this value without a chapter reference."
-    }
-   ],
-   "rank": [
-    {
-     "v": "Supreme",
-     "ch": 2410,
-     "basis": "cited",
-     "loc": "Chapter 2410"
-    }
-   ],
-   "class": [
-    {
-     "v": "Beast",
-     "ch": 2410,
-     "basis": "cited",
-     "loc": "Chapter 2410"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "A huntress in deerskin who can take the shape of beasts. She is one of the Nine.",
-    "src": "umbra",
-    "ch": 2410,
-    "basis": "cited",
-    "loc": "Chapter 2410"
-   }
-  ],
-  "links": [
-   {
-    "to": "sunny",
-    "type": "opposed_to",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   }
-  ]
- },
- {
-  "id": "orphne-2",
-  "kind": "character",
-  "ch": 2410,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 2410",
-  "names": [
-   {
-    "name": "Orphne",
-    "type": "primary"
-   },
-   {
-    "name": "Orphne of the Nine",
-    "type": "alias",
-    "ch": 2410,
-    "basis": "cited",
-    "loc": "Chapter 2410"
-   },
-   {
-    "name": "Mysterious Archer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Slayer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   }
-  ],
-  "states": {
-   "gender": [
-    {
-     "v": "Female",
-     "ch": 2410,
-     "basis": "cited",
-     "loc": "Chapter 2410"
+     "loc": "Chapter 2410",
+     "src": "fandom"
     }
    ],
    "species": [
@@ -12463,7 +12284,8 @@
      "v": "Human",
      "ch": 2410,
      "basis": "cited",
-     "loc": "Chapter 2410"
+     "loc": "Chapter 2410",
+     "src": "fandom"
     }
    ],
    "rank": [
@@ -12471,110 +12293,25 @@
      "v": "Transcendent",
      "ch": 2410,
      "basis": "cited",
-     "loc": "Chapter 2410"
+     "loc": "Chapter 2410",
+     "src": "fandom"
     }
    ]
   },
   "facts": [
    {
     "s": "overview",
-    "b": "Enters the story in chapter 2410. Orphne is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "b": "A huntress in deerskin who can take the shape of beasts. She is one of the Nine.",
+    "ch": 2410,
     "loc": "Chapter 2410"
    }
   ],
   "links": [
    {
-    "to": "weaver",
-    "type": "opposed_to",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   }
-  ]
- },
- {
-  "id": "orphne-3",
-  "kind": "character",
-  "ch": 2410,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 2410",
-  "names": [
-   {
-    "name": "Orphne",
-    "type": "primary"
-   },
-   {
-    "name": "—",
-    "type": "alias",
-    "ch": 2980,
-    "basis": "cited",
-    "loc": "Chapter 2980"
-   },
-   {
-    "name": "Mysterious Archer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Slayer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Shadow Slayer",
-    "type": "alias",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
-   }
-  ],
-  "states": {
-   "gender": [
-    {
-     "v": "Female",
-     "ch": 2410,
-     "basis": "cited",
-     "loc": "Chapter 2410"
-    }
-   ],
-   "species": [
-    {
-     "v": "Shadow being",
-     "ch": 2720,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 2410",
-     "review": "The source gives this value without a chapter reference."
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Enters the story in chapter 2410. Orphne is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
+    "type": "associated_with",
+    "to": "shadow-slayer",
+    "ch": 2410,
     "loc": "Chapter 2410"
-   }
-  ],
-  "links": [
-   {
-    "to": "sunny",
-    "type": "opposed_to",
-    "ch": 2720,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2410",
-    "review": "The source gives this value without a chapter reference."
    }
   ]
  },
@@ -12871,14 +12608,6 @@
   ],
   "links": [
    {
-    "to": "valor-clan",
-    "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 563",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "mordret",
     "type": "opposed_to",
     "ch": 600,
@@ -12917,6 +12646,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 563",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "valor-clan",
+    "type": "member_of",
+    "ch": 563,
+    "basis": "cited",
+    "loc": "Chapter 563"
    }
   ]
  },
@@ -13117,10 +12853,9 @@
    {
     "to": "sunnys-cohort",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 822,
+    "basis": "cited",
+    "loc": "Chapter 822"
    }
   ]
  },
@@ -13285,8 +13020,8 @@
    {
     "type": "participated_in",
     "to": "domain-war",
-    "ch": 1832,
-    "loc": "Chapter 1832"
+    "ch": 1844,
+    "loc": "Chapter 1844"
    },
    {
     "to": "bag-of-withholding",
@@ -13464,119 +13199,21 @@
   ],
   "links": [
    {
-    "to": "first-irregular-company",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 816",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "government",
     "type": "member_of",
     "ch": 1060,
     "basis": "arc_end",
     "loc": "First appearance in chapter 815",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "first-irregular-company",
+    "type": "member_of",
+    "ch": 816,
+    "basis": "cited",
+    "loc": "Chapter 816"
    }
   ]
- },
- {
-  "id": "ravenous-fiend",
-  "kind": "character",
-  "ch": 1079,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 1079",
-  "names": [
-   {
-    "name": "Ravenous Fiend",
-    "type": "primary"
-   },
-   {
-    "name": "Shadow Fiend",
-    "type": "alias",
-    "ch": 1592,
-    "basis": "cited",
-    "loc": "Chapter 1592"
-   },
-   {
-    "name": "Fiend",
-    "type": "alias",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1079",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Imp",
-    "type": "alias",
-    "ch": 1158,
-    "basis": "cited",
-    "loc": "Chapter 1158"
-   },
-   {
-    "name": "Wretch Waif",
-    "type": "alias",
-    "ch": 1080,
-    "basis": "cited",
-    "loc": "Chapter 1080"
-   },
-   {
-    "name": "Ugly Idiot",
-    "type": "alias",
-    "ch": 1315,
-    "basis": "cited",
-    "loc": "Chapter 1315"
-   }
-  ],
-  "states": {
-   "gender": [
-    {
-     "v": "Male",
-     "ch": 1079,
-     "basis": "cited",
-     "loc": "Chapter 1079"
-    }
-   ],
-   "species": [
-    {
-     "v": "Nightmare Creature",
-     "ch": 1079,
-     "basis": "cited",
-     "loc": "Chapter 1079"
-    },
-    {
-     "v": "Echo",
-     "ch": 1079,
-     "basis": "cited",
-     "loc": "Chapter 1079"
-    },
-    {
-     "v": "Dependent Shadow",
-     "ch": 1079,
-     "basis": "cited",
-     "loc": "Chapter 1079",
-     "until": 3152
-    },
-    {
-     "v": "True Shadow Creature",
-     "ch": 3152,
-     "basis": "cited",
-     "loc": "Chapter 3152"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Enters the story in chapter 1079. Ravenous Fiend is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 1079"
-   }
-  ],
-  "links": []
  },
  {
   "id": "ray",
@@ -13804,14 +13441,6 @@
   ],
   "links": [
    {
-    "to": "song-clan",
-    "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1856",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "shadow-clan",
     "type": "member_of",
     "ch": 2741,
@@ -13871,6 +13500,13 @@
     "loc": "First appearance in chapter 1856",
     "note": "Adopted sister",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "member_of",
+    "ch": 1856,
+    "basis": "cited",
+    "loc": "Chapter 1856"
    }
   ]
  },
@@ -13947,14 +13583,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "to": "weaver",
-    "type": "sibling_of",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1327",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "ariel",
     "type": "sibling_of",
     "ch": 1590,
@@ -13993,6 +13621,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1327",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "weaver",
+    "type": "sibling_of",
+    "ch": 1327,
+    "basis": "cited",
+    "loc": "Chapter 1327"
    }
   ]
  },
@@ -14176,14 +13811,6 @@
     "loc": "First appearance in chapter 1606"
    },
    {
-    "to": "white-feather-clan",
-    "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 381",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "tyris",
     "type": "romance_with",
     "ch": 600,
@@ -14198,6 +13825,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 381",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "white-feather-clan",
+    "type": "member_of",
+    "ch": 381,
+    "basis": "cited",
+    "loc": "Chapter 381"
    }
   ]
  },
@@ -14281,67 +13915,6 @@
     "review": "The source gives this value without a chapter reference."
    }
   ]
- },
- {
-  "id": "sable",
-  "kind": "character",
-  "ch": 3230,
-  "basis": "cited",
-  "src": "umbra",
-  "loc": "Chapter 3230",
-  "names": [
-   {
-    "name": "Sable",
-    "type": "primary"
-   }
-  ],
-  "states": {
-   "gender": [
-    {
-     "v": "Female",
-     "ch": 3230,
-     "basis": "cited",
-     "loc": "Chapter 3230",
-     "src": "fandom"
-    }
-   ],
-   "rank": [
-    {
-     "v": "Transcendent",
-     "ch": 3230,
-     "basis": "cited",
-     "loc": "Chapter 3230",
-     "src": "fandom"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "A woman met inside the Fifth Nightmare. Those who know another name for her understand why it matters.",
-    "ch": 3230,
-    "loc": "Chapter 3230"
-   }
-  ],
-  "links": [
-   {
-    "to": "immortal-flame-clan",
-    "type": "member_of",
-    "ch": 3258,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 27",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "nephis",
-    "type": "parent_of",
-    "ch": 3258,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 24",
-    "review": "The source gives this value without a chapter reference."
-   }
-  ],
-  "noLinks": true
  },
  {
   "id": "sagramore",
@@ -14480,10 +14053,9 @@
    {
     "to": "sorrow-clan",
     "type": "leads",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1677",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1844,
+    "basis": "cited",
+    "loc": "Chapter 1844"
    }
   ]
  },
@@ -14573,10 +14145,9 @@
    {
     "to": "sunnys-cohort",
     "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 822,
+    "basis": "cited",
+    "loc": "Chapter 822"
    }
   ]
  },
@@ -14721,7 +14292,15 @@
     "loc": "Chapter 3"
    }
   ],
-  "links": []
+  "links": [
+   {
+    "to": "sunnys-first-nightmare",
+    "type": "participated_in",
+    "ch": 3,
+    "basis": "cited",
+    "loc": "Chapter 3"
+   }
+  ]
  },
  {
   "id": "sean",
@@ -14866,10 +14445,9 @@
    {
     "to": "valor-clan",
     "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1805",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1805,
+    "basis": "cited",
+    "loc": "Chapter 1805"
    }
   ]
  },
@@ -14990,13 +14568,13 @@
   "facts": [
    {
     "s": "overview",
-    "b": "The grey-skinned leader of the castle’s Handmaidens. She is beautiful, quiet and always three thoughts ahead of the room.",
+    "b": "The grey-skinned leader of the women who serve in the castle. She is beautiful, quiet and always three thoughts ahead of the room.",
     "ch": 142,
     "loc": "Chapter 142"
    },
    {
     "s": "biography",
-    "b": "She was never just a survivor. She is an adopted daughter of Ki Song, one of the most powerful people alive.",
+    "b": "She was never just a survivor. She is an adopted daughter of the woman who heads one of the Great Clans.",
     "ch": 308,
     "loc": "Chapter 308"
    },
@@ -15016,14 +14594,6 @@
   ],
   "links": [
    {
-    "to": "blood-sisters",
-    "type": "leads",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1779",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "dreamer-army",
     "type": "member_of",
     "ch": 350,
@@ -15037,6 +14607,20 @@
     "ch": 3157,
     "basis": "cited",
     "loc": "Chapter 3157"
+   },
+   {
+    "to": "blood-sisters",
+    "type": "leads",
+    "ch": 1779,
+    "basis": "cited",
+    "loc": "Chapter 1779"
+   },
+   {
+    "to": "gunlaug",
+    "type": "serves",
+    "ch": 142,
+    "basis": "cited",
+    "loc": "Chapter 142"
    }
   ]
  },
@@ -15163,6 +14747,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 658",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "ivory-city",
+    "type": "rules",
+    "ch": 658,
+    "basis": "cited",
+    "loc": "Chapter 658"
    }
   ]
  },
@@ -15251,8 +14842,7 @@
     "ch": 1952,
     "loc": "Chapter 1952"
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "shadow-lord",
@@ -15382,10 +14972,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 516",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1615,
+    "basis": "cited",
+    "loc": "Chapter 1615"
    }
   ]
  },
@@ -15509,10 +15098,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 516",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1608,
+    "basis": "cited",
+    "loc": "Chapter 1608"
    }
   ]
  },
@@ -15584,10 +15172,9 @@
    {
     "to": "fire-keepers",
     "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1607",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1615,
+    "basis": "cited",
+    "loc": "Chapter 1615"
    }
   ]
  },
@@ -15657,14 +15244,6 @@
   ],
   "links": [
    {
-    "to": "song-clan",
-    "type": "member_of",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1102",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "song-eunbin",
     "type": "sibling_of",
     "ch": 1840,
@@ -15717,6 +15296,13 @@
     "loc": "First appearance in chapter 1102",
     "note": "Adopted sister",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "member_of",
+    "ch": 1109,
+    "basis": "cited",
+    "loc": "Chapter 1109"
    }
   ]
  },
@@ -15897,6 +15483,93 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1717",
     "review": "The source gives this value without a chapter reference."
+   }
+  ]
+ },
+ {
+  "id": "smile-of-heaven",
+  "kind": "character",
+  "ch": 25,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 25",
+  "names": [
+   {
+    "name": "Smile of Heaven",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Sable",
+    "ch": 3230,
+    "loc": "Chapter 3230"
+   }
+  ],
+  "states": {
+   "gender": [
+    {
+     "v": "Female",
+     "ch": 25,
+     "basis": "cited",
+     "loc": "Chapter 25",
+     "src": "fandom"
+    }
+   ],
+   "species": [
+    {
+     "v": "Human",
+     "ch": 25,
+     "loc": "Chapter 25"
+    }
+   ],
+   "rank": [
+    {
+     "v": "Transcendent",
+     "ch": 3188,
+     "basis": "cited",
+     "loc": "Chapter 3188",
+     "src": "fandom"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "A famous name of the generation before Sunny’s, spoken with respect at the Academy.",
+    "ch": 25,
+    "loc": "Chapter 25"
+   },
+   {
+    "s": "overview",
+    "b": "Mother of Nephis, daughter of Immortal Flame and wife of Broken Sword.",
+    "ch": 27,
+    "loc": "Chapter 27"
+   },
+   {
+    "s": "biography",
+    "b": "Inside the Fifth Nightmare a woman called Sable crosses the path of her grown daughter.",
+    "ch": 3230,
+    "loc": "Chapter 3230"
+   }
+  ],
+  "links": [
+   {
+    "type": "parent_of",
+    "to": "nephis",
+    "ch": 27,
+    "loc": "Chapter 27"
+   },
+   {
+    "type": "romance_with",
+    "to": "broken-sword",
+    "ch": 27,
+    "loc": "Chapter 27"
+   },
+   {
+    "type": "member_of",
+    "to": "immortal-flame-clan",
+    "ch": 27,
+    "loc": "Chapter 27"
    }
   ]
  },
@@ -16104,6 +15777,20 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 520",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "red-colosseum",
+    "type": "rules",
+    "ch": 623,
+    "basis": "cited",
+    "loc": "Chapter 623"
+   },
+   {
+    "to": "war-god",
+    "type": "serves",
+    "ch": 623,
+    "basis": "cited",
+    "loc": "Chapter 623"
    }
   ]
  },
@@ -16193,14 +15880,6 @@
   ],
   "links": [
    {
-    "to": "song-clan",
-    "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1629",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "silent-stalker",
     "type": "sibling_of",
     "ch": 1840,
@@ -16253,6 +15932,13 @@
     "loc": "First appearance in chapter 1629",
     "note": "Adopted sister",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "song-clan",
+    "type": "member_of",
+    "ch": 1629,
+    "basis": "cited",
+    "loc": "Chapter 1629"
    }
   ]
  },
@@ -16314,14 +16000,6 @@
   ],
   "links": [
    {
-    "to": "ki-song",
-    "type": "parent_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1840",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "song-clan",
     "type": "founded",
     "ch": 1929,
@@ -16335,50 +16013,15 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1929",
     "review": "The source gives this value without a chapter reference."
-   }
-  ]
- },
- {
-  "id": "soul-serpent",
-  "kind": "character",
-  "ch": 359,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 359",
-  "names": [
-   {
-    "name": "Soul Serpent",
-    "type": "primary"
    },
    {
-    "name": "Shadow Serpent",
-    "type": "alias",
-    "ch": 527,
+    "to": "ki-song",
+    "type": "parent_of",
+    "ch": 1929,
     "basis": "cited",
-    "loc": "Chapter 527"
+    "loc": "Chapter 1929"
    }
-  ],
-  "states": {
-   "species": [
-    {
-     "v": "Shadow",
-     "ch": 600,
-     "basis": "arc_end",
-     "loc": "First appearance in chapter 359",
-     "review": "The source gives this value without a chapter reference."
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Enters the story in chapter 359. Soul Serpent is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 359"
-   }
-  ],
-  "links": []
+  ]
  },
  {
   "id": "spirit-of-art",
@@ -16429,6 +16072,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 3257",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "war-empire",
+    "type": "rules",
+    "ch": 3257,
+    "basis": "cited",
+    "loc": "Chapter 3257"
    }
   ]
  },
@@ -16473,6 +16123,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 3258",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "war-empire",
+    "type": "rules",
+    "ch": 3258,
+    "basis": "cited",
+    "loc": "Chapter 3258"
    }
   ]
  },
@@ -16528,6 +16185,13 @@
    {
     "to": "war-empire",
     "type": "member_of",
+    "ch": 3224,
+    "basis": "cited",
+    "loc": "Chapter 3224"
+   },
+   {
+    "to": "war-empire",
+    "type": "serves",
     "ch": 3224,
     "basis": "cited",
     "loc": "Chapter 3224"
@@ -16668,161 +16332,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 172",
     "review": "The source gives this value without a chapter reference."
-   }
-  ]
- },
- {
-  "id": "stone-saint",
-  "kind": "character",
-  "ch": 105,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 105",
-  "names": [
-   {
-    "name": "Stone Saint",
-    "type": "primary"
-   },
-   {
-    "name": "Marble Saint",
-    "type": "alias",
-    "ch": 310,
-    "basis": "cited",
-    "loc": "Chapter 310"
-   },
-   {
-    "name": "Onyx Saint",
-    "type": "alias",
-    "ch": 1000,
-    "basis": "cited",
-    "loc": "Chapter 1000"
-   },
-   {
-    "name": "Jade Saint",
-    "type": "alias",
-    "ch": 2567,
-    "basis": "cited",
-    "loc": "Chapter 2567"
-   },
-   {
-    "name": "Shadow Saint",
-    "type": "alias",
-    "ch": 350,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 105",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Sunny's Girlfriend",
-    "type": "title",
-    "ch": 193,
-    "basis": "cited",
-    "loc": "Chapter 193"
-   },
-   {
-    "name": "Lady Shade",
-    "type": "title",
-    "ch": 621,
-    "basis": "cited",
-    "loc": "Chapter 621"
-   },
-   {
-    "name": "Guardian Angel of Antarctica",
-    "type": "title",
-    "ch": 872,
-    "basis": "cited",
-    "loc": "Chapter 872"
-   },
-   {
-    "name": "Lady Mongrel",
-    "type": "title",
-    "ch": 1001,
-    "basis": "cited",
-    "loc": "Chapter 1001"
-   },
-   {
-    "name": "Creature of Darkness",
-    "type": "title",
-    "ch": 1890,
-    "basis": "cited",
-    "loc": "Chapter 1890"
-   },
-   {
-    "name": "General of Shadow Legion",
-    "type": "title",
-    "ch": 2252,
-    "basis": "cited",
-    "loc": "Chapter 2252"
-   },
-   {
-    "name": "Combat instructor of the Shadow Clan",
-    "type": "title",
-    "ch": 2274,
-    "basis": "cited",
-    "loc": "Chapter 2274"
-   },
-   {
-    "name": "Princess of the Underworld",
-    "type": "title",
-    "ch": 3116,
-    "basis": "cited",
-    "loc": "Chapter 3116"
-   }
-  ],
-  "states": {
-   "gender": [
-    {
-     "v": "Female",
-     "ch": 105,
-     "basis": "cited",
-     "loc": "Chapter 105"
-    }
-   ],
-   "species": [
-    {
-     "v": "Nightmare Creature",
-     "ch": 105,
-     "basis": "cited",
-     "loc": "Chapter 105"
-    },
-    {
-     "v": "Echo",
-     "ch": 105,
-     "basis": "cited",
-     "loc": "Chapter 105",
-     "until": 106
-    },
-    {
-     "v": "Dependent Shadow",
-     "ch": 106,
-     "basis": "cited",
-     "loc": "Chapter 106",
-     "until": 3152
-    },
-    {
-     "v": "True Shadow Creature",
-     "ch": 3152,
-     "basis": "cited",
-     "loc": "Chapter 3152"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "Enters the story in chapter 105. Stone Saint is recorded here without a description.",
-    "src": "umbra",
-    "basis": "cited",
-    "loc": "Chapter 105"
-   }
-  ],
-  "links": [
-   {
-    "to": "forsaken-knight",
-    "type": "killed",
-    "ch": 272,
-    "basis": "cited",
-    "loc": "Chapter 272"
    }
   ]
  },
@@ -17460,8 +16969,8 @@
     "s": "biography",
     "b": "Now independent and wealthy, he hunts coins and secrets under two skies, finds his lost sister and prepares for a Second Nightmare.",
     "t": "The Chained Isles",
-    "ch": 600,
-    "loc": "Chapter 600"
+    "ch": 601,
+    "loc": "Chapter 601"
    },
    {
     "s": "biography",
@@ -17500,13 +17009,13 @@
    },
    {
     "s": "overview",
-    "b": "The Sovereign of Death: officially dead, ruler of a legion of shadows and of a kingdom he keeps in secret.",
+    "b": "A Supreme who is officially dead, ruler of a legion of shadows and of a kingdom he keeps in secret.",
     "ch": 2252,
     "loc": "Chapter 2252"
    },
    {
     "s": "biography",
-    "b": "He travels after the remaining pieces of Weaver’s lineage, through a daemon’s game, an imagined city and the Eternal City.",
+    "b": "He travels after the remaining pieces of Weaver’s lineage, through a daemon’s game, an imagined city and a city of the undying.",
     "t": "Weaver’s heir",
     "ch": 2573,
     "loc": "Chapter 2573"
@@ -17763,7 +17272,7 @@
     "loc": "Chapter 260"
    },
    {
-    "to": "daeron-of-the-twilight-sea-2",
+    "to": "daeron",
     "type": "killed",
     "ch": 1279,
     "basis": "cited",
@@ -18425,32 +17934,11 @@
     "until": 66
    },
    {
-    "to": "stone-saint-echo",
-    "type": "owns",
-    "ch": 103,
-    "basis": "cited",
-    "loc": "Chapter 103"
-   },
-   {
     "to": "shadow-blade-kurt-echo",
     "type": "owns",
     "ch": 508,
     "basis": "cited",
     "loc": "Chapter 508"
-   },
-   {
-    "to": "ravenous-fiend-echo",
-    "type": "owns",
-    "ch": 1046,
-    "basis": "cited",
-    "loc": "Chapter 1046"
-   },
-   {
-    "to": "stone-saint-shadow",
-    "type": "owns",
-    "ch": 106,
-    "basis": "cited",
-    "loc": "Chapter 106"
    },
    {
     "to": "marble-saint-shadow",
@@ -18472,34 +17960,6 @@
     "ch": 2550,
     "basis": "cited",
     "loc": "Chapter 2550"
-   },
-   {
-    "to": "soul-serpent-shadow",
-    "type": "owns",
-    "ch": 358,
-    "basis": "cited",
-    "loc": "Chapter 358"
-   },
-   {
-    "to": "nightmare-shadow",
-    "type": "owns",
-    "ch": 644,
-    "basis": "cited",
-    "loc": "Chapter 644"
-   },
-   {
-    "to": "ravenous-fiend-shadow",
-    "type": "owns",
-    "ch": 1079,
-    "basis": "cited",
-    "loc": "Chapter 1079"
-   },
-   {
-    "to": "marvelous-mimic-shadow",
-    "type": "owns",
-    "ch": 1592,
-    "basis": "cited",
-    "loc": "Chapter 1592"
    },
    {
     "to": "vile-shadow",
@@ -18793,14 +18253,6 @@
   ],
   "links": [
    {
-    "to": "sorrow-clan",
-    "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1677",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "ray",
     "type": "allied_with",
     "ch": 1840,
@@ -18823,6 +18275,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1677",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "sorrow-clan",
+    "type": "member_of",
+    "ch": 1677,
+    "basis": "cited",
+    "loc": "Chapter 1677"
    }
   ]
  },
@@ -19025,10 +18484,9 @@
    {
     "to": "white-feather-clan",
     "type": "member_of",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1605",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1605,
+    "basis": "cited",
+    "loc": "Chapter 1605"
    }
   ]
  },
@@ -19113,6 +18571,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 141",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "gunlaug",
+    "type": "serves",
+    "ch": 142,
+    "basis": "cited",
+    "loc": "Chapter 142"
    }
   ]
  },
@@ -19189,6 +18654,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "dreamscape",
+    "type": "created",
+    "ch": 546,
+    "basis": "cited",
+    "loc": "Chapter 546"
    }
   ]
  },
@@ -19388,18 +18860,16 @@
    {
     "to": "aether",
     "type": "parent_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1910",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1985,
+    "basis": "cited",
+    "loc": "Chapter 1985"
    },
    {
     "to": "house-of-night",
     "type": "member_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1985",
-    "review": "The source gives this value without a chapter reference."
+    "ch": 1985,
+    "basis": "cited",
+    "loc": "Chapter 1985"
    }
   ]
  },
@@ -19612,8 +19082,7 @@
     "loc": "First appearance in chapter 381",
     "review": "The source gives this value without a chapter reference."
    }
-  ],
-  "noLinks": true
+  ]
  },
  {
   "id": "verne",
@@ -19689,6 +19158,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 876",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "lo49",
+    "type": "rules",
+    "ch": 876,
+    "basis": "cited",
+    "loc": "Chapter 876"
    }
   ]
  },
@@ -19842,6 +19318,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 666",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "temple-of-the-chalice",
+    "type": "inhabits",
+    "ch": 666,
+    "basis": "cited",
+    "loc": "Chapter 666"
    }
   ]
  },
@@ -19910,27 +19393,11 @@
   ],
   "links": [
    {
-    "to": "anvil",
-    "type": "parent_of",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1586",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "madoc",
     "type": "parent_of",
     "ch": 2260,
     "basis": "arc_end",
     "loc": "First appearance in chapter 804",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "valor-clan",
-    "type": "founded",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 244",
     "review": "The source gives this value without a chapter reference."
    },
    {
@@ -19972,6 +19439,20 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1930",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "anvil",
+    "type": "parent_of",
+    "ch": 2164,
+    "basis": "cited",
+    "loc": "Chapter 2164"
+   },
+   {
+    "to": "valor-clan",
+    "type": "founded",
+    "ch": 2145,
+    "basis": "cited",
+    "loc": "Chapter 2145"
    }
   ]
  },
@@ -20110,7 +19591,7 @@
    {
     "s": "biography",
     "b": "When the daemons rose against the gods, Weaver refused to join them. Hunted by both sides, Weaver gave mortals the Nightmare Spell.",
-    "t": "The Doom War",
+    "t": "The war against the gods",
     "ch": 1296,
     "loc": "Chapter 1296"
    },
@@ -20141,7 +19622,6 @@
     "loc": "Chapter 1320"
    }
   ],
-  "noLinks": true,
   "featured": true
  },
  {
@@ -20211,14 +19691,6 @@
   ],
   "links": [
    {
-    "to": "valor-clan",
-    "type": "member_of",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 565",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "mordret",
     "type": "opposed_to",
     "ch": 600,
@@ -20257,6 +19729,13 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 565",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "valor-clan",
+    "type": "member_of",
+    "ch": 563,
+    "basis": "cited",
+    "loc": "Chapter 563"
    }
   ]
  },
@@ -20488,20 +19967,19 @@
   ],
   "links": [
    {
-    "to": "first-irregular-company",
-    "type": "member_of",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 816",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "to": "government",
     "type": "member_of",
     "ch": 1060,
     "basis": "arc_end",
     "loc": "First appearance in chapter 815",
     "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "first-irregular-company",
+    "type": "member_of",
+    "ch": 816,
+    "basis": "cited",
+    "loc": "Chapter 816"
    }
   ]
  },

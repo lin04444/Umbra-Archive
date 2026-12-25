@@ -1,0 +1,359 @@
+// Power system and abilities. Statements the wiki attributes to the prologue are dated chapter 1.
+@ concept nightmare-spell 1 "Nightmare Spell" page="Nightmare Spell" featured
+~ alias 1 The Spell
+= system 1 The Spell
+= order 1 1
+overview 1 A phenomenon that appeared without warning and began to choose young people. Those it infects fall asleep and wake up inside a trial. Those who fail do not wake up as themselves.
+mechanic 1 The trial | The infected are called Aspirants. Whoever survives the First Nightmare receives an Aspect and a tie to the Dream Realm. Whoever dies in it becomes a doorway for a monster.
+mechanic 15 Appraisal | After each Nightmare the Spell weighs what a person did and rewards them accordingly. Feats that should have been impossible count for most.
+mechanic 15 Inside the Spell | Seen from within, the Spell is a black void with countless stars joined by silver threads. Nobody can say whether it is alive.
+history 1296 A gift | The Spell was made by a daemon and carried to mortals by priests who believed they were saving them.
+> associated_with dream-realm 1
+
+@ concept dream-realm 1 "Dream Realm" page="Dream Realm" featured
+= system 1 Cosmology
+= order 1 1
+overview 1 The vast, ruined world to which the Spell sends its chosen. Nightmare Creatures live in it, and people can leave only through special portals.
+mechanic 23 It is mostly unexplored and seems dead. Its ruins show that several civilisations once lived there.
+mechanic 178 It is much larger than Earth, and its regions do not always share the same sky.
+
+@ concept waking-world 1 "Waking World"
+= system 1 Cosmology
+= order 1 2
+overview 1 The real world: a damaged planet of walled megacities, where Gates to the Dream Realm can open at any moment.
+
+@ concept nightmares 1 "Nightmares"
+~ alias 458 Seeds of Nightmare
+= system 1 The Spell
+= order 1 2
+overview 1 Trials of the Spell. Each is a piece of the past in which challengers take the place of someone who once lived there.
+mechanic 458 Seeds | A Nightmare grows from a Seed in the Dream Realm. If nobody conquers it in time, it blossoms and tears open a Gate into the waking world.
+mechanic 458 The First Nightmare gives a person an Aspect. The Second leads to the rank of Master and the Third to that of Saint, and each is challenged by choice.
+mechanic 459 Finding a Seed before it blooms is safer than fighting through an open Gate, but the Dream Realm is too large to search completely.
+
+@ concept nightmare-gates 1 "Nightmare Gates" page="Nightmare Gate"
+= system 1 The Spell
+= order 1 3
+overview 1 Rifts through which the horrors of the Dream Realm invade the waking world.
+mechanic 484 Warning signs | Governments can detect a Gate before it opens, sometimes by minutes and sometimes by days, and can estimate its Category.
+mechanic 509 The scale used for these predictions is named after the scientist who created it.
+> associated_with obel-scale 509
+
+@ concept gateways 1 "Gateways" page="Gateway"
+= system 1 The Spell
+= order 1 4
+overview 1 Portals that let people leave the Dream Realm. A Gateway is also the anchor to which an Awakened returns the next time they fall asleep.
+mechanic 23 A Gateway usually stands in or near the most prominent landmark of its region, and is rarely unguarded.
+
+@ concept citadels 1 "Citadels" page="Citadel"
+= system 1 Domains
+= order 1 1
+overview 1 Human fortresses in the Dream Realm, built around conquered Gateways.
+mechanic 398 Some hold a few dozen Awakened. The largest are cities, visited by hundreds of thousands of people.
+mechanic 1074 A Saint can bind a Citadel to themselves. When that Saint serves a Sovereign, the Sovereign’s Domain grows with it.
+mechanic 2301 Each Citadel has qualities of its own that a sufficiently strong owner can use.
+
+@ concept aspects 1 "Aspects" page="Aspect"
+= system 1 Aspects
+= order 1 1
+overview 1 A person’s own form of magic, grown from their nature and their choices. It grants extraordinary abilities and always comes with a Flaw.
+mechanic 16 Aspects are ranked on the same ladder as people and items. Divine is the highest rank, and almost nobody has ever seen one.
+mechanic 390 Not every Aspect is made for war. Utility Aspects may be useless in a fight and still make their bearers indispensable.
+mechanic 1073 An Aspect does more than grant Abilities: it also opens the Soul Sea, controls essence and, much later, allows a Domain.
+mechanic 1582 An Aspect belongs to its bearer. The Spell awakens it but does not own it.
+
+@ concept aspect-abilities 16 "Aspect Abilities"
+= system 16 Aspects
+= order 16 2
+overview 16 The powers an Aspect grants. One opens with each rank, starting with the Dormant Ability.
+mechanic 354 Reaching the rank of Awakened unlocks a second Ability, which often changes how the first one can be used.
+mechanic 744 Masters receive an Ascended Ability.
+mechanic 1583 Saints receive a Transformation: another shape in which their Aspect can show its full extent.
+mechanic 2265 The Ability of a Supreme is tied to their Domain.
+
+@ concept innate-abilities 15 "Innate Abilities"
+= system 15 Aspects
+= order 15 3
+overview 15 A rare extra property that is part of the Aspect itself. It is not learned, and it may be a burden.
+
+@ concept flaws 1 "Flaws" page="Flaw"
+= system 1 Flaws
+= order 1 1
+overview 1 The curse that comes with every Aspect. It can be an inconvenience, a lasting pain or a death sentence, so sensible people keep theirs secret.
+mechanic 778 Reversing a Flaw does not lift it. It turns into another curse, usually a worse one.
+mechanic 2032 A Flaw is never random. It touches something fundamental about the person who bears it.
+
+@ concept attributes 1 "Attributes"
+= system 1 Attributes
+= order 1 1
+overview 1 Innate qualities that the Spell lists in a person’s runes. Some are talents, some are marks of ancestry and a few are closer to a prophecy.
+
+@ concept true-names 1 "True Names"
+= system 1 Attributes
+= order 1 2
+overview 1 A name the Spell gives to very few people for remarkable deeds. It is a great honour, and those who have one are watched closely.
+mechanic 1318 Bearers of a True Name are tied more closely to the mystical side of the world, for better and for worse.
+mechanic 2296 In sorcery everything has a True Name. Most people cannot remember one even after hearing it.
+
+@ concept ranks 1 "Ranks" featured
+~ alias 1 Seven Ranks
+= system 1 Ranks
+= order 1 1
+overview 1 Everything touched by the Spell has a rank: Dormant, Awakened, Ascended, Transcendent, Supreme, Sacred and Divine. Each step changes what a being is.
+mechanic 23 People climb toward divinity. Creatures of the Dream Realm descend toward profanity on a ladder of their own: Dormant, Awakened, Fallen, Corrupted, Great, Cursed and Unholy.
+mechanic 23 Titles | A person who survives the First Nightmare is a Sleeper. After the first journey home they are Awakened, after a second trial a Master, and after a third a Saint.
+mechanic 504 Beyond Saints | Officially nobody has gone further than Saint. Those who know better speak of Sovereigns, humans who have reached the Supreme rank.
+
+@ concept classes 1 "Classes" page="Nightmare Creatures"
+~ alias 1 Nightmare Creatures
+= system 1 Classes
+= order 1 1
+overview 1 Nightmare Creatures are measured twice: by rank, and by the number of their soul cores. From one core to seven they are Beast, Monster, Demon, Devil, Tyrant, Terror and Titan.
+mechanic 332 Humans have a single core and therefore no class. A creature with several cores is stronger, and often cleverer, than its rank suggests.
+mechanic 610 Their minds are not simply mad. They are bent into something that people cannot follow.
+mechanic 385 In the Dream Realm they fight and eat each other as readily as they hunt humans.
+
+@ concept soul-cores 1 "Soul Cores" page="Soul Core"
+= system 1 Soul Cores
+= order 1 1
+overview 1 The centre of a being’s spirit, where soul essence gathers. In humans it sits near the heart.
+mechanic 16 Inside the Soul Sea a core looks like a star, and it should shine.
+mechanic 34 Awakened grow by absorbing soul shards taken from slain Nightmare Creatures. There are exceptions.
+mechanic 912 Older people have trouble forming a stable core. That may be why the Spell now chooses teenagers.
+
+@ concept soul-essence 16 "Soul Essence"
+= system 16 Soul Cores
+= order 16 2
+overview 16 The energy that fills an Awakened body and feeds every Aspect, Memory and Echo.
+mechanic 912 It runs out in battle and recovers with rest, so long fights between Awakened are as much about saving essence as about skill.
+
+@ concept soul-sea 16 "Soul Sea" page="Soul Sea"
+= system 16 Soul Cores
+= order 16 3
+overview 16 The inner space of an Awakened, a still sea beneath a shining core. Memories and Echoes rest there until they are called.
+mechanic 591 Its owner can look inside while still aware of the world around them, as if remembering a landscape.
+
+@ concept memories 1 "Memories" page="Memory"
+= system 1 Memories & Echoes
+= order 1 1
+overview 1 Enchanted items made of essence. The Spell awards them for kills and trials. They are stored in the soul and appear when called.
+mechanic 1 Memories have ranks like creatures and tiers from one to seven, which follow the class of whatever they came from.
+mechanic 2895 A Memory is a woven object. The threads inside it let it dissolve into essence, return as matter and repair itself while it is away.
+
+@ concept echoes 1 "Echoes" page="Echo"
+= system 1 Memories & Echoes
+= order 1 2
+overview 1 Rare, obedient copies of slain Nightmare Creatures. They can fight and carry, but they have no soul.
+mechanic 107 An Echo never changes. It stays exactly what its original was at the moment of death.
+mechanic 508 The Spell can also leave an Echo of a human being.
+
+@ concept shadows 106 "Shadows"
+= system 106 Memories & Echoes
+= order 106 3
+overview 106 What Sunny’s Aspect can make of an Echo: a being of shadow that serves him, thinks and can grow stronger.
+
+@ concept shard-memories 314 "Shard Memories"
+= system 314 Memories & Echoes
+= order 314 4
+overview 314 Seven relics of the Forgotten Shore. Together they yield the oath keys that open the way into the Crimson Spire.
+
+@ concept aspect-legacies 218 "Aspect Legacies"
+= system 218 Aspect Legacies
+= order 218 1
+overview 218 An inheritance tied to certain Aspects. It has to be earned through mastery and pays out one relic at a time.
+mechanic 1525 Not every legacy grants objects. Some of them give knowledge.
+
+@ concept awakened-people 1 "Awakened" page="Awakened"
+= system 1 Ranks
+= order 1 2
+overview 1 People who passed their First Nightmare and returned from the Dream Realm. They are humanity’s defence against the Gates.
+mechanic 1 In strict use the word means the second rank. In daily life it covers everyone who carries the Spell.
+
+@ concept sovereigns 504 "Sovereigns" page="Sovereigns"
+= system 504 Domains
+= order 504 2
+overview 504 Humans of the Supreme rank. The three who reached it rule the strongest clans in secret, and the public is not told that they exist.
+mechanic 1073 Within a Domain its Sovereign is close to invincible.
+history 2556 A new generation takes the place of the first three.
+
+@ concept domains 1073 "Domains" page="Domain"
+= system 1073 Domains
+= order 1073 3
+overview 1073 The reach of a Supreme’s authority. Inside it the Sovereign’s Aspect sets the rules.
+mechanic 1075 A human Domain grows through Citadels, territory and the people who follow it.
+mechanic 2251 Two Sovereigns break this pattern. One keeps a Domain in the hearts of people, the other in his own soul.
+mechanic 2126 The step to Supremacy itself depends on understanding one’s own authority.
+
+@ concept dream-gates 1586 "Dream Gates" page="Dream Gate"
+= system 1586 Domains
+= order 1586 4
+overview 1586 A Sovereign can open a gate straight into their own Domain. It lets living people cross without falling asleep.
+
+@ concept corruption 1262 "Corruption" page="Corruption"
+~ alias 1289 Defilement
+= system 1262 Cosmology
+= order 1262 3
+overview 1262 The force that turns living beings into Nightmare Creatures by bending mind, soul and body.
+mechanic 1568 It comes from the Void beyond the world. Merely knowing about the Void can be enough to be changed by it.
+mechanic 2834 “Corruption” is a human word for it. Those who stand on the other side do not agree with it.
+
+@ concept strings-of-fate 430 "Strings of Fate" page="Strings of Fate"
+= system 430 Cosmology
+= order 430 4
+overview 430 Threads that connect everything that exists, has existed or will exist. Hardly anyone can see them.
+mechanic 1589 They make people part of the world. Someone without fate cannot keep a True Name, and nobody remembers them.
+
+@ concept daemons 372 "Daemons"
+= system 372 Cosmology
+= order 372 5
+overview 372 Seven powerful beings who were neither gods nor mortals and who eventually rebelled against the gods.
+mechanic 1327 Seven names are known: Weaver, Hope, Nether, Ariel, Oblivion, Mirage and Rime.
+
+@ concept gods 372 "Gods"
+= system 372 Cosmology
+= order 372 6
+overview 372 The six gods whom history remembers: Sun, War, Heart, Beast, Storm and Shadow. All of them are dead.
+mechanic 1570 There was a seventh, and the others made sure that nobody would know.
+
+@ concept divine-lineages 85 "Divine Lineages"
+= system 85 Attributes
+= order 85 3
+overview 85 A trace of something divine in the blood or soul of a mortal. Most lineages are inherited, but not all of them are.
+
+@ concept sorcery 613 "Sorcery" page="Sorcery"
+= system 613 Sorcery
+= order 613 1
+overview 613 Arts that change the world without relying on an Aspect. Waking humanity had lost them.
+mechanic 1318 The best-known schools work with True Names, with runes and with threads of essence.
+
+@ concept runic-sorcery 613 "Runic Sorcery" page="Runic Sorcery"
+= system 613 Sorcery
+= order 613 2
+overview 613 Enchantment through inscribed runes, the kind of sorcery most mortals used.
+mechanic 693 In the Kingdom of Hope it was called Hope’s magic.
+> derived_from sorcery-of-names 693
+
+@ concept sorcery-of-names 693 "Sorcery of Names" page="Sorcery of Names"
+= system 693 Sorcery
+= order 693 3
+overview 693 Sorcery that calls on the True Names of things.
+mechanic 1318 The speaker becomes the channel. A Name that is too great will break the one who speaks it.
+mechanic 2296 Talent matters. Most people cannot hold a Name in their mind, no matter how much they practise.
+
+@ concept shaping 1318 "Shaping" page="Shaping"
+= system 1318 Sorcery
+= order 1318 4
+overview 1318 The oldest form of sorcery: True Names are joined into Verses that persuade the world to change.
+> derived_from sorcery-of-names 1318
+
+@ concept weaving 430 "Weaving" page="Weaving"
+= system 430 Sorcery
+= order 430 5
+overview 430 The craft of building enchantments from threads of essence. Sunny discovers it by studying the threads inside his Memories.
+mechanic 1320 It is the art of the Demon of Fate, and even gods had trouble learning it.
+mechanic 1482 Good material can replace some skill. The bones of a Great creature need little help to become a dangerous weapon.
+
+@ concept dreamscape 391 "Dreamscape" page="Dreamscape"
+= system 391 Other
+= order 391 1
+overview 391 A shared illusion in which people duel without dying. It has leagues, stars, sponsors and fan clubs.
+
+@ concept paths-of-ascension 1306 "Paths of Ascension"
+= system 1306 Ranks
+= order 1306 3
+overview 1306 Before the Spell there were other ways to climb the ranks. They were slower and harder, and they asked for no Nightmares.
+mechanic 1825 A girl from the waking world proves that at least one of them still works.
+
+@ concept call-of-the-nightmare 828 "Call of the Nightmare"
+= system 828 The Spell
+= order 828 5
+overview 828 The pull that Awakened feel near a Seed or a Gate that is about to open.
+
+// ── Abilities ──
+@ ability shadow-control 16 "Shadow Control" page="Shadow Control"
+= type 16 Dormant Ability
+= rank 16 Dormant
+overview 16 The first Ability of Sunny’s Aspect: his shadow moves on its own and does as he asks, usually with an attitude.
+capability 18 The shadow can be sent away as a scout, and he sees and hears through it. It cannot touch the material world.
+capability 34 Wrapped around his body or a weapon, it makes that body or weapon stronger.
+capability 701 His sight through it ends at the edge of his range, though he still feels that it exists.
+capability 1548 As an Ascended being he commands shadows across a radius of about twenty kilometres.
+
+@ ability shadow-step 354 "Shadow Step" page="Shadow Step"
+= type 354 Awakened Ability
+= rank 354 Awakened
+overview 354 Sunny’s second Ability: he dives into one shadow and comes out of another.
+capability 358 The distance is limited by his shadow sense, but he can cross to one of his own shadows wherever it is.
+capability 1657 After his Transcendence he can take living beings along.
+
+@ ability shadow-manifestation 744 "Shadow Manifestation" page="Shadow Manifestation"
+= type 744 Ascended Ability
+= rank 744 Ascended
+overview 744 Sunny’s third Ability gives substance to shadows.
+capability 749 He can shape them into chains, blades, hands and walls, using any shadow within reach.
+capability 1255 With practice he can change how a manifested shadow feels: hard as steel, slippery or sticky.
+
+@ ability shadow-incarnation 1583 "Shadow Incarnation" page="Shadow Incarnation (Transformation Ability)"
+= type 1583 Transformation Ability
+= rank 1583 Transcendent
+overview 1583 Sunny’s Transformation turns each of his shadows into a perfect copy of himself, so that one man can be in several places.
+capability 1592 He uses it to live more than one life at the same time.
+capability 1888 An incarnation can give up its human form and become a shadow again without losing control.
+
+@ ability shadow-legion 2251 "Shadow Legion" page="Shadow Legion"
+= type 2251 Domain Ability
+= rank 2251 Supreme
+overview 2251 Sunny carries his Domain within his soul and can open its gates: every shadow he has collected marches out.
+capability 2664 A fallen shade is not lost. It rises again in his soul after some time.
+
+@ ability shadow-bond 15 "Shadow Bond" page="Shadow Bond"
+= type 15 Innate Ability
+= rank 15 Divine
+overview 15 The hidden cost of Sunny’s Aspect. Anyone who speaks his True Name aloud in his presence becomes his master, and he cannot disobey.
+capability 784 The bond joins two souls. Sunny’s powers treat his master as a part of himself.
+history 1589 The bond is broken when his fate, and his True Name with it, are stolen.
+
+@ ability shadow-dance 219 "Shadow Dance" page="Shadow Dance"
+= type 219 Aspect Legacy
+overview 219 A shapeless battle art that Sunny has to complete by himself. It copies an opponent until it understands them well enough to beat them.
+capability 1291 First steps | He learns to mirror one enemy, then any style he meets, then even the movements of monsters.
+capability 1291 The danger | Whoever imitates everyone may forget who they are. His True Name is what brings him back.
+capability 1946 Fourth step | He understands bodies so well that he can take the shape of another being, though not its magical powers.
+origin 219 In a dream he sees a woman dancing with seven shadows. It is a memory of the slave whose place he took in his First Nightmare.
+
+@ ability shadow-sense 105 "Shadow Sense" page="Shadow Sense"
+= type 105 Passive
+overview 105 Sunny feels the shape and movement of the shadows around him, even with his eyes closed.
+
+@ ability blood-weave 85 "Blood Weave"
+= type 85 Attribute
+overview 85 A change in Sunny’s blood caused by a drop of a daemon’s golden ichor. He heals faster, and he does not bleed out easily.
+
+@ ability bone-weave 451 "Bone Weave"
+= type 451 Attribute
+overview 451 The second piece of Weaver’s lineage. It settles in Sunny’s bones and makes them extraordinarily strong.
+
+@ ability soul-flame 353 "Soul Flame" page="Soul Flame"
+= type 353 Dormant Ability
+= rank 353 Dormant
+overview 353 The Dormant Ability of Nephis: a white flame of the soul that heals, strengthens and burns.
+capability 353 It hurts her every time, whether she uses it on herself or on others.
+capability 1617 As a Saint she can heal at a distance.
+capability 2250 As a Sovereign she can heal and strengthen hundreds of thousands of people without being there.
+capability 2574 Her flame can be divided freely between many targets or gathered into one.
+
+@ ability longing 1124 "Longing" page="Longing"
+= type 1124 Ascended Ability
+= rank 1124 Ascended
+overview 1124 The Ascended Ability of Nephis is passive and very rare for its kind.
+capability 1262 It makes her soul immune to Corruption, which even a daemon could not claim.
+
+@ ability memory-of-light 1525 "Memory of Light" page="Memory of Light"
+= type 1525 Aspect Legacy
+overview 1525 The Aspect Legacy of Nephis. It grants knowledge instead of relics.
+capability 1679 It appears as a tree with seven fruits. The first one is the Knowledge of Fire.
+
+@ ability blessing-of-war 3137 "Blessing of War" page="Blessing of War"
+= type 3137 Aspect Legacy
+overview 3137 The Aspect Legacy of Effie. When it completes, a living island rises from her Soul Sea.
+> associated_with garden-of-prosperity 3137

@@ -9,7 +9,7 @@ export const SECTIONS = ["overview", "biography", "appearance", "aspect", "flaw"
 
 const words = (s: string) => new Set(s.toLowerCase().match(/[a-z]{4,}/g) ?? []);
 /** Entry names that are ordinary words. Finding one in a sentence says nothing about a spoiler. */
-const ORDINARY = new Set(["Nightmare", "Tyrant", "Shadow", "Twilight", "Blessing", "Curse", "Others", "Worm", "Verge", "Weave", "Winter", "Shell", "Rock", "Ash", "Fool", "Dusk", "Snow", "Government", "Hollow", "Dragon", "Condemnation", "Desolation", "Outsiders", "Seekers", "Awakened", "Memory", "Echo"]);
+const ORDINARY = new Set(["Nightmare", "Tyrant", "Shadow", "Twilight", "Blessing", "Curse", "Others", "Worm", "Verge", "Weave", "Winter", "Shell", "Rock", "Ash", "Fool", "Dusk", "Snow", "Government", "Hollow", "Dragon", "Condemnation", "Desolation", "Outsiders", "Seekers", "Awakened", "Memory", "Echo", "Saint", "Shadows", "Second Nightmare", "Domains", "Nobody", "Sorcery", "Gods", "Aspects", "Longing", "Corruption", "Ranks", "Classes", "Shaping", "Citadels"]);
 export function overlap(a: string, b: string) {
   const x = words(a), y = words(b);
   if (!x.size || !y.size) return 0;
