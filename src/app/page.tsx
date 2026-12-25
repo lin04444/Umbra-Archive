@@ -52,7 +52,7 @@ export default async function Home() {
       </section>
 
       {prefs.onboarded && known.length > 0 && at && (
-        <section aria-label="Volumes read" className="-mt-4 mb-16"><ol className="flex gap-1">{data.arcs.map((a) => { const end = a.chapter_end; return <li key={a.id} className="min-w-0 flex-1"><Link href={`/chapters?at=${a.chapter_start}`} className="group block"><span className={`block h-1 rounded-full ${end ? "bg-silver/70" : "bg-violet"}`} /><span className="mt-2 hidden truncate pr-2 text-xs text-mute group-hover:text-ink md:block">{a.title}</span></Link></li>; })}</ol></section>
+        <section aria-label="Volumes read" className="-mt-4 mb-16"><ol className="flex gap-1">{data.arcs.map((a) => { const end = a.chapter_end; return <li key={a.id} className="min-w-0 flex-1"><Link href={`/chapters?at=${a.chapter_start}`} className="group block"><span className={`block h-1 rounded-full ${end ? "bg-silver/70" : "bg-violet"}`} /><span className="sr-only text-xs text-mute group-hover:text-ink md:not-sr-only md:!mt-2 md:block md:truncate md:!pr-2">{a.title}</span></Link></li>; })}</ol></section>
       )}
 
       <div className="grid gap-x-14 gap-y-16 lg:grid-cols-[1.55fr_1fr]">

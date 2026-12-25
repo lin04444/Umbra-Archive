@@ -117,6 +117,9 @@ for (const p of [...pages.values()].sort((a, b) => a.title.localeCompare(b.title
   const known = new Set(e.names.map((x) => x.name.toLowerCase()));
   const addName = (v: string, type: "alias" | "title" | "true_name", c: number | null) => {
     v = v.replace(/["“”]/g, "").replace(/\s*\(.*\)$/, "").trim();
+    // "Saint X" next to "X" says nothing new, and the rank inside it may come too early.
+    const bare = v.replace(/^(?:Saint|Master|Awakened|Ascended|Sleeper|Sir|Lady|Lord|Knight|Queen|King|Prince|Colonel) /, "").toLowerCase();
+    if (bare !== v.toLowerCase() && [...known, slugify(own?.names[0].name ?? "")].some((k) => k && (bare.startsWith(k) || k.startsWith(bare)))) return;
     if (!v || v.length > 60 || /[[\]{}|/]|unknown|unnamed/i.test(v) || known.has(v.toLowerCase()) || COMMON.has(v.toLowerCase())) return;
     known.add(v.toLowerCase());
     e.names.push({ name: v, type, ...(c !== null ? at(Math.max(c, ch)) : { ...end(seen), ch: Math.max(arcEnd(seen), ch), review: NO_CITE }) });
@@ -151,7 +154,7 @@ for (const p of [...pages.values()].sort((a, b) => a.title.localeCompare(b.title
       const n = v.notes.join(" ").toLowerCase(), rev = /mother|father|parent/.test(n) && !/grand/.test(n), sib = /brother|sister|sibling|twin/.test(n), child = /\b(son|daughter|child)\b/.test(n);
       link(e, rev || child ? "parent_of" : sib ? "sibling_of" : "family_of", v.link, v.ch, seen, { reverse: rev, review: true, note: /adopt|step|half|foster/.test(n) ? n.replace(/\b\w/, (c) => c.toUpperCase()).slice(0, 60) : undefined });
     }
-    if (/deceased|dead/i.test(f.vital_status ?? "") && death) st("status", "Deceased", death);
+    if (/deceased|dead/i.test(f.vital_status ?? "") && !/alive|<s>|unknown/i.test(f.vital_status!) && !/<s>/.test(f.death_chap!) && death) st("status", "Deceased", death);
     killed();
   }
   if (kind === "creature") {
@@ -159,7 +162,7 @@ for (const p of [...pages.values()].sort((a, b) => a.title.localeCompare(b.title
     for (const v of all("class")) { const c = pick(CLASSES, v.v); if (c) st("class", c, v.ch, "arc_end"); }
     for (const v of all("type")) st("type", v.v.replace(/^Nightmare Creatures$/, "Nightmare Creature"), v.ch, "arc_end");
     for (const v of [...all("region"), ...all("located")]) if (v.link) link(e, "inhabits", v.link, v.ch, seen);
-    if (/deceased|dead|destroyed/i.test(f.vital_status ?? "") && death) st("status", "Deceased", death);
+    if (/deceased|dead|destroyed/i.test(f.vital_status ?? "") && !/alive|<s>|unknown/i.test(f.vital_status!) && !/<s>/.test(f.death_chap!) && death) st("status", "Deceased", death);
     killed();
   }
   if (kind === "location") {

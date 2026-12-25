@@ -18,7 +18,7 @@ catch (e) {
 }
 const applied = await migrate(sql);
 console.log(applied.length ? `Migrations applied: ${applied.join(", ")}` : "Migrations are up to date.");
-const r = await importDataset(sql, loadDataset("data/production"), { origin: "setup" });
+const r = await importDataset(sql, loadDataset("data/production"), { origin: "setup", prune: true });
 for (const i of r.issues.filter((i) => i.level === "error")) console.error(`error  ${i.record}: ${i.message}`);
 console.log(`Dataset import ${r.status}: ${r.inserted} added, ${r.updated} updated, ${r.unchanged} unchanged, ${r.withheld} held for review.`);
 await sql.end();

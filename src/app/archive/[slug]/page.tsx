@@ -50,7 +50,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <div>
             <p className="text-sm text-mute"><Link href={info.section} className="link">{info.many}</Link></p>
             <div className="mt-2 flex items-start gap-3"><h1 className="display text-[clamp(2.8rem,7vw,5.5rem)]">{e.name}</h1><div className="pt-4"><FavoriteButton e={e} /></div></div>
-            {others.length > 0 && <p className="mt-2 text-mute">{others.map((n) => n.name_type === "true_name" ? `True Name: ${n.name}` : n.name).join(", ")}</p>}
+            {others.length > 0 && <div className="mt-2 text-mute">{others.slice(0, 7).map((n) => n.name_type === "true_name" ? `True Name: ${n.name}` : n.name).join(", ")}{others.length > 7 && <details className="inline"><summary className="link ml-2 inline cursor-pointer text-sm">{others.length - 7} more names</summary> {others.slice(7).map((n) => n.name).join(", ")}</details>}</div>}
             {e.summary && <p className="mt-5 max-w-[60ch] text-lg leading-relaxed">{e.summary}</p>}
             <div className="mt-4 flex flex-wrap items-center gap-2"><Info info={e.info} />{e.dataset === "demo" && <span className="chip !border-gold/50 !text-gold">Demonstration record</span>}<Link href={`/graph?focus=${e.slug}`} className="btn !min-h-9">Show in graph</Link>{e.kind === "location" && <Link href={`/world?at=${e.slug}`} className="btn !min-h-9">Show on map</Link>}<Link href={`/compare?of=${e.slug}`} className="btn btn-ghost !min-h-9">Compare</Link></div>
           </div>

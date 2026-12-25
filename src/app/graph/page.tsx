@@ -8,7 +8,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ f
   const { focus } = await searchParams;
   const { data } = await load(async (tx) => ({
     nodes: await tx<GNode[]>`select id, slug, name, kind, revealed_at from reader.entities order by featured desc, name`,
-    edges: await tx<GEdge[]>`select c.id, c.from_id as a, c.to_id as b, c.type, c.label, c.family, c.superseded_at is not null as past from reader.connections c`,
+    edges: await tx<GEdge[]>`select c.id, c.from_id as a, c.to_id as b, c.type, c.label, c.inverse_label as inverse, c.family, c.superseded_at is not null as past from reader.connections c`,
   }));
   return (
     <>

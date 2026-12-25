@@ -10,7 +10,7 @@ import { KIND_INFO, KINDS, type Kind } from "@/lib/kinds";
 import { EntityPicker } from "./EntityPicker";
 
 export interface GNode { id: string; slug: string; name: string; kind: Kind; revealed_at: number }
-export interface GEdge { id: string; a: string; b: string; type: string; label: string; family: string; past: boolean }
+export interface GEdge { id: string; a: string; b: string; type: string; label: string; inverse: string; family: string; past: boolean }
 type D = { name: string; kind: Kind; hidden: number; on: boolean; dim: boolean };
 const FAMILY: Record<string, string> = { personal: "Personal", membership: "Membership", place: "Place", ownership: "Ownership", event: "Event", power: "Power", other: "Other" };
 
@@ -33,16 +33,16 @@ function Graph({ nodes, edges, focus }: { nodes: GNode[]; edges: GEdge[]; focus?
   const adj = useMemo(() => { const m = new Map<string, Set<string>>(); for (const e of live) { if (!m.has(e.a)) m.set(e.a, new Set()); if (!m.has(e.b)) m.set(e.b, new Set()); m.get(e.a)!.add(e.b); m.get(e.b)!.add(e.a); } return m; }, [live]);
   const busiest = useMemo(() => { const d = new Map<string, number>(); for (const e of edges) { d.set(e.a, (d.get(e.a) ?? 0) + 1); d.set(e.b, (d.get(e.b) ?? 0) + 1); } return [...d].sort((a, b) => b[1] - a[1]).map(([id]) => id); }, [edges]);
   const root = (focus && bySlug.get(focus)?.id) || busiest[0];
-  const [open, setOpen] = useState<string[]>([root]), [all, setAll] = useState(false), [sel, setSel] = useState<string | null>(root), [ends, setEnds] = useState<[string | null, string | null]>([null, null]);
+  const [open, setOpen] = useState<string[]>([root]), [full, setFull] = useState<string[]>([]), [all, setAll] = useState(false), [sel, setSel] = useState<string | null>(root), [ends, setEnds] = useState<[string | null, string | null]>([null, null]);
   const pos = useRef(new Map<string, Pt>()), box = useRef<HTMLDivElement>(null), flow = useReactFlow();
   const path = useMemo(() => (ends[0] && ends[1] ? shortestPath(live, ends[0], ends[1]) : undefined), [ends, live]);
   const visible = useMemo(() => {
     if (path) return path.nodes;
     if (all) return busiest.filter((id) => adj.has(id)).slice(0, 260);
     const out = new Set<string>();
-    for (const id of open) { if (!kinds.includes(byId.get(id)!.kind)) continue; out.add(id); [...(adj.get(id) ?? [])].sort((a, b) => busiest.indexOf(a) - busiest.indexOf(b)).slice(0, 48).forEach((x) => out.add(x)); }
+    for (const id of open) { if (!kinds.includes(byId.get(id)!.kind)) continue; out.add(id); [...(adj.get(id) ?? [])].sort((a, b) => busiest.indexOf(a) - busiest.indexOf(b)).slice(0, full.includes(id) ? 90 : open.length > 1 ? 14 : 22).forEach((x) => out.add(x)); }
     return [...out];
-  }, [path, all, open, adj, busiest, kinds, byId]);
+  }, [path, all, open, full, adj, busiest, kinds, byId]);
 
   const [rf, setRf] = useState<{ n: Node<D>[]; e: Edge[] }>({ n: [], e: [] });
   useEffect(() => {
@@ -59,9 +59,10 @@ function Graph({ nodes, edges, focus }: { nodes: GNode[]; edges: GEdge[]; focus?
   const shape = visible.join();
   useEffect(() => { const t = setTimeout(() => flow.fitView({ duration: 500, padding: 0.15, maxZoom: 1.3 }), 60); return () => clearTimeout(t); }, [shape, flow]);
 
-  const go = useCallback((id: string) => { setAll(false); setEnds([null, null]); pos.current = new Map(); setOpen([id]); setSel(id); }, []);
+  const go = useCallback((id: string) => { setAll(false); setEnds([null, null]); pos.current = new Map(); setOpen([id]); setFull([]); setSel(id); }, []);
   const chosen = sel ? byId.get(sel) : undefined, ties = sel ? live.filter((e) => e.a === sel || e.b === sel) : [];
   const pickEnd = (i: 0 | 1) => (h: SearchHit) => { const id = bySlug.get(h.slug)?.id ?? null; setEnds((e) => (i ? [e[0], id] : [id, e[1]])); };
+  const hiddenOf = (id: string) => { const set = new Set(visible); return full.includes(id) ? 0 : [...(adj.get(id) ?? [])].filter((x) => !set.has(x)).length; };
   const flip = <T,>(l: T[], v: T) => (l.includes(v) ? l.filter((x) => x !== v) : [...l, v]);
   return (
     <div ref={box} className="grid overflow-hidden rounded-2xl border border-line bg-abyss lg:h-[min(80vh,54rem)] lg:grid-cols-[1fr_20rem]">
@@ -75,8 +76,8 @@ function Graph({ nodes, edges, focus }: { nodes: GNode[]; edges: GEdge[]; focus?
       <div className="space-y-5 overflow-y-auto border-t border-line bg-ground p-4 lg:border-l lg:border-t-0">
         <EntityPicker label="Focus on an entry" onPick={(h) => { const n = bySlug.get(h.slug); if (n) go(n.id); }} />
         {chosen && <section><div className="flex items-start justify-between gap-2"><div><h2 className="font-serif text-2xl leading-tight">{chosen.name}</h2><p className="text-xs text-mute">{KIND_INFO[chosen.kind].one}, chapter {chosen.revealed_at}</p></div><button className="icon-btn" aria-label="Clear selection" onClick={() => setSel(null)}><X size={15} /></button></div>
-          <div className="mt-3 flex flex-wrap gap-2">{!all && !path && <button className="btn !min-h-9" onClick={() => setOpen(open.includes(chosen.id) && open.length > 1 ? open.filter((x) => x !== chosen.id) : [...new Set([...open, chosen.id])])}>{open.includes(chosen.id) && open.length > 1 ? "Collapse" : "Expand"}</button>}<button className="btn !min-h-9" onClick={() => go(chosen.id)}>Focus</button><Link className="btn !min-h-9" href={`/archive/${chosen.slug}`}>Open</Link></div>
-          <ul className="mt-3 max-h-56 overflow-y-auto text-sm">{ties.map((e) => { const o = byId.get(e.a === sel ? e.b : e.a)!; return <li key={e.id} className="border-b border-line"><button className="flex min-h-9 w-full items-center justify-between gap-3 text-left hover:text-silver" onClick={() => { if (!all) setOpen([...new Set([...open, chosen.id])]); setSel(o.id); }}>{o.name}<span className="text-right text-xs text-mute">{e.a === sel ? e.label : `${e.label} (from)`}</span></button></li>; })}</ul></section>}
+          <div className="mt-3 flex flex-wrap gap-2">{!all && !path && <button className="btn !min-h-9" onClick={() => hiddenOf(chosen.id) && open.includes(chosen.id) ? setFull([...full, chosen.id]) : setOpen(open.includes(chosen.id) && open.length > 1 ? open.filter((x) => x !== chosen.id) : [...new Set([...open, chosen.id])])}>{open.includes(chosen.id) ? (hiddenOf(chosen.id) ? `Show ${hiddenOf(chosen.id)} more` : open.length > 1 ? "Collapse" : "Expand") : "Expand"}</button>}<button className="btn !min-h-9" onClick={() => go(chosen.id)}>Focus</button><Link className="btn !min-h-9" href={`/archive/${chosen.slug}`}>Open</Link></div>
+          <ul className="mt-3 max-h-56 overflow-y-auto text-sm">{ties.map((e) => { const o = byId.get(e.a === sel ? e.b : e.a)!; return <li key={e.id} className="border-b border-line"><button className="flex min-h-9 w-full items-center justify-between gap-3 text-left hover:text-silver" onClick={() => { if (!all) setOpen([...new Set([...open, chosen.id])]); setSel(o.id); }}>{o.name}<span className="text-right text-xs text-mute">{e.a === sel ? e.label : e.inverse}</span></button></li>; })}</ul></section>}
         <section><h2 className="text-sm text-mute">Shortest path</h2><div className="mt-2 space-y-2"><EntityPicker label={ends[0] ? byId.get(ends[0])!.name : "From"} onPick={pickEnd(0)} /><EntityPicker label={ends[1] ? byId.get(ends[1])!.name : "To"} onPick={pickEnd(1)} /></div>
           {path && <p className="mt-2 text-sm">{path.nodes.length - 1} steps: {path.nodes.map((id) => byId.get(id)!.name).join(" → ")}</p>}{path === null && <p className="mt-2 text-sm text-mute">No path at your chapter with these filters.</p>}
           {(ends[0] || ends[1]) && <button className="btn btn-ghost !min-h-9 !px-0" onClick={() => { pos.current = new Map(); setEnds([null, null]); }}>Clear path</button>}</section>

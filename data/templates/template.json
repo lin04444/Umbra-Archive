@@ -1,0 +1,40 @@
+{
+  "version": "my-dataset-1",
+  "dataset": "production",
+  "sources": [
+    { "id": "example-source", "title": "Example source", "kind": "wiki", "license": "CC-BY-SA-3.0", "permission": "allowed", "availability": "available", "url": "https://example.com", "attribution": "Example source contributors" }
+  ],
+  "entities": [
+    {
+      "id": "example-person", "kind": "character", "ch": 10, "basis": "cited", "src": "example-source", "loc": "Chapter 10",
+      "names": [
+        { "name": "Example Person", "type": "primary" },
+        { "name": "Example Alias", "type": "alias", "ch": 25, "loc": "Chapter 25" }
+      ],
+      "states": {
+        "rank": [
+          { "v": "Dormant", "ch": 10, "until": 40, "loc": "Chapter 10" },
+          { "v": "Awakened", "ch": 40, "loc": "Chapter 40" }
+        ]
+      },
+      "facts": [
+        { "s": "overview", "b": "A short description in your own words that is true at chapter 10.", "until": 40 },
+        { "s": "overview", "b": "A new description for readers who have reached chapter 40.", "ch": 40, "loc": "Chapter 40" }
+      ],
+      "links": [
+        { "type": "located_in", "to": "example-place", "ch": 12, "loc": "Chapter 12" }
+      ]
+    },
+    {
+      "id": "example-place", "kind": "location", "ch": 12, "basis": "cited", "src": "example-source", "loc": "Chapter 12",
+      "names": [{ "name": "Example Place", "type": "primary" }],
+      "states": { "realm": [{ "v": "Dream Realm" }] },
+      "facts": [{ "s": "overview", "b": "A place described in your own words." }],
+      "links": [],
+      "map": { "map": "dream-realm", "x": 500, "y": 300, "layer": "landmark", "precision": "schematic" }
+    }
+  ],
+  "quiz": [
+    { "id": "example-question", "category": "characters", "difficulty": 1, "prompt": "Where does Example Person live?", "choices": ["Example Place", "Another town"], "answer": 0, "explanation": "It is mentioned in chapter 12.", "ch": 12, "entity": "example-person", "src": "example-source", "loc": "Chapter 12" }
+  ]
+}

@@ -28,10 +28,10 @@ history 15 He is the only one who comes down from the mountain alive, with a Tru
 overview 3006 Rain’s former companions accept the trial that will make them Masters.
 * nightmare 3006 0 3006 relative
 
-@ event three-against-the-labyrinth 95 "Three against the Labyrinth"
-overview 95 Sunny, Nephis and Cassie decide to cross the crimson Labyrinth together, toward a castle that one of them has only dreamed of.
-* story 95 126 95 certain
-> took_place_at forgotten-shore 95
+@ event three-against-the-labyrinth 43 "Three against the Labyrinth"
+overview 43 Sunny, Nephis and Cassie decide to cross the crimson Labyrinth together, toward a castle that one of them has only dreamed of.
+* story 43 95 43 certain
+> took_place_at forgotten-shore 43
 
 @ event duel-for-the-bright-castle 296 "Duel for the Bright Castle"
 overview 296 Changing Star challenges Gunlaug to single combat in his own throne room.

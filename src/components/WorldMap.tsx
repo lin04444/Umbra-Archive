@@ -21,11 +21,19 @@ function blob(p: Place) {
   return `M${mid(pts[n - 1], pts[0])}` + pts.map((q, i) => `Q${q[0].toFixed(1)} ${q[1].toFixed(1)} ${mid(q, pts[(i + 1) % n])}`).join("") + "Z";
 }
 
+/** The part of the diagram that holds the places a reader knows, never smaller than a third of it. */
+function frame(places: Place[], map: string) {
+  const p = places.filter((x) => x.map === map); if (!p.length) return { x: 0, y: 0, w: 1000 };
+  const r = (x: Place) => x.radius ?? 25, x0 = Math.min(...p.map((x) => x.x - r(x))), x1 = Math.max(...p.map((x) => x.x + r(x))), y0 = Math.min(...p.map((x) => x.y - r(x))), y1 = Math.max(...p.map((x) => x.y + r(x)));
+  const w = Math.min(1100, Math.max(340, (x1 - x0) * 1.12, ((y1 - y0) * 1.12) / 0.64));
+  return { w, x: (x0 + x1) / 2 - w / 2, y: (y0 + y1) / 2 - (w * 0.64) / 2 };
+}
+
 export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties: { a: string; b: string; type: string }[]; start?: string; limit: number }) {
   const first = places.find((p) => p.slug === start);
   const worlds = WORLDS.filter(([w]) => places.some((p) => p.map === w));
   const [world, setWorld] = useState(first?.map ?? worlds[0][0]), [off, setOff] = useState<string[]>([]), [on, setOn] = useState<Place | null>(first ?? null), [q, setQ] = useState(""), [lines, setLines] = useState(true), [asOf, setAsOf] = useState(limit);
-  const [view, setView] = useState(first ? { x: first.x - 250, y: first.y - 160, w: 500 } : { x: 0, y: 0, w: 1000 });
+  const [view, setView] = useState(first ? { x: first.x - 250, y: first.y - 160, w: 500 } : frame(places, worlds[0][0]));
   const svg = useRef<SVGSVGElement>(null), box = useRef<HTMLDivElement>(null), pointers = useRef(new Map<number, { x: number; y: number }>()), moved = useRef(0);
   useEffect(() => setAsOf(limit), [limit]);
   const here = useMemo(() => places.filter((p) => p.map === world && p.revealed_at <= asOf), [places, world, asOf]);
@@ -43,6 +51,14 @@ export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties
   const focus = (p: Place) => { setWorld(p.map); setOn(p); setOff((o) => o.filter((l) => l !== p.layer)); const w = p.radius ? Math.max(260, p.radius * 3.4) : 420; setView({ w, x: p.x - w / 2, y: p.y - (w * H) / 2 }); };
   const found = q.length > 1 ? places.filter((p) => p.revealed_at <= asOf && p.name.toLowerCase().includes(q.toLowerCase())).slice(0, 7) : [];
   const px = view.w / 1000; // keeps labels the same size on screen
+
+  // Labels that would cover another label wait until the reader zooms in or selects the place.
+  const labelled = new Set<string>(), taken: number[][] = shown.filter((p) => p.radius).map((p) => { const w = p.name.length * px * 4.4, y = p.y - p.radius! * 0.78 + px * 20; return [p.x - w, y - px * 10, p.x + w, y + px * 10]; });
+  for (const p of shown.filter((p) => !p.radius).sort((a, b) => Number(b.id === on?.id) - Number(a.id === on?.id) || Number(b.layer === "settlement") - Number(a.layer === "settlement"))) {
+    const w = p.name.length * px * 3.4, b = [p.x - w, p.y + px * 12, p.x + w, p.y + px * 28];
+    if (p.id !== on?.id && taken.some((t) => b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1])) continue;
+    taken.push(b); labelled.add(p.id);
+  }
 
   return (
     <div ref={box} className="relative h-[min(74vh,48rem)] min-h-[30rem] overflow-hidden rounded-2xl border border-line bg-abyss">
@@ -72,10 +88,10 @@ export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties
           <g key={p.id} role="button" tabIndex={0} aria-label={p.name} aria-pressed={sel} className="cursor-pointer" onClick={() => moved.current < 7 && setOn(p)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOn(p); } }}>
             <circle cx={p.x} cy={p.y} r={px * 20} fill="transparent" />{sel && <circle cx={p.x} cy={p.y} r={px * 14} fill="none" stroke={c} strokeWidth={px} />}
             <rect x={p.x - px * 5} y={p.y - px * 5} width={px * 10} height={px * 10} transform={`rotate(45 ${p.x} ${p.y})`} fill={sel ? c : "var(--abyss)"} stroke={c} strokeWidth={px * 1.6} />
-            {(view.w < 760 || sel || shown.length < 45) && <text x={p.x} y={p.y + px * 23} textAnchor="middle" fontSize={px * 12.5} fill="var(--ink)" stroke="var(--abyss)" strokeWidth={px * 3} paintOrder="stroke">{p.name}</text>}</g>); })}
+            {labelled.has(p.id) && <text x={p.x} y={p.y + px * 23} textAnchor="middle" fontSize={px * 12.5} fill="var(--ink)" stroke="var(--abyss)" strokeWidth={px * 3} paintOrder="stroke">{p.name}</text>}</g>); })}
       </svg>
       <div className="glass absolute left-3 top-3 w-[min(17rem,calc(100%-5rem))] rounded-2xl p-3">
-        {worlds.length > 1 && <div className="mb-2 flex" role="group" aria-label="World">{worlds.map(([w, l]) => <button key={w} className="tab flex-1" aria-pressed={world === w} onClick={() => { setWorld(w); setOn(null); setView({ x: 0, y: 0, w: 1000 }); }}>{l}</button>)}</div>}
+        {worlds.length > 1 && <div className="mb-2 flex" role="group" aria-label="World">{worlds.map(([w, l]) => <button key={w} className="tab flex-1" aria-pressed={world === w} onClick={() => { setWorld(w); setOn(null); setView(frame(places, w)); }}>{l}</button>)}</div>}
         <input type="search" className="field" placeholder="Find a place" aria-label="Find a place" value={q} onChange={(e) => setQ(e.target.value)} onKeyDown={(e) => { if (e.key === "Enter" && found[0]) { focus(found[0]); setQ(""); } }} />
         {found.length > 0 && <ul className="mt-1">{found.map((p) => <li key={p.id}><button className="tab w-full text-left" onClick={() => { focus(p); setQ(""); }}>{p.name}</button></li>)}</ul>}
         <details className="mt-2 text-sm" open={false}><summary className="px-1 py-1 text-mute">Layers and history</summary>

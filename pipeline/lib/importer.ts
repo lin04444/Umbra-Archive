@@ -91,7 +91,7 @@ export async function importDataset(sql: Sql, d: DatasetInput, opts: { origin: s
         if (e.map) {
           const row = { entity_id: e.id, map: e.map.map, x: e.map.x, y: e.map.y, radius: e.map.r ?? null, layer: e.map.layer, precision: e.map.precision, note: e.map.note ?? null };
           // Markers moved by an administrator stay where they were put.
-          await tx`insert into map_placements ${tx(row)} on conflict (entity_id) do nothing`;
+          await tx`insert into map_placements ${tx(row)} on conflict (entity_id) do update set ${tx(row)} where not map_placements.edited`;
         }
       }
       await log(tx, issues);

@@ -300,14 +300,6 @@
    {
     "name": "Nightmare",
     "type": "primary"
-   },
-   {
-    "name": "Lord Nightmare",
-    "type": "alias",
-    "ch": 2829,
-    "basis": "cited",
-    "loc": "Chapter 2829",
-    "src": "fandom"
    }
   ],
   "states": {

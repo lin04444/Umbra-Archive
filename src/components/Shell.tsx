@@ -90,8 +90,8 @@ export function Shell({ prefs, name, editor, preview, community, children }: Pro
           <div className="glass flex h-14 items-center gap-2 rounded-2xl px-2 sm:px-3">
             <button className="icon-btn lg:hidden" aria-label="Open navigation" onClick={() => setDrawer(true)}><Menu size={19} /></button>
             <p className="hidden min-w-0 truncate pl-2 text-sm sm:block"><span className="text-ink">{here?.label ?? "UMBRA"}</span>{here && <span className="ml-3 hidden text-mute xl:inline">{here.hint}</span>}</p>
-            <button onClick={() => setPalette(true)} className="ml-auto flex h-9 min-w-9 items-center gap-2 rounded-xl border border-line px-2.5 text-sm text-mute hover:text-ink md:w-60" aria-label="Search the archive">
-              <Search size={16} /><span className="hidden md:inline">Search the archive</span><kbd className="ml-auto hidden font-sans text-xs md:inline">Ctrl K</kbd>
+            <button onClick={() => setPalette(true)} className="ml-auto flex h-9 min-w-9 items-center gap-2 rounded-xl border border-line px-2.5 text-sm text-mute hover:text-ink md:w-60">
+              <Search size={16} /><span className="sr-only md:not-sr-only">Search the archive</span><kbd className="ml-auto hidden font-sans text-xs md:inline">Ctrl K</kbd>
             </button>
             <ProgressControl prefs={prefs} preview={preview} />
             <Link href={name ? "/settings" : "/login"} className="btn btn-ghost !min-h-9 !px-2.5"><span className="max-w-28 truncate">{name ?? "Sign in"}</span></Link>

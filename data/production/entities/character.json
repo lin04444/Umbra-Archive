@@ -74,14 +74,6 @@
     "ch": 1986,
     "basis": "cited",
     "loc": "Chapter 1986"
-   },
-   {
-    "name": "Saint Aether",
-    "type": "title",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1910",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -558,13 +550,6 @@
     "type": "primary"
    },
    {
-    "name": "Master Alice",
-    "type": "title",
-    "ch": 2046,
-    "basis": "cited",
-    "loc": "Chapter 2046"
-   },
-   {
     "name": "Forgemaster Alice",
     "type": "title",
     "ch": 2047,
@@ -630,22 +615,6 @@
    {
     "name": "Amiran",
     "type": "primary"
-   },
-   {
-    "name": "Knight Amiran",
-    "type": "title",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1143",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Sir Amiran",
-    "type": "title",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1143",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -1139,13 +1108,6 @@
    {
     "name": "Ardon",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Ardon",
-    "type": "title",
-    "ch": 1717,
-    "basis": "cited",
-    "loc": "Chapter 1717"
    }
   ],
   "states": {
@@ -1790,14 +1752,6 @@
    {
     "name": "Bast",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Bast",
-    "type": "title",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1103",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -1926,14 +1880,6 @@
    {
     "name": "Belle",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Belle",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 821",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -2082,13 +2028,6 @@
    {
     "name": "Bliss",
     "type": "primary"
-   },
-   {
-    "name": "Saint Bliss",
-    "type": "title",
-    "ch": 2270,
-    "basis": "cited",
-    "loc": "Chapter 2270"
    }
   ],
   "states": {
@@ -2496,38 +2435,6 @@
     "ch": 1512,
     "basis": "cited",
     "loc": "Chapter 1512",
-    "src": "fandom"
-   },
-   {
-    "name": "Awakened Cassia",
-    "type": "title",
-    "ch": 364,
-    "basis": "cited",
-    "loc": "Chapter 364",
-    "src": "fandom"
-   },
-   {
-    "name": "Ascended Song of the Fallen",
-    "type": "title",
-    "ch": 802,
-    "basis": "cited",
-    "loc": "Chapter 802",
-    "src": "fandom"
-   },
-   {
-    "name": "Lady Cassia",
-    "type": "title",
-    "ch": 1634,
-    "basis": "cited",
-    "loc": "Chapter 1634",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Cassia",
-    "type": "title",
-    "ch": 1635,
-    "basis": "cited",
-    "loc": "Chapter 1635",
     "src": "fandom"
    }
   ],
@@ -3033,14 +2940,6 @@
     "loc": "Chapter 1094"
    },
    {
-    "name": "Saint Cor",
-    "type": "title",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1094",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "name": "Carrion Crow",
     "type": "title",
     "ch": 1109,
@@ -3123,14 +3022,6 @@
    {
     "name": "Cormac",
     "type": "primary"
-   },
-   {
-    "name": "Saint Cormac",
-    "type": "title",
-    "ch": 600,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 595",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -3252,13 +3143,6 @@
     "ch": 2932,
     "basis": "cited",
     "loc": "Chapter 2932"
-   },
-   {
-    "name": "King Cronos",
-    "type": "title",
-    "ch": 2933,
-    "basis": "cited",
-    "loc": "Chapter 2933"
    },
    {
     "name": "Time Slayer",
@@ -3401,14 +3285,6 @@
     "ch": 815,
     "basis": "cited",
     "loc": "Chapter 815"
-   },
-   {
-    "name": "Ascended Dale",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -3663,14 +3539,6 @@
     "ch": 815,
     "basis": "cited",
     "loc": "Chapter 815"
-   },
-   {
-    "name": "Master Davis",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -3989,14 +3857,6 @@
    {
     "name": "Dorn",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Dorn",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 821",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -4359,30 +4219,6 @@
     "name": "Raised by Wolves",
     "ch": 373,
     "loc": "Chapter 373"
-   },
-   {
-    "name": "Awakened Athena",
-    "type": "title",
-    "ch": 364,
-    "basis": "cited",
-    "loc": "Chapter 364",
-    "src": "fandom"
-   },
-   {
-    "name": "Ascended Raised by Wolves",
-    "type": "title",
-    "ch": 802,
-    "basis": "cited",
-    "loc": "Chapter 802",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Raised by Wolves",
-    "type": "title",
-    "ch": 1634,
-    "basis": "cited",
-    "loc": "Chapter 1634",
-    "src": "fandom"
    },
    {
     "name": "War Beast",
@@ -4889,13 +4725,6 @@
     "ch": 500,
     "basis": "cited",
     "loc": "Chapter 500"
-   },
-   {
-    "name": "Prince Eurys",
-    "type": "alias",
-    "ch": 2370,
-    "basis": "cited",
-    "loc": "Chapter 2370"
    }
   ],
   "states": {
@@ -5512,14 +5341,6 @@
      "loc": "First appearance in chapter 141",
      "review": "The source gives this value without a chapter reference."
     }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 325,
-     "basis": "cited",
-     "loc": "Chapter 325"
-    }
    ]
   },
   "facts": [
@@ -5665,21 +5486,6 @@
    {
     "name": "Summer Knight",
     "type": "true_name",
-    "ch": 1128,
-    "basis": "cited",
-    "loc": "Chapter 1128"
-   },
-   {
-    "name": "Sir Gilead",
-    "type": "title",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1128",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Saint Summer Knight",
-    "type": "title",
     "ch": 1128,
     "basis": "cited",
     "loc": "Chapter 1128"
@@ -5963,14 +5769,6 @@
    {
     "name": "Gwyn",
     "type": "primary"
-   },
-   {
-    "name": "Lady Gwyn",
-    "type": "title",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 2166",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -6071,14 +5869,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 134",
      "review": "The source gives this value without a chapter reference."
-    }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 162,
-     "basis": "cited",
-     "loc": "Chapter 162"
     }
    ]
   },
@@ -6395,14 +6185,6 @@
    {
     "name": "Helie",
     "type": "primary"
-   },
-   {
-    "name": "Saint Helie",
-    "type": "title",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1883",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -6931,14 +6713,6 @@
     "ch": 815,
     "basis": "cited",
     "loc": "Chapter 815"
-   },
-   {
-    "name": "Ascended Jesse",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -7036,13 +6810,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1852",
     "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Saint Jest",
-    "type": "title",
-    "ch": 1852,
-    "basis": "cited",
-    "loc": "Chapter 1852"
    }
   ],
   "states": {
@@ -7136,22 +6903,6 @@
     "ch": 25,
     "basis": "cited",
     "loc": "Chapter 25",
-    "src": "fandom"
-   },
-   {
-    "name": "Colonel Jet",
-    "type": "title",
-    "ch": 814,
-    "basis": "cited",
-    "loc": "Chapter 814",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Jet",
-    "type": "title",
-    "ch": 1634,
-    "basis": "cited",
-    "loc": "Chapter 1634",
     "src": "fandom"
    },
    {
@@ -7433,14 +7184,6 @@
     "review": "The source gives this value without a chapter reference."
    },
    {
-    "name": "Awakened Julius",
-    "type": "title",
-    "ch": 95,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 25",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
     "name": "Professor Julius",
     "type": "title",
     "ch": 1595,
@@ -7518,13 +7261,6 @@
    {
     "name": "Corsair",
     "type": "alias",
-    "ch": 2272,
-    "basis": "cited",
-    "loc": "Chapter 2272"
-   },
-   {
-    "name": "Awakened June",
-    "type": "title",
     "ch": 2272,
     "basis": "cited",
     "loc": "Chapter 2272"
@@ -7623,30 +7359,6 @@
     "ch": 1988,
     "basis": "cited",
     "loc": "Chapter 1988",
-    "src": "fandom"
-   },
-   {
-    "name": "Awakened Kai",
-    "type": "title",
-    "ch": 364,
-    "basis": "cited",
-    "loc": "Chapter 364",
-    "src": "fandom"
-   },
-   {
-    "name": "Ascended Nightingale",
-    "type": "title",
-    "ch": 802,
-    "basis": "cited",
-    "loc": "Chapter 802",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Kai",
-    "type": "title",
-    "ch": 364,
-    "basis": "cited",
-    "loc": "Chapter 364",
     "src": "fandom"
    },
    {
@@ -8016,13 +7728,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1969",
     "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Master Karna of the Maharana Clan",
-    "type": "title",
-    "ch": 1969,
-    "basis": "cited",
-    "loc": "Chapter 1969"
    }
   ],
   "states": {
@@ -8408,14 +8113,6 @@
      "loc": "First appearance in chapter 142",
      "review": "The source gives this value without a chapter reference."
     }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 306,
-     "basis": "cited",
-     "loc": "Chapter 306"
-    }
    ]
   },
   "facts": [
@@ -8480,14 +8177,6 @@
     "ch": 823,
     "basis": "cited",
     "loc": "Chapter 823"
-   },
-   {
-    "name": "Awakened Kim",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 820",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -8629,14 +8318,6 @@
    {
     "name": "Knossos",
     "type": "primary"
-   },
-   {
-    "name": "Saint Knossos",
-    "type": "title",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1985",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -9122,14 +8803,6 @@
    {
     "name": "Luster",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Luster",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -9223,14 +8896,6 @@
    },
    {
     "name": "Madoc of Valor",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 804",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Saint Madoc",
     "type": "title",
     "ch": 1060,
     "basis": "arc_end",
@@ -9403,13 +9068,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1702",
     "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Ascended Mercy of the Dagonet clan",
-    "type": "title",
-    "ch": 1702,
-    "basis": "cited",
-    "loc": "Chapter 1702"
    },
    {
     "name": "Mercy",
@@ -9593,14 +9251,6 @@
    {
     "name": "Mongrel",
     "type": "primary"
-   },
-   {
-    "name": "Lord Mongrel",
-    "type": "alias",
-    "ch": 406,
-    "basis": "cited",
-    "loc": "Chapter 406",
-    "src": "fandom"
    }
   ],
   "states": {
@@ -9831,14 +9481,6 @@
     "ch": 2899,
     "basis": "cited",
     "loc": "Chapter 2899",
-    "src": "fandom"
-   },
-   {
-    "name": "Prince Mordret",
-    "type": "title",
-    "ch": 438,
-    "basis": "cited",
-    "loc": "Chapter 438",
     "src": "fandom"
    },
    {
@@ -10256,23 +9898,7 @@
     "src": "fandom"
    },
    {
-    "name": "Ascended Morgan",
-    "type": "title",
-    "ch": 545,
-    "basis": "cited",
-    "loc": "Chapter 545",
-    "src": "fandom"
-   },
-   {
     "name": "Sword Sisters",
-    "type": "title",
-    "ch": 1603,
-    "basis": "cited",
-    "loc": "Chapter 1603",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Morgan",
     "type": "title",
     "ch": 1603,
     "basis": "cited",
@@ -10455,14 +10081,6 @@
    {
     "name": "Morrow",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Morrow",
-    "type": "title",
-    "ch": 1230,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1143",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -10531,27 +10149,6 @@
    {
     "name": "Naeve",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Naeve of the House of Night",
-    "type": "title",
-    "ch": 831,
-    "basis": "cited",
-    "loc": "Chapter 831"
-   },
-   {
-    "name": "Master Naeve of the House of Night",
-    "type": "title",
-    "ch": 979,
-    "basis": "cited",
-    "loc": "Chapter 979"
-   },
-   {
-    "name": "Saint Naeve of the House of Night",
-    "type": "title",
-    "ch": 1728,
-    "basis": "cited",
-    "loc": "Chapter 1728"
    }
   ],
   "states": {
@@ -10820,23 +10417,6 @@
     "loc": "Chapter 353"
    },
    {
-    "name": "Lady Nephis",
-    "type": "alias",
-    "ch": 95,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 24",
-    "review": "The source gives this value without a chapter reference.",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Nephis",
-    "type": "alias",
-    "ch": 157,
-    "basis": "cited",
-    "loc": "Chapter 157",
-    "src": "fandom"
-   },
-   {
     "name": "Neph",
     "type": "alias",
     "ch": 35,
@@ -10858,14 +10438,6 @@
     "ch": 2190,
     "basis": "cited",
     "loc": "Chapter 2190",
-    "src": "fandom"
-   },
-   {
-    "name": "Lady Changing Star of the Immortal Flame clan",
-    "type": "title",
-    "ch": 802,
-    "basis": "cited",
-    "loc": "Chapter 802",
     "src": "fandom"
    },
    {
@@ -11056,8 +10628,8 @@
     "s": "biography",
     "b": "She rescues Cassie from the darkness of the Forgotten Shore for no reason except that she wants to. With Sunny they become a cohort.",
     "t": "Labyrinth",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "ch": 43,
+    "loc": "Chapter 43"
    },
    {
     "s": "biography",
@@ -11140,8 +10712,8 @@
    {
     "type": "friend_of",
     "to": "cassia",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "ch": 43,
+    "loc": "Chapter 43"
    },
    {
     "type": "leads",
@@ -12340,13 +11912,6 @@
     "ch": 1930,
     "basis": "cited",
     "loc": "Chapter 1930"
-   },
-   {
-    "name": "Master Orum",
-    "type": "title",
-    "ch": 1928,
-    "basis": "cited",
-    "loc": "Chapter 1928"
    }
   ],
   "states": {
@@ -12494,14 +12059,6 @@
      "loc": "First appearance in chapter 288",
      "review": "The source gives this value without a chapter reference."
     }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 333,
-     "basis": "cited",
-     "loc": "Chapter 333"
-    }
    ]
   },
   "facts": [
@@ -12552,13 +12109,6 @@
    {
     "name": "Pierce",
     "type": "primary"
-   },
-   {
-    "name": "Sir Pierce",
-    "type": "title",
-    "ch": 563,
-    "basis": "cited",
-    "loc": "Chapter 563"
    }
   ],
   "states": {
@@ -12771,14 +12321,6 @@
    {
     "name": "Quentin",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Quentin",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -12812,14 +12354,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 822",
      "review": "The source gives this value without a chapter reference."
-    }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 1002,
-     "basis": "cited",
-     "loc": "Chapter 1002"
     }
    ]
   },
@@ -13143,14 +12677,6 @@
     "ch": 815,
     "basis": "cited",
     "loc": "Chapter 815"
-   },
-   {
-    "name": "Master Randall",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -13656,13 +13182,6 @@
     "ch": 1852,
     "basis": "cited",
     "loc": "Chapter 1852"
-   },
-   {
-    "name": "Saint Rivalen of Aegis Rose",
-    "type": "title",
-    "ch": 1852,
-    "basis": "cited",
-    "loc": "Chapter 1852"
    }
   ],
   "states": {
@@ -13736,27 +13255,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 381",
     "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Master Roan",
-    "type": "title",
-    "ch": 381,
-    "basis": "cited",
-    "loc": "Chapter 381"
-   },
-   {
-    "name": "Ascended Roan of the White Feather clan",
-    "type": "title",
-    "ch": 381,
-    "basis": "cited",
-    "loc": "Chapter 381"
-   },
-   {
-    "name": "Saint Roan",
-    "type": "title",
-    "ch": 1606,
-    "basis": "cited",
-    "loc": "Chapter 1606"
    }
   ],
   "states": {
@@ -13846,20 +13344,6 @@
    {
     "name": "Rock",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Rock",
-    "type": "title",
-    "ch": 22,
-    "basis": "cited",
-    "loc": "Chapter 22"
-   },
-   {
-    "name": "Master Rock",
-    "type": "title",
-    "ch": 1596,
-    "basis": "cited",
-    "loc": "Chapter 1596"
    }
   ],
   "states": {
@@ -13927,13 +13411,6 @@
    {
     "name": "Sagramore",
     "type": "primary"
-   },
-   {
-    "name": "Saint Sagramore",
-    "type": "title",
-    "ch": 1891,
-    "basis": "cited",
-    "loc": "Chapter 1891"
    }
   ],
   "states": {
@@ -14070,14 +13547,6 @@
    {
     "name": "Samara",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Samara",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 822",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -14313,13 +13782,6 @@
    {
     "name": "Sean",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Sean",
-    "type": "title",
-    "ch": 1717,
-    "basis": "cited",
-    "loc": "Chapter 1717"
    }
   ],
   "states": {
@@ -14487,22 +13949,6 @@
     "ch": 364,
     "basis": "cited",
     "loc": "Chapter 364",
-    "src": "fandom"
-   },
-   {
-    "name": "Ascended Seishan",
-    "type": "title",
-    "ch": 1102,
-    "basis": "cited",
-    "loc": "Chapter 1102",
-    "src": "fandom"
-   },
-   {
-    "name": "Saint Seishan",
-    "type": "title",
-    "ch": 1603,
-    "basis": "cited",
-    "loc": "Chapter 1603",
     "src": "fandom"
    },
    {
@@ -15415,13 +14861,6 @@
    {
     "name": "Skif",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Skif",
-    "type": "title",
-    "ch": 1717,
-    "basis": "cited",
-    "loc": "Chapter 1717"
    }
   ],
   "states": {
@@ -15584,13 +15023,6 @@
    {
     "name": "Snow",
     "type": "primary"
-   },
-   {
-    "name": "Master Snow",
-    "type": "title",
-    "ch": 2046,
-    "basis": "cited",
-    "loc": "Chapter 2046"
    },
    {
     "name": "Forgemaster Snow",
@@ -15826,13 +15258,6 @@
     "ch": 2012,
     "basis": "cited",
     "loc": "Chapter 2012"
-   },
-   {
-    "name": "Saint Song Eunbin",
-    "type": "title",
-    "ch": 1629,
-    "basis": "cited",
-    "loc": "Chapter 1629"
    },
    {
     "name": "Logistical overlord of the Western Reach of the Human Domain",
@@ -16296,14 +15721,6 @@
      "loc": "First appearance in chapter 172",
      "review": "The source gives this value without a chapter reference."
     }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 333,
-     "basis": "cited",
-     "loc": "Chapter 333"
-    }
    ]
   },
   "facts": [
@@ -16675,22 +16092,6 @@
     "src": "fandom"
    },
    {
-    "name": "Sleeper Sunless",
-    "type": "title",
-    "ch": 17,
-    "basis": "cited",
-    "loc": "Chapter 17",
-    "src": "fandom"
-   },
-   {
-    "name": "Awakened Sunless",
-    "type": "title",
-    "ch": 355,
-    "basis": "cited",
-    "loc": "Chapter 355",
-    "src": "fandom"
-   },
-   {
     "name": "Captain Sunless",
     "type": "title",
     "ch": 95,
@@ -16933,10 +16334,10 @@
    },
    {
     "s": "biography",
-    "b": "He wakes in the drowned Labyrinth of the Forgotten Shore and meets Nephis and Cassie. Learning to rely on them is harder for him than learning to fight.",
-    "t": "The way west",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "b": "He crosses the drowned Labyrinth of the Forgotten Shore with Nephis and Cassie. Learning to rely on them is harder for him than learning to fight.",
+    "t": "The Labyrinth",
+    "ch": 43,
+    "loc": "Chapter 43"
    },
    {
     "s": "biography",
@@ -16974,10 +16375,17 @@
    },
    {
     "s": "biography",
-    "b": "He refuses the great clans and leads a cohort of Irregulars through the evacuation of the south. The fall of Falcon Scott takes almost all of them.",
+    "b": "He leads a cohort of Irregulars through the evacuation of the south and earns a name that soldiers repeat to each other.",
     "t": "The Devil of Antarctica",
-    "ch": 1000,
-    "loc": "Chapter 1000"
+    "ch": 871,
+    "loc": "Chapter 871"
+   },
+   {
+    "s": "biography",
+    "b": "Belle, Dorn and Samara freeze to death in the domain of the Winter Beast. He could not protect them.",
+    "t": "The cold",
+    "ch": 1059,
+    "loc": "Chapter 1059"
    },
    {
     "s": "overview",
@@ -17022,24 +16430,30 @@
    },
    {
     "s": "biography",
-    "b": "The road to defeating the Dreamspawn leads him into the real Tomb of Ariel, where he regains the fate that was stolen from him.",
+    "b": "In the real Tomb of Ariel he kills the Vile Thieving Bird and takes back the fate it had stolen. The Spell greets him by his True Name.",
     "t": "Fate restored",
-    "ch": 2987,
-    "loc": "Chapter 2987"
+    "ch": 2977,
+    "loc": "Chapter 2977"
    }
   ],
   "links": [
    {
     "type": "friend_of",
     "to": "cassia",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "ch": 43,
+    "loc": "Chapter 43"
    },
    {
     "type": "friend_of",
     "to": "nephis",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "ch": 43,
+    "loc": "Chapter 43"
+   },
+   {
+    "type": "killed",
+    "to": "vile-thieving-bird",
+    "ch": 2976,
+    "loc": "Chapter 2976"
    },
    {
     "type": "serves",
@@ -17470,13 +16884,6 @@
     "ch": 80,
     "basis": "cited",
     "loc": "Chapter 80"
-   },
-   {
-    "to": "vile-thieving-bird",
-    "type": "killed",
-    "ch": 2976,
-    "basis": "cited",
-    "loc": "Chapter 2976"
    },
    {
     "to": "wormvine",
@@ -18179,25 +17586,11 @@
     "loc": "Chapter 1677"
    },
    {
-    "name": "Lady Tamar",
-    "type": "title",
-    "ch": 1779,
-    "basis": "cited",
-    "loc": "Chapter 1779"
-   },
-   {
     "name": "Lady of Sorrow",
     "type": "title",
     "ch": 2291,
     "basis": "cited",
     "loc": "Chapter 2291"
-   },
-   {
-    "name": "Saint Tamar",
-    "type": "title",
-    "ch": 3206,
-    "basis": "cited",
-    "loc": "Chapter 3206"
    }
   ],
   "states": {
@@ -18421,20 +17814,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1605",
     "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Awakened Telle",
-    "type": "title",
-    "ch": 1605,
-    "basis": "cited",
-    "loc": "Chapter 1605"
-   },
-   {
-    "name": "Lady Telle of the White Feather",
-    "type": "title",
-    "ch": 1606,
-    "basis": "cited",
-    "loc": "Chapter 1606"
    }
   ],
   "states": {
@@ -18742,13 +18121,6 @@
     "basis": "arc_end",
     "loc": "First appearance in chapter 1702",
     "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "name": "Ascended Tristan of the Aegis Rose clan",
-    "type": "title",
-    "ch": 1702,
-    "basis": "cited",
-    "loc": "Chapter 1702"
    }
   ],
   "states": {
@@ -18809,14 +18181,6 @@
    {
     "name": "Typhaon",
     "type": "primary"
-   },
-   {
-    "name": "Saint Typhaon",
-    "type": "title",
-    "ch": 2260,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1985",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -19095,14 +18459,6 @@
    {
     "name": "Verne",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Verne",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 876",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -19635,13 +18991,6 @@
    {
     "name": "Welthe",
     "type": "primary"
-   },
-   {
-    "name": "Lady Welthe",
-    "type": "title",
-    "ch": 563,
-    "basis": "cited",
-    "loc": "Chapter 563"
    }
   ],
   "states": {
@@ -19668,14 +19017,6 @@
      "basis": "arc_end",
      "loc": "First appearance in chapter 565",
      "review": "The source gives this value without a chapter reference."
-    }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 587,
-     "basis": "cited",
-     "loc": "Chapter 587"
     }
    ]
   },
@@ -19903,14 +19244,6 @@
    {
     "name": "Winter",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Winter",
-    "type": "title",
-    "ch": 1060,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 815",
-    "review": "The source gives this value without a chapter reference."
    }
   ],
   "states": {
@@ -19994,13 +19327,6 @@
    {
     "name": "Xu",
     "type": "primary"
-   },
-   {
-    "name": "Ascended Xu",
-    "type": "title",
-    "ch": 1208,
-    "basis": "cited",
-    "loc": "Chapter 1208"
    }
   ],
   "states": {
@@ -20069,13 +19395,6 @@
    {
     "name": "Yutra",
     "type": "primary"
-   },
-   {
-    "name": "Awakened Yutra",
-    "type": "title",
-    "ch": 2734,
-    "basis": "cited",
-    "loc": "Chapter 2734"
    }
   ],
   "states": {

@@ -346,7 +346,7 @@ capability 2574 Her flame can be divided freely between many targets or gathered
 = type 1124 Ascended Ability
 = rank 1124 Ascended
 overview 1124 The Ascended Ability of Nephis is passive and very rare for its kind.
-capability 1262 It makes her soul immune to Corruption, which even a daemon could not claim.
+capability 1259 It makes her soul immune to Corruption, which even a daemon could not claim.
 
 @ ability memory-of-light 1525 "Memory of Light" page="Memory of Light"
 = type 1525 Aspect Legacy

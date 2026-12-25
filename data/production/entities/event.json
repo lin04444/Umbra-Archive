@@ -2441,10 +2441,10 @@
  {
   "kind": "event",
   "id": "three-against-the-labyrinth",
-  "ch": 95,
+  "ch": 43,
   "basis": "cited",
   "src": "umbra",
-  "loc": "Chapter 95",
+  "loc": "Chapter 43",
   "names": [
    {
     "name": "Three against the Labyrinth",
@@ -2456,23 +2456,23 @@
    {
     "s": "overview",
     "b": "Sunny, Nephis and Cassie decide to cross the crimson Labyrinth together, toward a castle that one of them has only dreamed of.",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "ch": 43,
+    "loc": "Chapter 43"
    }
   ],
   "links": [
    {
     "type": "took_place_at",
     "to": "forgotten-shore",
-    "ch": 95,
-    "loc": "Chapter 95"
+    "ch": 43,
+    "loc": "Chapter 43"
    }
   ],
   "event": {
    "lane": "story",
-   "start": 95,
-   "end": 126,
-   "order": 95,
+   "start": 43,
+   "end": 95,
+   "order": 43,
    "certainty": "certain"
   }
  },

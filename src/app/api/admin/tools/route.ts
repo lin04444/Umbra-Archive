@@ -25,7 +25,7 @@ export const POST = route(z.discriminatedUnion("action", [
     if (b.chapter === null) jar.delete(PREVIEW_COOKIE);
     else jar.set(PREVIEW_COOKIE, String(b.chapter), { httpOnly: true, sameSite: "lax", path: "/" });
   } else if (b.action === "place") {
-    const { action: _, ...row } = b;
+    const { action: _, ...rest } = b, row = { ...rest, edited: true }; // later imports leave a moved marker alone
     await sql`insert into map_placements ${sql(row)} on conflict (entity_id) do update set ${sql(row)}`;
   } else if (b.action === "event") {
     const { action: _, ...row } = b;

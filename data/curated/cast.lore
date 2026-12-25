@@ -21,23 +21,25 @@ overview 355-1593 A survivor of the Forgotten Shore and bearer of a Divine Aspec
 overview 1593-2252 A Saint whom the whole world has forgotten. He lives several lives at once, and nobody he loves knows his name.
 overview 2252 A Supreme who is officially dead, ruler of a legion of shadows and of a kingdom he keeps in secret.
 biography 14 First Nightmare | Cast as a temple slave in a doomed caravan, Sunny outlives soldiers and monsters through patience and deceit. The Spell remarks on his treachery and rewards him far beyond expectation.
-biography 95 The way west | He wakes in the drowned Labyrinth of the Forgotten Shore and meets Nephis and Cassie. Learning to rely on them is harder for him than learning to fight.
+biography 43 The Labyrinth | He crosses the drowned Labyrinth of the Forgotten Shore with Nephis and Cassie. Learning to rely on them is harder for him than learning to fight.
 biography 161 The Dark City | In the outer settlement he kills a man to protect his secret and leaves the group. He spends months alone among the ruins and comes close to losing his mind.
 biography 350 A choice taken away | At the foot of the Gateway, Nephis uses his True Name and orders him to go home without her. She saves him, and proves that he can be commanded.
 biography 601 The Chained Isles | Now independent and wealthy, he hunts coins and secrets under two skies, finds his lost sister and prepares for a Second Nightmare.
-biography 1000 The Devil of Antarctica | He refuses the great clans and leads a cohort of Irregulars through the evacuation of the south. The fall of Falcon Scott takes almost all of them.
+biography 871 The Devil of Antarctica | He leads a cohort of Irregulars through the evacuation of the south and earns a name that soldiers repeat to each other.
+biography 1059 The cold | Belle, Dorn and Samara freeze to death in the domain of the Winter Beast. He could not protect them.
 biography 1593 Forgotten | At the end of the Third Nightmare the Vile Thieving Bird tears his fate out of him. He is free of every chain and erased from every memory.
 biography 1758 Four years alone | Cut off from the Spell, he teaches himself what it once did for him, wanders the Dream Realm for three years and comes back to open a small café.
 biography 2247 Supremacy | Losing to the King of Swords, he understands that the last step is to choose his own death. He drives a blade into his heart and returns as a Supreme.
 biography 2573 Weaver’s heir | He travels after the remaining pieces of Weaver’s lineage, through a daemon’s game, an imagined city and a city of the undying.
-biography 2987 Fate restored | The road to defeating the Dreamspawn leads him into the real Tomb of Ariel, where he regains the fate that was stolen from him.
+biography 2977 Fate restored | In the real Tomb of Ariel he kills the Vile Thieving Bird and takes back the fate it had stolen. The Spell greets him by his True Name.
 appearance 1 Small, pale and underfed, with dark hair and dark eyes that miss very little.
 aspect 15 Shadow Slave | A Divine Aspect left behind by a dead god. It gives him power over shadows, and it makes him a slave in waiting: whoever speaks his True Name aloud becomes his master.
 flaw 17 Clear Conscience | He cannot lie. When someone asks him a question, he must answer, and only truthfully. He becomes an expert at misleading people with the truth.
 soul 34 He gains nothing from soul shards. His strength grows only from fragments of shadow, taken from the enemies he kills himself.
 soul 352 His soul can hold more than one core, so he climbs the classes of a Nightmare Creature: Beast, Monster, Demon and onward.
-> friend_of cassia 95
-> friend_of nephis 95
+> friend_of cassia 43
+> friend_of nephis 43
+> killed vile-thieving-bird 2976
 > serves nephis 350-1589 Bound by his True Name through the Shadow Bond.
 > sibling_of rain 166
 > mentor_of rain 530
@@ -88,7 +90,7 @@ overview 24-350 The last daughter of a famous clan. She speaks little, fights be
 overview 350-772 Lost in the Dream Realm. She killed the ruler of the Crimson Spire and stayed behind so that others could go home.
 overview 772-2248 She walks out of the Dream Realm after two years alone, stronger and harder to reach, with a single goal: to end the Spell and those who profit from it.
 overview 2248 The Sovereign whose Domain lives in people’s hopes. Under her, humanity is one realm for the first time.
-biography 95 Labyrinth | She rescues Cassie from the darkness of the Forgotten Shore for no reason except that she wants to. With Sunny they become a cohort.
+biography 43 Labyrinth | She rescues Cassie from the darkness of the Forgotten Shore for no reason except that she wants to. With Sunny they become a cohort.
 biography 296 The duel | She challenges the Bright Lord before the whole castle and wins it at a terrible price.
 biography 343 The last gate | The Spire needs someone to remain inside it, so only one person can leave. She has already decided who that will be.
 biography 772 Two years alone | She crosses the ruins, a white desert and the edge of the Underworld without a companion, and conquers a Second Nightmare by herself.
@@ -98,7 +100,7 @@ biography 2250 Changing Star’s Domain | Reduced to a spark on the battlefield 
 appearance 24 Tall and composed, with silver hair and grey eyes in which white sparks appear when she calls her flame.
 aspect 353 Light Bringer | A Divine Aspect of flame that can restore as well as destroy. She is not immune to it, and every use hurts her as if she were burning.
 flaw 353 Pristine Soul | Using her power brings unbearable pain and wears away at her feelings. The more she burns, the less human she becomes.
-> friend_of cassia 95
+> friend_of cassia 43
 > leads dreamer-army 312
 > leads fire-keepers 469
 > member_of immortal-flame-clan 27
@@ -501,3 +503,4 @@ biography 532 The nameless amateur enters the Dream Tournament and becomes its m
 > associated_with sunny 392
 > participated_in fifth-annual-dream-tournament 532
 - links
+- status

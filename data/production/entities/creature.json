@@ -5355,14 +5355,6 @@
      "basis": "cited",
      "loc": "Chapter 1580"
     }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 2976,
-     "basis": "cited",
-     "loc": "Chapter 2976"
-    }
    ]
   },
   "facts": [
@@ -5432,14 +5424,6 @@
    "class": [
     {
      "v": "Devil",
-     "ch": 80,
-     "basis": "cited",
-     "loc": "Chapter 80"
-    }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
      "ch": 80,
      "basis": "cited",
      "loc": "Chapter 80"
@@ -5551,14 +5535,6 @@
      "ch": 2891,
      "basis": "cited",
      "loc": "Chapter 2891"
-    }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 2957,
-     "basis": "cited",
-     "loc": "Chapter 2957"
     }
    ]
   },

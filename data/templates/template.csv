@@ -1,0 +1,9 @@
+record,entity,key,value,chapter,until,basis,source,locator
+entity,example-person,character,Example Person,10,,cited,fandom,Chapter 10
+name,example-person,alias,Example Alias,25,,cited,fandom,Chapter 25
+state,example-person,rank,Dormant,10,40,cited,fandom,Chapter 10
+state,example-person,rank,Awakened,40,,cited,fandom,Chapter 40
+fact,example-person,overview,A short description in your own words that is true at chapter 10.,10,,cited,fandom,Chapter 10
+entity,example-place,location,Example Place,12,,cited,fandom,Chapter 12
+fact,example-place,overview,A place described in your own words.,12,,cited,fandom,Chapter 12
+link,example-person,located_in,example-place,12,,cited,fandom,Chapter 12

@@ -400,8 +400,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 165,
-   "y": 160,
+   "x": 150,
+   "y": 215,
    "layer": "landmark",
    "precision": "schematic"
   }
@@ -539,8 +539,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 632,
-   "y": 128,
+   "x": 618,
+   "y": 96,
    "layer": "settlement",
    "precision": "schematic"
   }
@@ -606,8 +606,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 590,
-   "y": 118,
+   "x": 570,
+   "y": 100,
    "layer": "settlement",
    "precision": "schematic"
   }
@@ -738,8 +738,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 598,
-   "y": 166,
+   "x": 572,
+   "y": 186,
    "layer": "historical",
    "precision": "schematic"
   }
@@ -933,8 +933,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 556,
-   "y": 138,
+   "x": 545,
+   "y": 140,
    "layer": "landmark",
    "precision": "schematic"
   }
@@ -1000,8 +1000,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 618,
-   "y": 150,
+   "x": 625,
+   "y": 132,
    "layer": "historical",
    "precision": "approximate"
   }
@@ -1312,8 +1312,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 345,
-   "y": 38,
+   "x": 990,
+   "y": 46,
    "layer": "natural",
    "precision": "schematic"
   }
@@ -1502,8 +1502,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 120,
-   "y": 40,
+   "x": 765,
+   "y": 60,
    "layer": "settlement",
    "precision": "schematic"
   }
@@ -1829,8 +1829,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 420,
-   "y": 424,
+   "x": 400,
+   "y": 432,
    "layer": "natural",
    "precision": "schematic"
   }
@@ -1870,8 +1870,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 190,
-   "y": 60,
+   "x": 860,
+   "y": 86,
    "layer": "natural",
    "precision": "schematic"
   }
@@ -2031,8 +2031,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 905,
-   "y": 322,
+   "x": 935,
+   "y": 325,
    "layer": "historical",
    "precision": "schematic"
   }
@@ -2205,8 +2205,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 905,
-   "y": 345,
+   "x": 935,
+   "y": 350,
    "layer": "territory",
    "precision": "schematic",
    "r": 62
@@ -2673,8 +2673,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 190,
-   "y": 180,
+   "x": 180,
+   "y": 225,
    "layer": "region",
    "precision": "schematic",
    "r": 85
@@ -2910,8 +2910,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 880,
-   "y": 355,
+   "x": 905,
+   "y": 360,
    "layer": "historical",
    "precision": "schematic"
   }
@@ -3114,7 +3114,7 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 640,
+   "x": 612,
    "y": 168,
    "layer": "historical",
    "precision": "schematic"
@@ -3392,8 +3392,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 70,
-   "y": 66,
+   "x": 720,
+   "y": 96,
    "layer": "natural",
    "precision": "schematic"
   }
@@ -3493,8 +3493,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 500,
-   "y": 400,
+   "x": 512,
+   "y": 410,
    "layer": "natural",
    "precision": "schematic"
   }
@@ -3756,8 +3756,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 930,
-   "y": 368,
+   "x": 960,
+   "y": 378,
    "layer": "historical",
    "precision": "schematic"
   }
@@ -3815,8 +3815,8 @@
   ],
   "map": {
    "map": "dream-realm",
-   "x": 140,
-   "y": 72,
+   "x": 790,
+   "y": 112,
    "layer": "historical",
    "precision": "schematic"
   }
@@ -3963,8 +3963,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 250,
-   "y": 40,
+   "x": 905,
+   "y": 52,
    "layer": "settlement",
    "precision": "schematic"
   }
@@ -4138,8 +4138,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 300,
-   "y": 62,
+   "x": 955,
+   "y": 80,
    "layer": "settlement",
    "precision": "schematic"
   }
@@ -4206,8 +4206,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 165,
-   "y": 32,
+   "x": 820,
+   "y": 40,
    "layer": "settlement",
    "precision": "schematic"
   }
@@ -4319,8 +4319,8 @@
   "links": [],
   "map": {
    "map": "dream-realm",
-   "x": 222,
-   "y": 78,
+   "x": 885,
+   "y": 120,
    "layer": "natural",
    "precision": "schematic"
   }

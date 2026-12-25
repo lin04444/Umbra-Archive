@@ -13,7 +13,7 @@ export function FactionMap({ factions, links }: { factions: { id: string; slug: 
   const [on, setOn] = useState(ring[0]?.id);
   const current = ring.find((f) => f.id === on);
   if (!current) return null;
-  const pos = new Map(ring.map((f, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / ring.length; return [f.id, [Math.round(300 + 205 * Math.cos(a)), Math.round(210 + 145 * Math.sin(a))]]; }));
+  const pos = new Map(ring.map((f, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / ring.length; return [f.id, [Math.round(320 + 160 * Math.cos(a)), Math.round(210 + 145 * Math.sin(a))]]; }));
   const people = links.filter((l) => l.ak === "character" && l.to_id === on);
   const by = (t: string[]) => people.filter((p) => t.includes(p.type));
   const stands = between.filter((l) => l.from_id === on || l.to_id === on);
@@ -21,13 +21,13 @@ export function FactionMap({ factions, links }: { factions: { id: string; slug: 
   const levels = [["Leads", heads], ["Members", by(["member_of"]).filter((m) => !heads.some((l) => l.from_id === m.from_id))], ["Others", people.filter((p) => !["leads", "founded", "member_of"].includes(p.type))]] as const;
   return (
     <section className="panel mb-8 grid lg:grid-cols-[1.25fr_1fr]" aria-label="Faction relationships">
-      <svg viewBox="0 0 600 420" className="w-full" role="group" aria-label="Relationship diagram">
+      <svg viewBox="0 0 640 420" className="w-full" role="group" aria-label="Relationship diagram">
         {between.filter((l) => pos.has(l.from_id) && pos.has(l.to_id)).map((l, i) => { const [x1, y1] = pos.get(l.from_id)!, [x2, y2] = pos.get(l.to_id)!, hot = l.from_id === on || l.to_id === on;
-          return <path key={i} d={`M${x1} ${y1}Q300 210 ${x2} ${y2}`} fill="none" stroke={TONE[l.type] ?? "#9699a5"} strokeWidth={hot ? 1.8 : 0.8} strokeOpacity={hot ? 0.95 : 0.28} strokeDasharray={l.type === "opposed_to" ? "5 4" : undefined} />; })}
-        {ring.map((f) => { const [x, y] = pos.get(f.id)!, sel = f.id === on;
+          return <path key={i} d={`M${x1} ${y1}Q320 210 ${x2} ${y2}`} fill="none" stroke={TONE[l.type] ?? "#9699a5"} strokeWidth={hot ? 1.8 : 0.8} strokeOpacity={hot ? 0.95 : 0.28} strokeDasharray={l.type === "opposed_to" ? "5 4" : undefined} />; })}
+        {ring.map((f) => { const [x, y] = pos.get(f.id)!, sel = f.id === on, side = Math.abs(x - 320) < 30 ? 0 : Math.sign(x - 320);
           return <g key={f.id} role="button" tabIndex={0} aria-pressed={sel} aria-label={f.name} className="cursor-pointer" onClick={() => setOn(f.id)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOn(f.id); } }}>
             <circle cx={x} cy={y} r="24" fill="transparent" /><circle cx={x} cy={y} r={sel ? 11 : 7} fill={sel ? "var(--gold)" : "var(--raised)"} stroke="var(--gold)" strokeWidth="1.2" />
-            <text x={x} y={y + (y > 210 ? 28 : -19)} textAnchor="middle" fontSize="12.5" fill={sel ? "var(--ink)" : "var(--mute)"}>{f.name}</text></g>; })}
+            <text x={x + side * 18} y={side ? y + 4 : y + (y > 210 ? 28 : -19)} textAnchor={side ? (side > 0 ? "start" : "end") : "middle"} fontSize="12.5" fill={sel ? "var(--ink)" : "var(--mute)"}>{f.name}</text></g>; })}
       </svg>
       <div className="border-t border-line p-5 lg:border-l lg:border-t-0">
         <h2 className="font-serif text-2xl"><Link href={`/archive/${current.slug}`} className="hover:underline underline-offset-4">{current.name}</Link></h2>
