@@ -12,7 +12,7 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ f
   }));
   return (
     <>
-      <PageHead title="Knowledge Graph">Start from one entry and open outwards. Double-click a node to expand it.</PageHead>
+      <PageHead title="Knowledge Graph">Start from one entry and open outwards. Select a node to see its links, or double-click it to expand.</PageHead>
       {data.edges.length ? <GraphLoader nodes={[...data.nodes]} edges={[...data.edges]} focus={focus} /> : <Empty title="No connections yet">Nothing you know so far is connected.</Empty>}
     </>
   );

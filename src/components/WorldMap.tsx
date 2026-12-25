@@ -55,10 +55,16 @@ export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties
   const px = view.w / size; // keeps labels the same size on screen
 
   // Labels that would cover another label wait until the reader zooms in or selects the place.
-  const labelled = new Set<string>(), taken: number[][] = shown.filter((p) => p.radius).map((p) => { const w = p.name.length * px * 4.4, y = p.y - p.radius! * 0.78 + px * 20; return [p.x - w, y - px * 10, p.x + w, y + px * 10]; });
+  const labelled = new Set<string>(), taken: number[][] = [], big = size < 600 ? 14 : 19, mk = px * (size < 600 ? 3.2 : 5);
+  const covered = (b: number[]) => taken.some((t) => b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1]);
+  for (const p of shown.filter((p) => p.radius).sort((a, b) => Number(b.id === on?.id) - Number(a.id === on?.id) || b.radius! - a.radius!)) {
+    const w = p.name.length * px * big * 0.23, y = p.y - p.radius! * 0.78 + px * big, b = [p.x - w, y - px * big * 0.5, p.x + w, y + px * big * 0.5];
+    if (p.id !== on?.id && covered(b)) continue;
+    taken.push(b); labelled.add(p.id);
+  }
   for (const p of shown.filter((p) => !p.radius).sort((a, b) => Number(b.id === on?.id) - Number(a.id === on?.id) || Number(b.layer === "settlement") - Number(a.layer === "settlement"))) {
     const w = p.name.length * px * 3.4, b = [p.x - w, p.y + px * 12, p.x + w, p.y + px * 28];
-    if (p.id !== on?.id && taken.some((t) => b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1])) continue;
+    if (p.id !== on?.id && covered(b)) continue;
     taken.push(b); labelled.add(p.id);
   }
 
@@ -82,14 +88,14 @@ export function WorldMap({ places, ties, start, limit }: { places: Place[]; ties
         </defs>
         <rect x="-1500" y="-1500" width="4000" height="4000" fill="url(#wm-grid)" /><circle cx="500" cy="320" r="560" fill="url(#wm-glow)" />
         {shown.filter((p) => p.radius).map((p) => { const c = LAYERS[p.layer][1]; return (
-          <g key={p.id} className="cursor-pointer" onClick={() => moved.current < 7 && setOn(p)}>
+          <g key={p.id} role="button" tabIndex={0} aria-label={p.name} aria-pressed={on?.id === p.id} className="cursor-pointer" onClick={() => moved.current < 7 && setOn(p)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOn(p); } }}>
             <path d={blob(p)} fill={c} fillOpacity={on?.id === p.id ? 0.2 : 0.1} stroke={c} strokeOpacity="0.55" strokeWidth={px * 1.3} strokeDasharray={p.precision === "confirmed" ? undefined : `${px * 6} ${px * 5}`} filter="url(#wm-rough)" />
-            <text x={p.x} y={p.y - p.radius! * 0.78 + px * 26} textAnchor="middle" fontSize={px * 19} fill={c} style={{ fontFamily: "var(--font-serif)" }}>{p.name}</text></g>); })}
+            {labelled.has(p.id) && <text x={p.x} y={p.y - p.radius! * 0.78 + px * big * 1.35} textAnchor="middle" fontSize={px * big} fill={c} style={{ fontFamily: "var(--font-serif)" }}>{p.name}</text>}</g>); })}
         {lines && ties.map((t, i) => { const a = shown.find((p) => p.id === t.a), b = shown.find((p) => p.id === t.b); return a && b && !b.radius && !a.radius ? <line key={i} x1={a.x} y1={a.y} x2={b.x} y2={b.y} stroke="var(--silver)" strokeOpacity={on && (on.id === a.id || on.id === b.id) ? 0.7 : 0.2} strokeWidth={px} /> : null; })}
         {shown.filter((p) => !p.radius).map((p) => { const c = LAYERS[p.layer][1], sel = on?.id === p.id; return (
           <g key={p.id} role="button" tabIndex={0} aria-label={p.name} aria-pressed={sel} className="cursor-pointer" onClick={() => moved.current < 7 && setOn(p)} onKeyDown={(e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); setOn(p); } }}>
             <circle cx={p.x} cy={p.y} r={px * 20} fill="transparent" />{sel && <circle cx={p.x} cy={p.y} r={px * 14} fill="none" stroke={c} strokeWidth={px} />}
-            <rect x={p.x - px * 5} y={p.y - px * 5} width={px * 10} height={px * 10} transform={`rotate(45 ${p.x} ${p.y})`} fill={sel ? c : "var(--abyss)"} stroke={c} strokeWidth={px * 1.6} />
+            <rect x={p.x - mk} y={p.y - mk} width={mk * 2} height={mk * 2} transform={`rotate(45 ${p.x} ${p.y})`} fill={sel ? c : "var(--abyss)"} stroke={c} strokeWidth={px * 1.6} />
             {labelled.has(p.id) && <text x={p.x} y={p.y + px * 23} textAnchor="middle" fontSize={px * 12.5} fill="var(--ink)" stroke="var(--abyss)" strokeWidth={px * 3} paintOrder="stroke">{p.name}</text>}</g>); })}
       </svg>
       <div className="glass absolute left-3 top-3 w-[min(17rem,calc(100%-5rem))] rounded-2xl p-3">
