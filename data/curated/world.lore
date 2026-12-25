@@ -3,8 +3,7 @@
 overview 30 A grey wasteland covered by a maze of blood-red coral. At night a black sea rises over it, and whatever cannot climb is taken by the water.
 history 54 Ruined statues of seven heroes stand above the coral. They once fought to bring light to this land.
 description 129 Sleepers who arrive here cannot leave. For years nobody has returned from this region.
-description 178 It lies far away from every known human Citadel, unlike any other region.
-significance 350 The Dreamer Army breaks the curse of the red spire, and hundreds of people go home in one night.
+significance 350 The Dreamer Army breaks the curse of the red spire, and about a hundred survivors go home.
 % dream-realm 560 105 region approximate
 
 @ location chained-isles 378 "Chained Isles" page="Chained Isles" featured
@@ -122,3 +121,9 @@ overview 1592 A hungry treasure chest turned into a charming cottage. It is the 
 ~ alias 2131 Slayer
 = form 2131 Shadow
 overview 2131 A murderous archer from the realm of the dead whom Sunny defeats and makes into a Shadow. She would rather kill him.
+
+@ creature dread-lord 1309 "Dread Lord" page="Dread Lord"
+overview 1309-1506 One of the Six Plagues, whom all the Defiled obey. Nobody who faced him has lived to describe him.
+overview 1506 A dragon as large as a mountain range, with porcelain fangs and a madness that fills the air around him.
+~ alias 1590? Hideous Ruler of the Empty Sky
+- names

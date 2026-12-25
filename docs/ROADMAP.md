@@ -13,7 +13,7 @@
 ## Next, by value to readers
 
 1. **Check chapters against the novel.** Someone with the book should confirm thresholds, starting with the main cast and deaths.
-2. **Clear the review queue.** 526 records mostly lack one number: the chapter.
+2. **Clear the review queue.** 525 records mostly lack one number: the chapter.
 3. **Chapter summaries.** The fields and pages exist; the text needs a reader to write it.
 4. **Ranks for minor characters.** 151 have none in the source.
 5. **More quiz questions** on Memories and factions.

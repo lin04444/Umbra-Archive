@@ -37,7 +37,8 @@
     "src": "umbra",
     "ch": 18,
     "basis": "cited",
-    "loc": "Chapter 18"
+    "loc": "Chapter 18",
+    "until": 762
    },
    {
     "s": "overview",
@@ -502,7 +503,8 @@
     "src": "umbra",
     "ch": 39,
     "basis": "cited",
-    "loc": "Chapter 39"
+    "loc": "Chapter 39",
+    "until": 127
    },
    {
     "s": "overview",
@@ -510,7 +512,8 @@
     "src": "umbra",
     "ch": 127,
     "basis": "cited",
-    "loc": "Chapter 127"
+    "loc": "Chapter 127",
+    "until": 314
    },
    {
     "s": "overview",
@@ -911,7 +914,8 @@
     "src": "umbra",
     "ch": 59,
     "basis": "cited",
-    "loc": "Chapter 59"
+    "loc": "Chapter 59",
+    "until": 150
    },
    {
     "s": "overview",
@@ -1053,7 +1057,8 @@
     "src": "umbra",
     "ch": 467,
     "basis": "cited",
-    "loc": "Chapter 467"
+    "loc": "Chapter 467",
+    "until": 635
    },
    {
     "s": "overview",
@@ -1609,14 +1614,8 @@
     "loc": "Chapter 129"
    },
    {
-    "s": "description",
-    "b": "It lies far away from every known human Citadel, unlike any other region.",
-    "ch": 178,
-    "loc": "Chapter 178"
-   },
-   {
     "s": "significance",
-    "b": "The Dreamer Army breaks the curse of the red spire, and hundreds of people go home in one night.",
+    "b": "The Dreamer Army breaks the curse of the red spire, and about a hundred survivors go home.",
     "ch": 350,
     "loc": "Chapter 350"
    }
@@ -1856,7 +1855,8 @@
     "src": "umbra",
     "ch": 923,
     "basis": "cited",
-    "loc": "Chapter 923"
+    "loc": "Chapter 923",
+    "until": 1335
    },
    {
     "s": "overview",
@@ -2132,7 +2132,8 @@
     "src": "umbra",
     "ch": 1246,
     "basis": "cited",
-    "loc": "Chapter 1246"
+    "loc": "Chapter 1246",
+    "until": 2303
    },
    {
     "s": "overview",
@@ -2585,7 +2586,8 @@
     "src": "umbra",
     "ch": 556,
     "basis": "cited",
-    "loc": "Chapter 556"
+    "loc": "Chapter 556",
+    "until": 565
    },
    {
     "s": "overview",
@@ -3432,7 +3434,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "Antarctica, home to nine hundred million people and the first quadrant humanity has to give up.",
+    "b": "Antarctica, home to nine hundred million people.",
     "src": "umbra",
     "ch": 754,
     "basis": "cited",
@@ -4309,11 +4311,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "An island inside a whirlpool of twisted time.",
+    "b": "An island on the Great River where Effie and Jet are trapped.",
     "src": "umbra",
     "ch": 1389,
     "basis": "cited",
-    "loc": "Chapter 1389"
+    "loc": "Chapter 1389",
+    "until": 1451
+   },
+   {
+    "s": "overview",
+    "b": "An island inside a whirlpool of twisted time.",
+    "src": "umbra",
+    "ch": 1451,
+    "basis": "cited",
+    "loc": "Chapter 1451"
    }
   ],
   "links": [],

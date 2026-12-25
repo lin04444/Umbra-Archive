@@ -88,7 +88,9 @@ export function check(d: DatasetInput, recs: Rec[], vocab: Vocabulary): Issue[] 
     if (next && a.chapter_end !== null && a.chapter_end + 1 < next.chapter_start) warn(a.id, "arc-gap", `Chapters ${a.chapter_end + 1}–${next.chapter_start - 1} belong to no volume.`);
   });
 
-  // Duplicate entries and duplicate prose
+  // Duplicate entries and duplicate prose. A text that takes over from another may repeat it.
+  type Span = { ch?: number; until?: number };
+  const apart = (a: Span, b: Span, start: number) => (a.until ?? Infinity) <= (b.ch ?? start) || (b.until ?? Infinity) <= (a.ch ?? start);
   const byName = new Map<string, string>();
   for (const e of d.entities)
     for (const n of e.names) {
@@ -101,7 +103,7 @@ export function check(d: DatasetInput, recs: Rec[], vocab: Vocabulary): Issue[] 
   for (const e of d.entities)
     for (let i = 0; i < e.facts.length; i++)
       for (let j = i + 1; j < e.facts.length; j++)
-        if (overlap(e.facts[i].b, e.facts[j].b) > 0.85) {
+        if (!apart(e.facts[i], e.facts[j], e.ch) && overlap(e.facts[i].b, e.facts[j].b) > 0.85) {
           const r = recs.find((r) => r.table === "facts" && r.owner === e.id && r.row.body === e.facts[j].b);
           if (r) review(r.id, "duplicate-fact", "Nearly repeats another fact of the same entry.");
         }

@@ -134,7 +134,7 @@ flaw 353 Pristine Soul | Using her power brings unbearable pain and wears away a
 overview 34-350 A gentle blind girl who should not have survived her first hour in the Dream Realm. What she lacks in sight she makes up for with visions.
 overview 350-2983 A seer who has learned that knowing the future does not mean being able to live with it. Her closest friendships carry the scars of one choice.
 overview 2983 The youngest of the old companions to reach Supremacy. Her Domain is memory itself.
-biography 44 The dream | On the way to the castle she has a vision full of symbols. She understands what it means before anyone else, and keeps it to herself.
+biography 44 The dream | On the way to the castle she has a vision full of symbols. Nobody can tell her what it means.
 biography 350 Betrayal | Afraid that Nephis will die, she gives away the secret of Sunny’s True Name. It saves one friend and enslaves the other.
 biography 469 The vigil | She becomes the nominal leader of the Fire Keepers and holds them together for the return of Changing Star.
 biography 1359 Dusk | In the Third Nightmare she wakes a year before her friends, in the role of a sybil, and has to keep a dying city afloat alone.
@@ -484,7 +484,8 @@ overview 2410 A huntress in deerskin who can take the shape of beasts. She is on
 - names
 
 @ character daeron 1279 "Daeron" page="Daeron"
-overview 1279 The king who led his people into the Tomb of Ariel after losing his realm. What became of him swims in the Great River.
+overview 1279-1289 A king of long ago, whose crown falls into Sunny’s hands.
+overview 1289 A king who led an army against the Defiled and lost it. Driven mad, he roamed the Great River for years, until he met Sunny.
 > parent_of wind-flower-saint 1449
 - names
 - species

@@ -32,6 +32,6 @@ Administrators can preview the site as of any chapter without touching their own
 ## Limits
 
 - The engine is as good as its chapter numbers, which come from the wiki.
-- The scan finds names, not hints. A sentence can foreshadow without naming anyone.
+- The scan finds names, not hints. A sentence can foreshadow without naming anyone, or describe something learned later. A comparison of every description with the dates of its cited passages found about a dozen such cases, now corrected; some may remain.
 - "Click to reveal" shows how many later records exist. Only strict mode hides that.
 - Community posts carry the chapter their author chose. Readers can report a wrong one and moderators can raise it.

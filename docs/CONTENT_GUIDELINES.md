@@ -33,7 +33,7 @@ Records edited in the admin area are never overwritten by an import. The same is
 
 ## Curated files
 
-`*.lore` describes whole entries. `*.notes` holds one overview per line (`id chapter text`). `relations.rel` holds dated relationships (`from type to chapter`). A `?` after a chapter marks a conservative threshold. The full syntax is at the top of `pipeline/lib/lore.ts`.
+`*.lore` describes whole entries. `*.notes` holds one overview per line (`id chapter text`); a later line for the same entry replaces the earlier one from its chapter on. `relations.rel` holds dated relationships (`from type to chapter`). A `?` after a chapter marks a conservative threshold. The full syntax is at the top of `pipeline/lib/lore.ts`.
 
 ## Upload formats
 

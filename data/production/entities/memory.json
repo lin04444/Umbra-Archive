@@ -87,8 +87,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1341.",
+    "b": "A Transcendent garment that bears Ananke’s name.",
     "src": "umbra",
+    "ch": 1341,
     "basis": "cited",
     "loc": "Chapter 1341"
    },
@@ -358,17 +359,10 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Roan’s arsenal in chapter 1840.",
+    "b": "A light silver vambrace from Sunny’s shop. It unfolds to protect its wearer even in a giant form.",
     "src": "umbra",
-    "ch": 1840,
-    "basis": "arc_end",
-    "loc": "Chapter 1606"
-   },
-   {
-    "s": "overview",
-    "b": "A Memory first seen in chapter 1606.",
-    "src": "umbra",
-    "until": 1840,
+    "ch": 1606,
+    "basis": "cited",
     "loc": "Chapter 1606"
    },
    {
@@ -927,8 +921,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Nephis’s arsenal in chapter 1343.",
+    "b": "A plain metal band with a single gem. It strengthens every Memory around it.",
     "src": "umbra",
+    "ch": 1343,
     "basis": "cited",
     "loc": "Chapter 1343"
    }
@@ -1157,14 +1152,6 @@
   "facts": [
    {
     "s": "overview",
-    "b": "One half of the pair of swords Sunny carries against the Sovereigns’ successors.",
-    "src": "umbra",
-    "ch": 2572,
-    "basis": "cited",
-    "loc": "Chapter 2572"
-   },
-   {
-    "s": "overview",
     "b": "A shadowbound charm that Sunny forges for himself out of seven rings of black iron.",
     "src": "umbra",
     "ch": 2572,
@@ -1369,8 +1356,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1961.",
+    "b": "A poisoned arrow Sunny makes for Rain. The more essence it is fed, the stronger the poison.",
     "src": "umbra",
+    "ch": 1961,
     "basis": "cited",
     "loc": "Chapter 1961"
    }
@@ -1528,8 +1516,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 81.",
+    "b": "A sphere of golden, radiant liquid. Its runes tell of a thieving bird and a stolen eye.",
     "src": "umbra",
+    "ch": 81,
     "basis": "cited",
     "loc": "Chapter 81"
    }
@@ -2100,17 +2089,10 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1840.",
+    "b": "Sunny’s own crude replacement for some of the things the Spell used to do for him.",
     "src": "umbra",
-    "ch": 1840,
+    "ch": 1592,
     "basis": "cited",
-    "loc": "Chapter 1592"
-   },
-   {
-    "s": "overview",
-    "b": "A Memory first seen in chapter 1592.",
-    "src": "umbra",
-    "until": 1840,
     "loc": "Chapter 1592"
    }
   ],
@@ -2817,8 +2799,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Morgan’s arsenal in chapter 547.",
+    "b": "A war bow that Morgan’s father forged for her.",
     "src": "umbra",
+    "ch": 547,
     "basis": "cited",
     "loc": "Chapter 547"
    },
@@ -2925,8 +2908,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1592.",
+    "b": "A garment that lets Sunny pass for a weaker man than he is. He reworked it from an older Memory.",
     "src": "umbra",
+    "ch": 1592,
     "basis": "cited",
     "loc": "Chapter 1592"
    }
@@ -2976,8 +2960,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Cassia’s arsenal in chapter 314.",
+    "b": "One of seven keys of lustrous metal, each engraved with seven stars.",
     "src": "umbra",
+    "ch": 314,
     "basis": "cited",
     "loc": "Chapter 314"
    }
@@ -3286,8 +3271,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 15.",
+    "b": "Armour of soft grey cloth and leather that Sunny brings out of his First Nightmare.",
     "src": "umbra",
+    "ch": 15,
     "basis": "cited",
     "loc": "Chapter 15"
    },
@@ -3548,11 +3534,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A keepsake from the worst days of the Antarctica campaign.",
+    "b": "A weapon Sunny prepares during the siege of Falcon Scott.",
     "src": "umbra",
     "ch": 1026,
     "basis": "cited",
-    "loc": "Chapter 1026"
+    "loc": "Chapter 1026",
+    "until": 1030
+   },
+   {
+    "s": "overview",
+    "b": "A white javelin three metres long, filled with destructive power and made to be thrown once.",
+    "src": "umbra",
+    "ch": 1030,
+    "basis": "cited",
+    "loc": "Chapter 1030"
    }
   ],
   "links": []
@@ -3704,8 +3699,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 867.",
+    "b": "A white greatsword with a hilt of black obsidian, light as a feather. It whispers to whoever holds it.",
     "src": "umbra",
+    "ch": 867,
     "basis": "cited",
     "loc": "Chapter 867"
    },
@@ -3745,7 +3741,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A glaive carried by Saint.",
+    "b": "A glaive that belongs to Jet.",
     "src": "umbra",
     "ch": 493,
     "basis": "cited",
@@ -3771,8 +3767,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory first seen in chapter 2604.",
+    "b": "A Memory that once belonged to Nightwalker. He used it to carry a little starlight away from a lighthouse.",
     "src": "umbra",
+    "ch": 2604,
     "basis": "cited",
     "loc": "Chapter 2604"
    }
@@ -4232,18 +4229,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 350.",
+    "b": "A mask that bears the name of a daemon.",
     "src": "umbra",
-    "ch": 350,
-    "basis": "arc_end",
-    "loc": "Chapter 276"
+    "ch": 276,
+    "basis": "cited",
+    "loc": "Chapter 276",
+    "until": 278
    },
    {
     "s": "overview",
-    "b": "A Memory first seen in chapter 276.",
+    "b": "A mask of black lacquered wood, carved like the face of a snarling demon with three horns.",
     "src": "umbra",
-    "until": 350,
-    "loc": "Chapter 276"
+    "ch": 278,
+    "basis": "cited",
+    "loc": "Chapter 278"
    },
    {
     "s": "description",
@@ -4290,8 +4289,9 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Memory that enters Sunny’s arsenal in chapter 1026.",
+    "b": "The needle Sunny uses for weaving, turned into a Memory and given a better name.",
     "src": "umbra",
+    "ch": 1026,
     "basis": "cited",
     "loc": "Chapter 1026"
    },

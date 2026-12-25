@@ -66,7 +66,8 @@ Each of these is off until you set its variables in `.env`, and the interface sa
 ## What the archive does not have
 
 - **Chapter references come from the community wiki.** Nobody has checked them against the novel, so a wrong chapter there is a wrong chapter here.
-- **526 records wait for review.** The source gives them without a chapter, or contradicts itself. They are not shown to readers.
+- **Descriptions were not all checked line by line.** Each was compared with its cited passages by a script, and the doubtful ones were read against the source. Expect a few mistakes; administrators can correct them in the app.
+- **525 records wait for review.** The source gives them without a chapter, or contradicts itself. They are not shown to readers.
 - **17 source pages are left out** because they state no first appearance.
 - **There are no chapter summaries, and 467 chapters have no title.** The source has none.
 - **There are no illustrations.** Every entry has a generated emblem; an administrator can add images with a credit and licence.

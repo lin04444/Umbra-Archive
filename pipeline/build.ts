@@ -362,7 +362,9 @@ for (const e of drafts.values()) {
     }
     ok.forEach((s, i) => { const n = ok[i + 1]; if (n && !s.until && (n.ch ?? e.ch) > (s.ch ?? e.ch)) s.until = n.ch ?? e.ch; });
   }
-  const written = e.facts.filter((f) => f.s === "overview").map((f) => f.ch ?? e.ch);
+  const overviews = e.facts.filter((f) => f.s === "overview").sort((a, b) => (a.ch ?? e.ch) - (b.ch ?? e.ch)), written = overviews.map((f) => f.ch ?? e.ch);
+  // A later overview replaces the one before it.
+  overviews.forEach((f, i) => { const next = written[i + 1]; if (!f.until && next > written[i]) f.until = next; });
   if (written.length) {
     // Until the first written overview applies, the entry only says when it appeared.
     const from = Math.min(...written);

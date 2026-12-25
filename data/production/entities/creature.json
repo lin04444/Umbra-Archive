@@ -409,7 +409,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A tide of glossy black millipedes, some of them as long as a street, that pours out of the Burned Forest.",
+    "b": "A tide of glossy black millipedes, some of them as long as a street.",
     "src": "umbra",
     "ch": 1796,
     "basis": "cited",
@@ -1463,11 +1463,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A giant several kilometres tall that commands the asuras of Godgrave.",
+    "b": "The master of the asuras of Godgrave.",
     "src": "umbra",
     "ch": 1682,
     "basis": "cited",
-    "loc": "Chapter 1682"
+    "loc": "Chapter 1682",
+    "until": 2086
+   },
+   {
+    "s": "overview",
+    "b": "A giant several kilometres tall that commands the asuras of Godgrave.",
+    "src": "umbra",
+    "ch": 2086,
+    "basis": "cited",
+    "loc": "Chapter 2086"
    },
    {
     "s": "description",
@@ -2271,6 +2280,95 @@
   "links": []
  },
  {
+  "id": "dread-lord",
+  "kind": "creature",
+  "ch": 1309,
+  "basis": "cited",
+  "src": "umbra",
+  "loc": "Chapter 1309",
+  "names": [
+   {
+    "name": "Dread Lord",
+    "type": "primary"
+   },
+   {
+    "type": "alias",
+    "name": "Hideous Ruler of the Empty Sky",
+    "ch": 1590,
+    "basis": "arc_end"
+   }
+  ],
+  "states": {
+   "rank": [
+    {
+     "v": "Corrupted",
+     "ch": 1521,
+     "basis": "cited",
+     "loc": "Chapter 1521",
+     "src": "fandom"
+    }
+   ],
+   "class": [
+    {
+     "v": "Tyrant",
+     "ch": 1521,
+     "basis": "cited",
+     "loc": "Chapter 1521",
+     "src": "fandom"
+    }
+   ],
+   "status": [
+    {
+     "v": "Deceased",
+     "ch": 1521,
+     "basis": "cited",
+     "loc": "Chapter 1521",
+     "src": "fandom"
+    }
+   ]
+  },
+  "facts": [
+   {
+    "s": "overview",
+    "b": "One of the Six Plagues, whom all the Defiled obey. Nobody who faced him has lived to describe him.",
+    "ch": 1309,
+    "until": 1506,
+    "loc": "Chapter 1309"
+   },
+   {
+    "s": "overview",
+    "b": "A dragon as large as a mountain range, with porcelain fangs and a madness that fills the air around him.",
+    "ch": 1506,
+    "loc": "Chapter 1506"
+   },
+   {
+    "s": "description",
+    "b": "Its strength is measured as Corrupted in rank and Tyrant in class.",
+    "src": "umbra",
+    "ch": 1521,
+    "basis": "cited",
+    "loc": "Chapter 1521"
+   }
+  ],
+  "links": [
+   {
+    "to": "six-plagues",
+    "type": "leads",
+    "ch": 1590,
+    "basis": "arc_end",
+    "loc": "First appearance in chapter 1309",
+    "review": "The source gives this value without a chapter reference."
+   },
+   {
+    "to": "six-plagues",
+    "type": "member_of",
+    "ch": 1309,
+    "basis": "cited",
+    "loc": "Chapter 1309"
+   }
+  ]
+ },
+ {
   "id": "dread-wolf",
   "kind": "creature",
   "ch": 379,
@@ -2948,89 +3046,6 @@
     "ch": 1109,
     "basis": "cited",
     "loc": "Chapter 1109"
-   }
-  ]
- },
- {
-  "id": "hideous-ruler-of-the-empty-sky",
-  "kind": "creature",
-  "ch": 1309,
-  "basis": "cited",
-  "src": "fandom",
-  "loc": "Chapter 1309",
-  "names": [
-   {
-    "name": "Hideous Ruler of the Empty Sky",
-    "type": "primary"
-   },
-   {
-    "name": "Dread Lord",
-    "type": "alias",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1506",
-    "review": "The source gives this value without a chapter reference."
-   }
-  ],
-  "states": {
-   "rank": [
-    {
-     "v": "Corrupted",
-     "ch": 1521,
-     "basis": "cited",
-     "loc": "Chapter 1521"
-    }
-   ],
-   "class": [
-    {
-     "v": "Tyrant",
-     "ch": 1521,
-     "basis": "cited",
-     "loc": "Chapter 1521"
-    }
-   ],
-   "status": [
-    {
-     "v": "Deceased",
-     "ch": 1521,
-     "basis": "cited",
-     "loc": "Chapter 1521"
-    }
-   ]
-  },
-  "facts": [
-   {
-    "s": "overview",
-    "b": "The dragon among the Six Plagues. It once wore a much kinder face.",
-    "src": "umbra",
-    "ch": 1309,
-    "basis": "cited",
-    "loc": "Chapter 1309"
-   },
-   {
-    "s": "description",
-    "b": "Its strength is measured as Corrupted in rank and Tyrant in class.",
-    "src": "umbra",
-    "ch": 1521,
-    "basis": "cited",
-    "loc": "Chapter 1521"
-   }
-  ],
-  "links": [
-   {
-    "to": "six-plagues",
-    "type": "leads",
-    "ch": 1590,
-    "basis": "arc_end",
-    "loc": "First appearance in chapter 1309",
-    "review": "The source gives this value without a chapter reference."
-   },
-   {
-    "to": "six-plagues",
-    "type": "member_of",
-    "ch": 1309,
-    "basis": "cited",
-    "loc": "Chapter 1309"
    }
   ]
  },
@@ -4929,11 +4944,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "One of the Six Plagues: a shifting mass of stolen people that lives in many bodies at once.",
+    "b": "One of the Six Plagues of the Great River. He wears the skin of those he kills.",
     "src": "umbra",
     "ch": 1309,
     "basis": "cited",
-    "loc": "Chapter 1309"
+    "loc": "Chapter 1309",
+    "until": 1509
+   },
+   {
+    "s": "overview",
+    "b": "A Plague whose outline never stops shifting. He slips into human souls and can wear several stolen bodies at once.",
+    "src": "umbra",
+    "ch": 1509,
+    "basis": "cited",
+    "loc": "Chapter 1509"
    },
    {
     "s": "description",
@@ -5126,11 +5150,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A veiled woman in red, one of the Six Plagues, who knows the future and wields memories like knives.",
+    "b": "One of the Six Plagues of the Great River.",
     "src": "umbra",
     "ch": 1309,
     "basis": "cited",
-    "loc": "Chapter 1309"
+    "loc": "Chapter 1309",
+    "until": 1373
+   },
+   {
+    "s": "overview",
+    "b": "A Plague in a flowing red dress, her face hidden by a veil. Her foresight makes her the most dangerous of the six.",
+    "src": "umbra",
+    "ch": 1373,
+    "basis": "cited",
+    "loc": "Chapter 1373"
    }
   ],
   "links": [
@@ -5243,11 +5276,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "One of the Six Plagues, a cold-eyed killer who seems strangely familiar.",
+    "b": "One of the Six Plagues of the Great River.",
     "src": "umbra",
     "ch": 1309,
     "basis": "cited",
-    "loc": "Chapter 1309"
+    "loc": "Chapter 1309",
+    "until": 1406
+   },
+   {
+    "s": "overview",
+    "b": "A Plague with icy blue eyes and a ruthless way of fighting. Her attacks pass through any armour and strike the soul.",
+    "src": "umbra",
+    "ch": 1406,
+    "basis": "cited",
+    "loc": "Chapter 1406"
    },
    {
     "s": "description",
@@ -5641,11 +5683,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Corrupted Titan hidden inside an endless blizzard in the centre of Antarctica.",
+    "b": "The unseen thing inside an endless blizzard in the centre of Antarctica.",
     "src": "umbra",
     "ch": 902,
     "basis": "cited",
-    "loc": "Chapter 902"
+    "loc": "Chapter 902",
+    "until": 986
+   },
+   {
+    "s": "overview",
+    "b": "A Corrupted Titan hidden inside an endless blizzard in the centre of Antarctica.",
+    "src": "umbra",
+    "ch": 986,
+    "basis": "cited",
+    "loc": "Chapter 986"
    },
    {
     "s": "description",

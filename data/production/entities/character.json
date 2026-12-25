@@ -324,7 +324,8 @@
     "src": "umbra",
     "ch": 303,
     "basis": "cited",
-    "loc": "Chapter 303"
+    "loc": "Chapter 303",
+    "until": 464
    },
    {
     "s": "overview",
@@ -1291,7 +1292,8 @@
     "src": "umbra",
     "ch": 869,
     "basis": "cited",
-    "loc": "Chapter 869"
+    "loc": "Chapter 869",
+    "until": 1022
    },
    {
     "s": "overview",
@@ -1728,7 +1730,8 @@
     "src": "umbra",
     "ch": 500,
     "basis": "cited",
-    "loc": "Chapter 500"
+    "loc": "Chapter 500",
+    "until": 2856
    },
    {
     "s": "overview",
@@ -2271,7 +2274,8 @@
     "src": "umbra",
     "ch": 27,
     "basis": "cited",
-    "loc": "Chapter 27"
+    "loc": "Chapter 27",
+    "until": 1936
    },
    {
     "s": "overview",
@@ -2526,7 +2530,7 @@
    },
    {
     "s": "biography",
-    "b": "On the way to the castle she has a vision full of symbols. She understands what it means before anyone else, and keeps it to herself.",
+    "b": "On the way to the castle she has a vision full of symbols. Nobody can tell her what it means.",
     "t": "The dream",
     "ch": 44,
     "loc": "Chapter 44"
@@ -2989,7 +2993,8 @@
     "src": "umbra",
     "ch": 1094,
     "basis": "cited",
-    "loc": "Chapter 1094"
+    "loc": "Chapter 1094",
+    "until": 1098
    },
    {
     "s": "overview",
@@ -3253,9 +3258,16 @@
   "facts": [
    {
     "s": "overview",
-    "b": "The king who led his people into the Tomb of Ariel after losing his realm. What became of him swims in the Great River.",
+    "b": "A king of long ago, whose crown falls into Sunny’s hands.",
     "ch": 1279,
+    "until": 1289,
     "loc": "Chapter 1279"
+   },
+   {
+    "s": "overview",
+    "b": "A king who led an army against the Defiled and lost it. Driven mad, he roamed the Great River for years, until he met Sunny.",
+    "ch": 1289,
+    "loc": "Chapter 1289"
    }
   ],
   "links": [
@@ -4108,7 +4120,8 @@
     "src": "umbra",
     "ch": 1022,
     "basis": "cited",
-    "loc": "Chapter 1022"
+    "loc": "Chapter 1022",
+    "until": 1286
    },
    {
     "s": "overview",
@@ -4752,7 +4765,8 @@
     "src": "umbra",
     "ch": 500,
     "basis": "cited",
-    "loc": "Chapter 500"
+    "loc": "Chapter 500",
+    "until": 2370
    },
    {
     "s": "overview",
@@ -5174,7 +5188,8 @@
     "src": "umbra",
     "ch": 750,
     "basis": "cited",
-    "loc": "Chapter 750"
+    "loc": "Chapter 750",
+    "until": 1570
    },
    {
     "s": "overview",
@@ -6441,7 +6456,8 @@
     "src": "umbra",
     "ch": 27,
     "basis": "cited",
-    "loc": "Chapter 27"
+    "loc": "Chapter 27",
+    "until": 367
    },
    {
     "s": "overview",
@@ -6845,7 +6861,8 @@
     "src": "umbra",
     "ch": 1852,
     "basis": "cited",
-    "loc": "Chapter 1852"
+    "loc": "Chapter 1852",
+    "until": 2138
    },
    {
     "s": "overview",
@@ -7549,7 +7566,7 @@
     "loc": "Chapter 1910"
    },
    {
-    "to": "hideous-ruler-of-the-empty-sky",
+    "to": "dread-lord",
     "type": "killed",
     "ch": 1521,
     "basis": "cited",
@@ -9171,7 +9188,8 @@
     "src": "umbra",
     "ch": 1327,
     "basis": "cited",
-    "loc": "Chapter 1327"
+    "loc": "Chapter 1327",
+    "until": 2500
    },
    {
     "s": "overview",
@@ -9373,7 +9391,8 @@
     "src": "umbra",
     "ch": 1856,
     "basis": "cited",
-    "loc": "Chapter 1856"
+    "loc": "Chapter 1856",
+    "until": 1891
    },
    {
     "s": "overview",
@@ -11002,7 +11021,8 @@
     "src": "umbra",
     "ch": 210,
     "basis": "cited",
-    "loc": "Chapter 210"
+    "loc": "Chapter 210",
+    "until": 2155
    },
    {
     "s": "overview",
@@ -11130,7 +11150,8 @@
     "src": "umbra",
     "ch": 377,
     "basis": "cited",
-    "loc": "Chapter 377"
+    "loc": "Chapter 377",
+    "until": 453
    },
    {
     "s": "overview",
@@ -11593,7 +11614,8 @@
     "src": "umbra",
     "ch": 509,
     "basis": "cited",
-    "loc": "Chapter 509"
+    "loc": "Chapter 509",
+    "until": 877
    },
    {
     "s": "overview",
@@ -12945,7 +12967,8 @@
     "src": "umbra",
     "ch": 1856,
     "basis": "cited",
-    "loc": "Chapter 1856"
+    "loc": "Chapter 1856",
+    "until": 1888
    },
    {
     "s": "overview",
@@ -13494,11 +13517,20 @@
   "facts": [
    {
     "s": "overview",
-    "b": "The somber head of the Sorrow clan, who turns into a winged gargoyle of grey stone.",
+    "b": "The somber head of the Sorrow clan.",
     "src": "umbra",
     "ch": 1844,
     "basis": "cited",
-    "loc": "Chapter 1844"
+    "loc": "Chapter 1844",
+    "until": 1886
+   },
+   {
+    "s": "overview",
+    "b": "The somber head of the Sorrow clan, who turns into a gargoyle of grey stone.",
+    "src": "umbra",
+    "ch": 1886,
+    "basis": "cited",
+    "loc": "Chapter 1886"
    }
   ],
   "links": [
@@ -13883,7 +13915,8 @@
     "src": "umbra",
     "ch": 1805,
     "basis": "cited",
-    "loc": "Chapter 1805"
+    "loc": "Chapter 1805",
+    "until": 2168
    },
    {
     "s": "overview",
@@ -14967,7 +15000,8 @@
     "s": "overview",
     "b": "A famous name of the generation before Sunny’s, spoken with respect at the Academy.",
     "ch": 25,
-    "loc": "Chapter 25"
+    "loc": "Chapter 25",
+    "until": 27
    },
    {
     "s": "overview",
@@ -15052,7 +15086,7 @@
   "facts": [
    {
     "s": "overview",
-    "b": "A Forgemaster of Valor who wears his own strange inventions.",
+    "b": "An absent-minded Forgemaster of Valor in patchwork clothes, covered in accessories.",
     "src": "umbra",
     "ch": 2046,
     "basis": "cited",
@@ -17624,7 +17658,8 @@
     "src": "umbra",
     "ch": 1677,
     "basis": "cited",
-    "loc": "Chapter 1677"
+    "loc": "Chapter 1677",
+    "until": 1786
    },
    {
     "s": "overview",

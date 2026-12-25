@@ -174,7 +174,8 @@
     "src": "umbra",
     "ch": 388,
     "basis": "cited",
-    "loc": "Chapter 388"
+    "loc": "Chapter 388",
+    "until": 469
    },
    {
     "s": "overview",
@@ -1118,7 +1119,8 @@
     "src": "umbra",
     "ch": 381,
     "basis": "cited",
-    "loc": "Chapter 381"
+    "loc": "Chapter 381",
+    "until": 751
    },
    {
     "s": "overview",

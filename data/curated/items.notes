@@ -58,9 +58,7 @@ safety-first 1961 A shirt of enchanted mail that Sunny makes for Rain.
 shadow-chair 848 A fine wooden chair borrowed from a sorcerer who never got it back.
 shadow-lantern 653 A palm-sized lantern made of a black material closer to stone than to metal.
 shroud-of-graceless-dusk 1021 A silk garment of a fallen sybil. Its runes name a river, an estuary and a truth that should have stayed hidden.
-siege-souvenir 1026 A keepsake from the worst days of the Antarctica campaign.
 silver-bell 8 A small silver bell from a home that no longer exists. Its sound carries for miles.
-somber-glaive 493 A glaive carried by Saint.
 starlight-legion-armor 52 White plate armour from an ancient legion, light enough to run in.
 starlight-shard 313 A flowing white cloak, one of seven related relics.
 stifled-scream 922 A trophy from one of the voiceless horrors behind a Gate in Antarctica.
@@ -71,13 +69,12 @@ wandering-archon-memory 2896 A Memory won from a giant spirit in Ariel’s Hell.
 zenith-shard 221 A bronze spear forged from a piece of a fallen star. Effie carries it.
 // creatures
 abjuration 2437 A Cursed Demon that can reject and undo things: a mountain of grey flesh with red moss and a hundred arms.
-black-millipede-tribe 1796 A tide of glossy black millipedes, some of them as long as a street, that pours out of the Burned Forest.
+black-millipede-tribe 1796 A tide of glossy black millipedes, some of them as long as a street.
 black-turtle 1241 A dark island on a strange river, which turns out to be the shell of something dead.
 blood-nourished-root 416 A giant, worm-like thing that nests beneath an island and pulls its prey into the dark.
 brood-of-the-devouring-cloud 928 Thousands of flying leeches that look from afar like a coming storm.
 carapace-demon 63 A steel-shelled champion the size of a house, on eight legs like pillars.
 carapace-scavenger 31 A crab-like monster of the Labyrinth with two large pincers. Hunting it is the first lesson of the Forgotten Shore.
-condemnation 1682 A giant several kilometres tall that commands the asuras of Godgrave.
 corrupted-immortals 2628 Bodies that cannot die, worn by something else.
 creature-of-the-lake 698 Something at the bottom of a lake that even Saints prefer not to wake.
 cursed-herald 132 A pale winged giant with bloodstained black feathers. It flies out from the red spire over the Forgotten Shore.
@@ -102,11 +99,34 @@ shadowspawn 601 A tall, stone-grey creature of the god of death. In the Second N
 skinwalker 1214 Something that wears dead Awakened and plays them so well that their friends cannot tell.
 soul-devouring-tree 77 A tree as tall as a tower with black bark and red leaves. Those who rest beneath it slowly forget that they wanted to leave.
 soul-of-kanakht 2686 The spirit behind a cursed ship, one piece of a king who was cut apart.
-soul-stealer 1309 One of the Six Plagues: a shifting mass of stolen people that lives in many bodies at once.
-torment 1309 A veiled woman in red, one of the Six Plagues, who knows the future and wields memories like knives.
-undying-slaughter 1309 One of the Six Plagues, a cold-eyed killer who seems strangely familiar.
 vile-thieving-bird 81 A thief so skilled that it stole from a daemon. What it saw in the stolen eye drove it mad.
 wandering-archon 2891 A colossal skeleton in torn robes that rises from the dunes of a dead realm.
-winter-beast 902 A Corrupted Titan hidden inside an endless blizzard in the centre of Antarctica.
 wormvine 418 A reddish-brown vine with a sweet, poisonous smell that has covered a wrecked ship.
-hideous-ruler-of-the-empty-sky 1309 The dragon among the Six Plagues. It once wore a much kinder face.
+somber-glaive 493 A glaive that belongs to Jet.
+siege-souvenir 1026 A weapon Sunny prepares during the siege of Falcon Scott.
+siege-souvenir 1030 A white javelin three metres long, filled with destructive power and made to be thrown once.
+drop-of-ichor 81 A sphere of golden, radiant liquid. Its runes tell of a thieving bird and a stolen eye.
+sin-of-solace 867 A white greatsword with a hilt of black obsidian, light as a feather. It whispers to whoever holds it.
+weavers-mask 276 A mask that bears the name of a daemon.
+weavers-mask 278 A mask of black lacquered wood, carved like the face of a snarling demon with three horns.
+weavers-needle 1026 The needle Sunny uses for weaving, turned into a Memory and given a better name.
+star-lantern 2604 A Memory that once belonged to Nightwalker. He used it to carry a little starlight away from a lighthouse.
+handy-bracelet 1592 Sunny’s own crude replacement for some of the things the Spell used to do for him.
+belated-apology 1606 A light silver vambrace from Sunny’s shop. It unfolds to protect its wearer even in a giant form.
+morgans-warbow 547 A war bow that Morgan’s father forged for her.
+nebulous-mantle 1592 A garment that lets Sunny pass for a weaker man than he is. He reworked it from an older Memory.
+anankes-mantle 1341 A Transcendent garment that bears Ananke’s name.
+crown-of-dawn 1343 A plain metal band with a single gem. It strengthens every Memory around it.
+oath-key 314 One of seven keys of lustrous metal, each engraved with seven stars.
+puppeteers-shroud 15 Armour of soft grey cloth and leather that Sunny brings out of his First Nightmare.
+dont-cut-yourself 1961 A poisoned arrow Sunny makes for Rain. The more essence it is fed, the stronger the poison.
+torment 1309 One of the Six Plagues of the Great River.
+torment 1373 A Plague in a flowing red dress, her face hidden by a veil. Her foresight makes her the most dangerous of the six.
+undying-slaughter 1309 One of the Six Plagues of the Great River.
+undying-slaughter 1406 A Plague with icy blue eyes and a ruthless way of fighting. Her attacks pass through any armour and strike the soul.
+soul-stealer 1309 One of the Six Plagues of the Great River. He wears the skin of those he kills.
+soul-stealer 1509 A Plague whose outline never stops shifting. He slips into human souls and can wear several stolen bodies at once.
+condemnation 1682 The master of the asuras of Godgrave.
+condemnation 2086 A giant several kilometres tall that commands the asuras of Godgrave.
+winter-beast 902 The unseen thing inside an endless blizzard in the centre of Antarctica.
+winter-beast 986 A Corrupted Titan hidden inside an endless blizzard in the centre of Antarctica.
