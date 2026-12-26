@@ -10,15 +10,23 @@ UMBRA is a fan project. *Shadow Slave* belongs to its author, Guiltythree, and i
 
 You need Node.js 20.9+ and PostgreSQL 14+.
 
-```bash
-# only if you have no PostgreSQL yet
-docker run -d --name umbra-db -p 5432:5432 -e POSTGRES_USER=umbra -e POSTGRES_PASSWORD=umbra postgres:16
+If you have no PostgreSQL yet, this starts one with Docker:
 
-npm install
-cp .env.example .env        # edit DATABASE_URL if yours differs
-npm run setup               # creates the database, migrates it, imports the archive
-npm run build && npm start  # http://localhost:3000
 ```
+docker run -d --name umbra-db -p 5432:5432 -e POSTGRES_USER=umbra -e POSTGRES_PASSWORD=umbra postgres:16
+```
+
+Then run these one at a time in the project folder. They work in PowerShell as well as in bash.
+
+```
+npm install
+cp .env.example .env
+npm run setup
+npm run build
+npm start
+```
+
+Open http://localhost:3000. If your database has another user, password or port, change `DATABASE_URL` in `.env` before `npm run setup`, which creates the database, migrates it and imports the archive.
 
 `npm run setup` can be repeated at any time. It applies new migrations and imports only what changed. The database user must be allowed to create roles, and databases if the database does not exist yet.
 
